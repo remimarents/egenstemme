@@ -2,7 +2,7 @@
 import { get } from './store.js';
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
-const norm = (l) => (l || '').replaceAll('_', '-').toLowerCase();
+const norm = (l) => (l || '').replace(/_/g, '-').toLowerCase();
 
 export function isNorwegian(v) {
   const lang = norm(v?.lang);
@@ -261,7 +261,7 @@ export function speakSegments(segments, { interrupt = true } = {}) {
   const merged = [];
   for (const s of segments) {
     if (s.recordingId) merged.push({ ...s });
-    else if (merged.length && !merged.at(-1).recordingId) merged.at(-1).text += ' ' + s.text;
+    else if (merged.length && !merged[merged.length - 1].recordingId) merged[merged.length - 1].text += ' ' + s.text;
     else merged.push({ text: s.text });
   }
   queue.push(...merged);

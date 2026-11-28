@@ -7,6 +7,8 @@ import { speakSegments, setSpeechProfile, listPickerVoices, voiceKey, findVoice,
 import { attachTouchGuard } from './touch-guard.js';
 import { offlineSymbolStatus, dagsplanUrl, mulberryUrl } from './symbols.js';
 import { exportEncrypted, decryptFile, restorePayload } from './backup.js';
+import { openFindWord } from './find.js';
+import { openNavSoknad } from './nav-soknad.js';
 import { listSnapshots, put, wipeEverything } from './store.js';
 import { enterEditMode } from './editor.js';
 import { openSignList } from './signs.js';
@@ -47,11 +49,13 @@ function showMenu() {
     h('div', { class: 'tiles' },
       tile('✏️', 'Rediger tavla', 'Tekst, symbol, foto, lyd, skjul og flytt', () => { closePanel(); enterEditMode(); }),
       tile('👥', 'Hvem er på jobb i dag?', 'Velg personale som vises for bruker', openDutyList),
+      tile('🔎', 'Finn et ord', 'Se hvor et ord står, så du kan modellere', openFindWord),
       tile('🤟', 'Tegn til tale', 'Tegnliste: lærer / kan / bruker', openSignList),
       tile('⚙️', 'Innstillinger', 'Tale, berøring, nivå og visning', openSettings),
       tile('💾', 'Sikkerhetskopi', 'Kryptert .prateboks-fil', openBackup),
       SHARING_ENABLED && tile('🔗', 'Tilgang', 'Gi hjelpere tilgang · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
+      tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
       tile('💬', 'Om PrateBoks', 'Dette er brukerens stemme', openAboutPrateboks),
       tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
@@ -363,9 +367,9 @@ function openHelp() {
     h('section', { class: 'set-sec' }, h('h3', {}, 'Voksenmenyen'),
       h('p', {}, 'Hold fingeren i 2 sekunder øverst til venstre på knappelinjen (til venstre for Hjem-knappen), og skriv koden. Fem feil gir 30 sekunders pause. Det finnes ingen hovedkode: har dere glemt koden, må appen slettes og sikkerhetskopien hentes inn.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Gode vaner'),
-      h('ul', {}, h('li', {}, 'Modeller: pek på ordene selv når du snakker med tm.'), h('li', {}, 'Ikke flytt ord som tm har lært hvor står.'), h('li', {}, 'Ta sikkerhetskopi etter større endringer.'),
+      h('ul', {}, h('li', {}, 'Modeller: pek på ordene selv når du snakker med tm.'), h('li', {}, 'Vent: gi tm god tid til å svare, og ikke spør på nytt med en gang.'), h('li', {}, 'Ny hjelper? Bruk «Finn et ord» i voksenmenyen for å se hvor ordene står.'), h('li', {}, 'Ikke flytt ord som tm har lært hvor står.'), h('li', {}, 'Ta sikkerhetskopi etter større endringer.'),
         h('li', {}, 'Gratis kurs fra Statped: «Innføring og bruk av tegn-til-tale».'))),
-    h('p', { class: 'muted' }, 'PrateBoks er et supplement, ikke en erstatning for en talemaskin fra NAV.'));
+    h('p', { class: 'muted' }, 'PrateBoks kan brukes alene eller sammen med en talemaskin fra NAV.'));
   openPanel('Hjelp og oppsett', body);
 }
 

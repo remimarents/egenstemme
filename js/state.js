@@ -3,7 +3,7 @@ import { get, put, addSnapshot } from './store.js';
 import { DEFAULT_TOUCH } from './touch-guard.js';
 import { dutyPage, DUTY_ID } from './vocab.js';
 
-export const APP_VERSION = '0.3.0';
+export const APP_VERSION = '0.3.3';
 
 export const state = {
   profile: null,
@@ -45,7 +45,7 @@ export const saveBoard = () => put('kv', 'board', state.board);
 export const snapshot = (reason) => addSnapshot(reason, { board: state.board, profile: { ...state.profile, lockHash: undefined, lockSalt: undefined } });
 
 export const currentPage = () => {
-  const id = state.pageStack.at(-1);
+  const id = state.pageStack[state.pageStack.length - 1];
   if (id === DUTY_ID) return dutyPage(state.board);
   return state.board.pages[id] || state.board.pages.home;
 };
