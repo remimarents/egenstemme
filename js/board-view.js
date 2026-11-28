@@ -10,6 +10,7 @@ export function cellColor(cell) {
 export function renderGrid(container, page, profile, { edit = false, selectedIdx = null, moveFrom = null } = {}) {
   container.style.setProperty('--cols', page.cols);
   container.style.setProperty('--rows', page.rows);
+  container.dataset.cols = page.cols;
   container.dataset.color = profile.colorMode;
   container.dataset.highlight = profile.touch.highlight;
   container.classList.toggle('editing', edit);
