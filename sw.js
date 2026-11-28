@@ -1,11 +1,11 @@
 // PrateBoks service worker: appskall + symbolfiler i cache (virker uten nett). Ingen tm-data passerer her.
 importScripts('precache-symbols.js'); // self.PB_SYMBOLS: Dagsplan-symboler + Mulberry-symboler i ordlisten
-const VERSION = 'pb-v0.1.1';
+const VERSION = 'pb-v0.3.1';
 const SHELL = `${VERSION}-shell`;
 const SYMBOLS = 'pb-symbols-v1';
 const ASSETS = [
-  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'precache-symbols.js',
-  'js/app.js', 'js/adult.js', 'js/backup.js', 'js/board-view.js', 'js/editor.js', 'js/lock.js', 'js/recorder.js',
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/landing.css', 'css/minitest.css', 'precache-symbols.js',
+  'js/app.js', 'js/config.js', 'js/share.js', 'js/share-crypto.js', 'js/sync.js', 'css/share.css', 'vendor/qrcode/qrcode.mjs', 'js/adult.js', 'js/landing.js', 'js/minitest.js', 'js/minitest-sporsmal.js', 'js/backup.js', 'js/board-view.js', 'js/cards.js', 'js/editor.js', 'js/lock.js', 'js/recorder.js',
   'js/signs.js', 'js/speech.js', 'js/state.js', 'js/store.js', 'js/symbols.js', 'js/touch-guard.js', 'js/ui.js', 'js/vocab.js',
   'data/vocab-nb.json', 'data/dagsplan-symbols.json', 'data/mulberry-nb.json', 'data/mulberry/NorwegianSymbolNames.csv',
   'img/tegn/vil.jpg', 'img/tegn/ferdig.jpg', 'img/tegn/mer.jpg', 'img/tegn/hjelp.jpg',
@@ -30,6 +30,7 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
   if (url.origin !== location.origin) return;
+  if (url.pathname.includes('/api/')) return; // deling-API: aldri cache
   const isSymbol = url.pathname.includes('/vendor/mulberry/') || url.pathname.includes('/symbols/dagsplan/');
   if (isSymbol) {
     // Cache-first; Mulberry-symboler som velges i redigering legges til ved første visning

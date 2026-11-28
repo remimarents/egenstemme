@@ -13,6 +13,12 @@ export function renderGrid(container, page, profile, { edit = false, selectedIdx
   container.dataset.color = profile.colorMode;
   container.dataset.highlight = profile.touch.highlight;
   container.classList.toggle('editing', edit);
+  container.dataset.kind = page.kind || '';
+  if (!edit && (page.kind === 'cards' || page.kind === 'duty') && !page.cells.some((c) => c && !c.hidden)) {
+    container.style.setProperty('--cols', 1); container.style.setProperty('--rows', 1);
+    container.replaceChildren(h('div', { class: 'empty-note big' }, page.emptyText || 'Ingen kort ennå.'));
+    return;
+  }
   const frag = document.createDocumentFragment();
   page.cells.forEach((cell, idx) => {
     if (!cell || (cell.hidden && !edit)) {
@@ -21,11 +27,12 @@ export function renderGrid(container, page, profile, { edit = false, selectedIdx
       return;
     }
     const img = h('img', { alt: '', draggable: 'false', loading: 'eager' });
-    const noSymbol = cell.symbol?.src === 'none' || !resolveSymbol(cell, profile);
+    const res = resolveSymbol(cell, profile);
+    const noSymbol = cell.symbol?.src === 'none' || !res;
     if (!noSymbol) symbolUrl(cell, profile).then((u) => { if (u) img.src = u; else img.remove(); });
     const isFolder = cell.action?.type === 'folder';
     const el = h('button', {
-      class: `cell${isFolder ? ' folder' : ''}${cell.hidden ? ' is-hidden' : ''}${selectedIdx === idx ? ' selected' : ''}${moveFrom === idx ? ' move-from' : ''}${noSymbol ? ' text-only' : ''}`,
+      class: `cell${isFolder ? ' folder' : ''}${cell.hidden ? ' is-hidden' : ''}${selectedIdx === idx ? ' selected' : ''}${moveFrom === idx ? ' move-from' : ''}${noSymbol ? ' text-only' : ''}${res?.src === 'photo' ? ' photo' : ''}${cell.person && cell.onDutyDate && edit ? ' on-duty' : ''}`,
       'data-cell': idx, type: 'button', 'aria-label': cell.label,
       style: { '--wc': cellColor(cell) },
     },

@@ -1,11 +1,12 @@
 // Redigeringsmodus (voksen, bak kode): endre tekst, symbol, foto, lyd, skjul, flytt.
 import { state, saveBoard, currentPage, render, snapshot } from './state.js';
 import { renderGrid } from './board-view.js';
-import { WORD_CLASSES, getVocab, SIGN_SYMBOLS } from './vocab.js';
-import { h, toast, confirmDialog } from './ui.js';
-import { searchSymbols, urlFor, downscaleImage, symbolUrl, resolveSymbol, SOURCES, englishName } from './symbols.js';
+import { WORD_CLASSES, getVocab, SIGN_SYMBOLS, isCardPage, CARD_DEFAULT_CLS, findOnBoard, todayISO } from './vocab.js';
+import { openCardDialog } from './cards.js';
+import { h, toast, confirmDialog, openPanel, closePanel } from './ui.js';
+import { searchSymbols, urlFor, downscaleImage, downscaleSquare, symbolUrl, resolveSymbol, SOURCES, englishName } from './symbols.js';
 import { saveProfile } from './state.js';
-import { put, uid } from './store.js';
+import { put, del, uid } from './store.js';
 import { canRecord, startRecording } from './recorder.js';
 import { speakCell } from './speech.js';
 
@@ -62,6 +63,8 @@ export function renderEditor() {
     h('button', { class: 'btn', onclick: undo, disabled: !ed.undo.length }, '↶ Angre'),
     h('button', { class: 'btn', onclick: redo, disabled: !ed.redo.length }, '↷ Gjør om'),
     h('button', { class: `btn${ed.moveMode ? ' on' : ''}`, onclick: () => { ed.moveMode = !ed.moveMode; ed.moveFrom = null; ed.selected = null; render(); } }, ed.moveMode ? '✥ Flytter …' : '✥ Flytt'),
+    isCardPage(currentPage()) ? h('button', { class: 'btn accent', onclick: () => addCard(currentPage(), null) }, '＋ Nytt kort') : null,
+    h('button', { class: 'btn', onclick: openFind }, '🔎 Finn ord'),
     h('span', { class: 'edit-hint' }, ed.moveMode
       ? (ed.moveFrom == null ? 'Trykk på knappen som skal flyttes.' : 'Trykk der den skal stå (bytter plass). Husk: ord bør stå fast.')
       : 'Trykk på en knapp for å endre den.'),
@@ -70,8 +73,47 @@ export function renderEditor() {
   renderPanel();
 }
 
+async function addCard(page, idx) {
+  const r = await openCardDialog(page.id);
+  if (!r) return;
+  let target = idx;
+  if (target == null || page.cells[target]) target = page.cells.findIndex((c) => !c);
+  if (target < 0) { toast('Siden er full. Slett et kort først.'); return; }
+  pushUndo();
+  let symbol = { src: 'none' };
+  if (r.blob) {
+    const id = uid('foto');
+    await put('media', id, { kind: 'photo', blob: r.blob, createdAt: new Date().toISOString() });
+    symbol = { src: 'photo', ref: id };
+  }
+  page.cells[target] = { id: uid('c'), label: r.name, cls: CARD_DEFAULT_CLS[page.id] || 'noun', symbol, action: { type: 'word' }, hidden: false, userCard: true, ...(page.id === 'mk-personale' ? { person: true } : {}) };
+  ed.selected = target;
+  await saveBoard();
+  render();
+  toast(`«${r.name}» er lagt til.`);
+}
+
+// Finn et ord på tavla (viser hvor det ligger) og hopp dit.
+function openFind() {
+  const out = h('div', { class: 'find-results' });
+  const input = h('input', { class: 'input', placeholder: 'Skriv et ord, f.eks. «egg» eller «tannlege»', 'aria-label': 'Finn ord', autocomplete: 'off' });
+  const run = () => {
+    const hits = findOnBoard(state.board, input.value);
+    if (!input.value.trim()) { out.replaceChildren(); return; }
+    if (!hits.length) { out.replaceChildren(h('p', { class: 'muted' }, 'Ingen treff på tavla. Du kan legge til ordet selv med + i en tom rute.')); return; }
+    out.replaceChildren(...hits.map((x) => h('button', { class: 'find-hit', onclick: () => {
+      closePanel(); state.pageStack = x.stack; ed.selected = x.idx; ed.moveMode = false; render();
+    } }, h('strong', {}, x.label), h('span', { class: 'muted' }, x.path.join(' › ')))));
+  };
+  input.addEventListener('input', run);
+  openPanel('Finn ord', h('div', {}, input, out));
+  setTimeout(() => input.focus(), 50);
+}
+
 export function handleEditTap(idx) {
   const page = currentPage();
+  if (page.dynamic) { toast('Denne siden lages av Personale-kortene. Endre kortene under Mine kort → Personale.'); return; }
+  if (!page.cells[idx] && isCardPage(page)) { addCard(page, idx); return; }
   if (ed.moveMode) {
     if (ed.moveFrom == null) { ed.moveFrom = idx; render(); return; }
     if (ed.moveFrom !== idx) {
@@ -103,7 +145,7 @@ function renderPanel() {
     panel.replaceChildren(h('div', { class: 'ep-empty' },
       h('h3', {}, page.name),
       h('p', {}, ed.moveMode ? 'Flyttemodus er på.' : 'Velg en knapp i rutenettet.'),
-      h('p', { class: 'muted' }, 'Tomme ruter viser +. Skjulte knapper beholder plassen sin og vises ikke for tm.')));
+      h('p', { class: 'muted' }, isCardPage(page) ? 'Trykk + eller «＋ Nytt kort» for å legge inn bilde og navn.' : 'Tomme ruter viser +. Skjulte knapper beholder plassen sin og vises ikke for tm.')));
     return;
   }
   const vocab = getVocab();
@@ -154,10 +196,12 @@ function renderPanel() {
   const srcNote = current ? `Kilde: ${SOURCES[current.src]?.name || current.src}${cell.symbol?.src === 'auto' ? ' (automatisk)' : ''}${current.src === 'mulberry' && cell.symbol?.ref ? ` · ${englishName(cell.symbol.ref)}` : ''}` : '';
   const fileIn = h('input', { type: 'file', accept: 'image/*', class: 'hidden-file', onchange: async (e) => {
     const f = e.target.files?.[0]; if (!f) return;
-    const blob = await downscaleImage(f);
+    const blob = cell.userCard ? await downscaleSquare(f) : await downscaleImage(f);
     const id = uid('foto');
     await put('media', id, { kind: 'photo', blob, createdAt: new Date().toISOString() });
+    const old = cell.userCard && cell.symbol?.src === 'photo' ? cell.symbol.ref : null;
     change(() => { cell.symbol = { src: 'photo', ref: id }; });
+    if (old) { await del('media', old); ed.undo = []; ed.redo = []; } // gammelt personbilde fjernes fra iPaden
   } });
   const hasSign = SIGN_SYMBOLS[cell.vocabId];
 
@@ -181,6 +225,10 @@ function renderPanel() {
     field('Tekst på knappen', labelIn, 'Skriv et ord fra ordlisten for å få symbol automatisk.'),
     field('Sies som (uttale)', spokenIn, 'Tomt = teksten leses.'),
     field('Ordklasse / farge', clsSel),
+    cell.person ? h('div', { class: 'field' }, h('span', { class: 'field-label' }, 'Hvem er på jobb i dag?'),
+      h('button', { class: `btn${cell.onDutyDate === todayISO() ? ' on' : ''}`, onclick: () => change(() => { if (cell.onDutyDate === todayISO()) delete cell.onDutyDate; else cell.onDutyDate = todayISO(); }) },
+        cell.onDutyDate === todayISO() ? '✓ På jobb i dag (trykk for å fjerne)' : 'Legg til som «på jobb i dag»'),
+      h('small', {}, 'Gjelder bare i dag. Vises for bruker under Personale → «Hvem er på jobb i dag?».')) : null,
     h('div', { class: 'field' }, h('span', { class: 'field-label' }, 'Symbol'),
       h('div', { class: 'sym-row' }, preview,
         h('div', { class: 'col' },
@@ -199,8 +247,10 @@ function renderPanel() {
     h('div', { class: 'row wrap ep-foot' },
       h('button', { class: 'btn', onclick: () => change(() => { cell.hidden = !cell.hidden; }) }, cell.hidden ? '👁 Vis knappen' : '🙈 Skjul knappen'),
       cell.action?.type !== 'folder' ? h('button', { class: 'btn danger', onclick: async () => {
-        if (!(await confirmDialog(`Slette «${cell.label}»? Ruten blir tom. Du kan angre.`, { ok: 'Slett', danger: true }))) return;
-        pushUndo(); page.cells[ed.selected] = null; ed.selected = null; commit();
+        const photo = cell.userCard && cell.symbol?.src === 'photo';
+        if (!(await confirmDialog(photo ? `Slette «${cell.label}»? Bildet fjernes også fra iPaden og kan ikke hentes tilbake.` : `Slette «${cell.label}»? Ruten blir tom. Du kan angre.`, { ok: 'Slett', danger: true }))) return;
+        if (photo) { await del('media', cell.symbol.ref); ed.undo = []; ed.redo = []; } else pushUndo();
+        page.cells[ed.selected] = null; ed.selected = null; commit();
       } }, 'Slett') : null),
   ));
 }

@@ -1,8 +1,9 @@
 // Felles tilstand for appen
 import { get, put, addSnapshot } from './store.js';
 import { DEFAULT_TOUCH } from './touch-guard.js';
+import { dutyPage, DUTY_ID } from './vocab.js';
 
-export const APP_VERSION = '0.1.0';
+export const APP_VERSION = '0.3.0';
 
 export const state = {
   profile: null,
@@ -43,7 +44,11 @@ export const saveProfile = () => put('kv', 'profile', state.profile);
 export const saveBoard = () => put('kv', 'board', state.board);
 export const snapshot = (reason) => addSnapshot(reason, { board: state.board, profile: { ...state.profile, lockHash: undefined, lockSalt: undefined } });
 
-export const currentPage = () => state.board.pages[state.pageStack.at(-1)] || state.board.pages.home;
+export const currentPage = () => {
+  const id = state.pageStack.at(-1);
+  if (id === DUTY_ID) return dutyPage(state.board);
+  return state.board.pages[id] || state.board.pages.home;
+};
 
 const listeners = new Set();
 export const onRender = (fn) => listeners.add(fn);

@@ -1,14 +1,16 @@
 // PrateBoks v1 – hovedmodul (tm-modus)
 import { requestPersistence } from './store.js';
-import { loadVocab, defaultBoard } from './vocab.js';
-import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION } from './state.js';
+import { loadVocab, defaultBoard, upgradeBoard, BOARD_VERSION, DUTY_ID } from './vocab.js';
+import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION, snapshot } from './state.js';
 import { renderGrid } from './board-view.js';
 import { attachTouchGuard } from './touch-guard.js';
 import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './speech.js';
 import { symbolUrl } from './symbols.js';
 import { h, toast } from './ui.js';
-import { openAdultMenu, runSetupWizard, backupReminder } from './adult.js';
+import { openAdultMenu, runSetupWizard, backupReminder, openPlannerView } from './adult.js';
+import { defaultProfile, saveProfile } from './state.js';
 import { renderEditor, handleEditTap } from './editor.js';
+import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
 
 const $ = (s) => document.querySelector(s);
 const gridEl = () => $('#grid');
@@ -38,12 +40,18 @@ function speakStrip() {
 // ---------- Navigasjon ----------
 function goHome() { state.pageStack = ['home']; render(); }
 function goBack() { if (state.pageStack.length > 1) state.pageStack.pop(); render(); }
-function openPage(id) { if (state.board.pages[id]) { state.pageStack.push(id); render(); } }
+function openPage(id) { if (state.board.pages[id] || id === DUTY_ID) { state.pageStack.push(id); render(); } }
 
 function renderNav() {
   const page = currentPage();
   const inFolder = state.pageStack.length > 1;
-  $('#page-title').textContent = page.id === 'home' ? (state.profile.displayName ? `${state.profile.displayName}` : 'Hjem') : page.name;
+  const title = $('#page-title');
+  if (page.id === 'home') title.textContent = state.profile.displayName ? `${state.profile.displayName}` : 'Hjem';
+  else {
+    // Brødsmulesti: «Alle kategorier › Mat › Middag» – siste ledd er uthevet
+    const names = state.pageStack.slice(1).map((id) => (id === DUTY_ID ? 'Hvem er på jobb i dag?' : state.board.pages[id]?.name)).filter(Boolean);
+    title.replaceChildren(...names.flatMap((n, i) => [i ? h('span', { class: 'crumb-sep' }, ' › ') : null, h('span', { class: i === names.length - 1 ? 'crumb-last' : 'crumb' }, n)]).filter(Boolean));
+  }
   $('#btn-back').disabled = !inFolder;
   $('#btn-home').classList.toggle('current', !inFolder);
   $('#btn-phrases').classList.toggle('current', page.id === 'fraser');
@@ -98,14 +106,28 @@ async function boot() {
   document.addEventListener('gesturestart', (e) => e.preventDefault());
   document.addEventListener('dblclick', (e) => e.preventDefault());
 
+  const share = await shareBoot(); // QR-tilkobling / hjelper-modus
+  if (share.stop) return;
+
   await loadVocab();
   await loadState();
-  if (!state.profile?.setupDone) {
+  const planner = new URLSearchParams(location.search).has('planlegger') || location.hash === '#planlegger';
+  if (!state.profile?.setupDone && planner) {
+    // Direkte til planleggervisningen: hopp over forside og veiviser (standardoppsett, ingen kode ennå)
+    state.profile = { ...defaultProfile(), setupDone: true };
+    await saveProfile();
+  } else if (!state.profile?.setupDone) {
     await runSetupWizard();
   }
   if (!state.board) {
     state.board = defaultBoard(state.profile.level);
     await saveBoard();
+  } else if ((state.board.version || 1) < BOARD_VERSION) {
+    // Ny tavlestruktur (v3). Den gamle tavla legges i Versjoner først.
+    await snapshot(`Før oppgradering til tavle v${BOARD_VERSION}`);
+    state.board = upgradeBoard(state.board);
+    await saveBoard();
+    setTimeout(() => toast('Tavla er oppdatert med flere ord og kategorier. Den gamle ligger under Versjoner.', 6000), 800);
   }
   requestPersistence();
   onRender(renderAll);
@@ -123,6 +145,8 @@ async function boot() {
     onActivate: activateCell,
   });
   render();
+  startShare();
+  if (planner) openPlannerView();
 
   backupReminder();
 

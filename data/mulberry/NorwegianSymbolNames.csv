@@ -12,15 +12,15 @@
 11;Advent_calendar;;Religion – generelt
 12;aerial_indoor;;Elektrisk – TV
 13;aerobics_dance;;Sport
-14;aeroplane;;Transport – luft
+14;aeroplane;fly;Transport – luft
 15;afraid_lady;;Mennesker – følelser
 16;afraid_man;redd;Mennesker – følelser
-17;after;;Beskrivende posisjon
-18;afternoon;;Beskrivende tid
+17;after;etterpå / etter;Beskrivende posisjon
+18;afternoon;ettermiddag;Beskrivende tid
 19;aftershave;;Helse – hygieneartikler
 20;aftershave_1;;Helse – hygieneartikler
 21;against;;Beskrivende posisjon
-22;ahead;;Beskrivende posisjon
+22;ahead;frem;Beskrivende posisjon
 23;air_person_1a;;Mennesker – yrker
 24;air_person_1b;;Mennesker – yrker
 25;air_person_2a;;Mennesker – yrker
@@ -33,17 +33,17 @@
 32;algebra_class;;Tall – aktivitet
 33;algebra_formula;;Tall – aktivitet
 34;almond;;Mat – nøtter
-35;ambulance;;Transport – vei
+35;ambulance;ambulanse;Transport – vei
 36;angel;;Religion – personer
 37;angry_lady;;Mennesker – følelser
 38;angry_man;sint;Mennesker – følelser
 39;ankle;;Helse – kroppsdeler
-40;answer;;Tall – aktivitet
-41;ant;;Dyr – edderkopper og insekter
+40;answer;svare;Tall – aktivitet
+41;ant;maur;Dyr – edderkopper og insekter
 42;ant_eater;;Dyr – pattedyr
 43;antelope;;Dyr – pattedyr
 44;apple;eple;Mat – frukt
-45;apple_juice;;Drikke – typer
+45;apple_juice;eplejuice;Drikke – typer
 46;apricot;;Mat – frukt
 47;apron;;Verktøy – verksted
 48;aquarium;;Dyr – leveområder
@@ -55,47 +55,47 @@
 54;arms;;Helse – kroppsdeler
 55;armwrestle_,_to;;Fritid – spill
 56;army_tank;;Militært
-57;around;;Beskrivende retning
+57;around;rundt;Beskrivende retning
 58;arrow_keys;;Datamaskin – ikoner
 59;art;;Kunst – lage
 60;art_class;;Arbeid og skole – timeplan
 61;art_room;;Bygning – skole
 62;artichoke;;Mat – grønnsaker og salat
-63;artist_palette;;Kunst – lage
+63;artist_palette;kunstner;Kunst – lage
 64;Ash_Wednesday;;Religion – høytid
 65;asparagus;;Mat – grønnsaker og salat
-66;assembly;;Arbeid og skole – timeplan
+66;assembly;samling;Arbeid og skole – timeplan
 67;at_key;;Datamaskin – ikoner
 68;atom;;Naturfag
 69;aubergine;;Mat – grønnsaker og salat
-70;aunt_maternal;;Mennesker – relasjoner
+70;aunt_maternal;tante;Mennesker – relasjoner
 71;aunt_paternal;;Mennesker – relasjoner
 72;auroscope;;Helse – medisinsk utstyr
-73;autumn;;Beskrivende tid
-74;avocado;;Mat – grønnsaker og salat
-75;awake;;Beskrivende tilstand
-76;away;;Beskrivende retning
+73;autumn;høst;Beskrivende tid
+74;avocado;avokado;Mat – grønnsaker og salat
+75;awake;våken;Beskrivende tilstand
+76;away;borte;Beskrivende retning
 77;B;;Alfabet
 78;b_-_lower_case;;Alfabet
-79;baby;;Mennesker – beskrivelse
+79;baby;baby;Mennesker – beskrivelse
 80;baby_oil;;Helse – hygieneartikler
 81;baby_powder;;Helse – hygieneartikler
 82;back;rygg;Helse – kroppsdeler
 83;back_1;;Helse – kroppsdeler
-84;back_ache;;Helse – sykdom og plager
-85;back_garden;;Bygning – hage og gård
+84;back_ache;vondt i ryggen;Helse – sykdom og plager
+85;back_garden;hage;Bygning – hage og gård
 86;backstop;;Sport – utstyr
-87;backwards;;Beskrivende retning
-88;bacon;;Mat – kjøtt
-89;bad;;Beskrivende tilstand
+87;backwards;tilbake;Beskrivende retning
+88;bacon;bacon;Mat – kjøtt
+89;bad;dårlig;Beskrivende tilstand
 90;badger;;Dyr – pattedyr
 91;badger_2;;Dyr – pattedyr
 92;badminton;;Sport
 93;badminton_racket;;Sport – utstyr
 94;bagel;;Mat – brød og bakst
 95;bagel_2;;Mat – brød og bakst
-96;bake_,_to;;Mat – kjøkkenhandlinger
-97;baked_beans;;Mat – grønnsaker og salat
+96;bake_,_to;bake;Mat – kjøkkenhandlinger
+97;baked_beans;baked beans;Mat – grønnsaker og salat
 98;baked_beans_2;;Mat – grønnsaker og salat
 99;baker_1a;;Mennesker – yrker
 100;baker_1b;;Mennesker – yrker
@@ -106,14 +106,14 @@
 105;ball;ball;Fritid – leker
 106;ball_beach;;Fritid – leker
 107;ball_pool;;Fritid – leker
-108;balloon;;Feiring – ting
+108;balloon;ballong;Feiring – ting
 109;banana;banan;Mat – frukt
 110;banana_bunch;;Mat – frukt
-111;bank;;Penger
+111;bank;bank;Penger
 112;bank_card;;Penger
 113;banquet_buffet;;Mat – måltider og småmat
 114;bap;;Mat – brød og bakst
-115;barbeque;;Bygning – hage og gård
+115;barbeque;grillplass;Bygning – hage og gård
 116;barbeque_,_to;;Mat – kjøkkenhandlinger
 117;base_rock;;Naturfag – miljø
 118;baseball_base;;Sport – utstyr
@@ -123,11 +123,11 @@
 122;baseball_player;;Sport
 123;basket;;Bygning – innhold
 124;basket_2;;Bygning – innhold
-125;basketball;;Sport
+125;basketball;basketball;Sport
 126;basketball_ball;;Sport – utstyr
 127;basketball_game;;Sport
 128;bat;;Dyr – pattedyr
-129;bath;;Bygning – innhold
+129;bath;badekar;Bygning – innhold
 130;bath_animal_,_to;;Dyr – stell
 131;bath_mat;;Bygning – innhold
 132;bathe_,_to;bade;Helse – personlig hygiene
@@ -135,21 +135,21 @@
 134;battery_1a;;Elektrisk – generelt
 135;battery_2;;Elektrisk – generelt
 136;battery_2a;;Elektrisk – generelt
-137;beach;;Ferie og reise
+137;beach;strand;Ferie og reise
 138;beach_bag;;Klær – tilbehør
 139;beach_towel;;Ferie og reise
-140;beads;;Fritid – leker
+140;beads;perle;Fritid – leker
 141;beak;;Dyr – kjennetegn
 142;beaker_1;;Naturfag
 143;beaker_2;;Naturfag
 144;beanbag;;Fritid – leker
 145;beans_on_toast;;Mat – måltider og småmat
 146;beansprouts;;Mat – grønnsaker og salat
-147;bear;;Dyr – pattedyr
+147;bear;bjørn;Dyr – pattedyr
 148;bed_four_poster;;Bygning – møbler
 149;bed_time;;Beskrivende tid
 150;bee_bumble;;Dyr – edderkopper og insekter
-151;bee_honey;;Dyr – edderkopper og insekter
+151;bee_honey;bie;Dyr – edderkopper og insekter
 152;beef;;Mat – kjøtt
 153;beehive;;Dyr – leveområder
 154;beer;;Drikke – typer
@@ -158,18 +158,18 @@
 157;beetroot;;Mat – grønnsaker og salat
 158;before;;Beskrivende posisjon
 159;begin_start;;Beskrivende retning
-160;behind;;Beskrivende posisjon
+160;behind;bak;Beskrivende posisjon
 161;bell;;Bygning – innhold
-162;below;;Beskrivende posisjon
-163;belt;;Klær – generelt
+162;below;under;Beskrivende posisjon
+163;belt;belte;Klær – generelt
 164;bench;;Bygning – hage og gård
 165;bendy;;Naturfag
 166;bendy_1;;Naturfag
-167;berry;;Mat – frukt
-168;beside_next_to;;Beskrivende posisjon
-169;between;;Beskrivende posisjon
+167;berry;bær;Mat – frukt
+168;beside_next_to;ved siden av;Beskrivende posisjon
+169;between;mellom;Beskrivende posisjon
 170;bib;;Klær – generelt
-171;bicycle;;Transport – vei
+171;bicycle;sykkel;Transport – vei
 172;big_mac_switch;;Kommunikasjonshjelpemidler
 173;big_wheel;;Ferie og reise
 174;bikini;;Klær – generelt
@@ -177,18 +177,18 @@
 176;bin_bags;;Bygning – innhold
 177;bingo;;Fritid – spill
 178;bingo_marker;;Fritid – spill
-179;bird;;Dyr – fugler
+179;bird;fugl;Dyr – fugler
 180;bird_bath;;Dyr – leveområder
 181;bird_cage;;Dyr – leveområder
 182;bird_feeder;;Dyr – leveområder
 183;bird_seed;;Dyr – fôring
-184;birthday_cake;;Feiring – ting
+184;birthday_cake;bursdag;Feiring – ting
 185;birthday_card;;Feiring – ting
 186;biscuit_chocolate_chip;;Mat – brød og bakst
 187;biscuits;kjeks;Mat – brød og bakst
-188;black;;Kunst – farger
+188;black;svart;Kunst – farger
 189;blackberry;;Mat – frukt
-190;blackboard;;Bygning – utstyr og apparater
+190;blackboard;tavle;Bygning – utstyr og apparater
 191;blackcurrant_juice;;Drikke – typer
 192;blackcurrants;;Mat – frukt
 193;bladder;;Helse – kroppsdeler
@@ -200,13 +200,13 @@
 199;blind;;Mennesker – beskrivelse
 200;blind_2;;Mennesker – beskrivelse
 201;blinds;;Bygning – innhold
-202;blood_pressure;;Helse – sykdom og plager
+202;blood_pressure;blodtrykk;Helse – sykdom og plager
 203;blouse;;Klær – generelt
-204;blue;;Kunst – farger
-205;blue_dark;;Kunst – farger
-206;blue_light;;Kunst – farger
+204;blue;blå;Kunst – farger
+205;blue_dark;mørkeblå;Kunst – farger
+206;blue_light;lyseblå;Kunst – farger
 207;blusher;;Helse – hygieneartikler
-208;boat;;Transport – vann
+208;boat;båt;Transport – vann
 209;bobble_hat;;Klær – generelt
 210;boccia;;Sport
 211;boccia_chute;;Sport – utstyr
@@ -214,14 +214,14 @@
 213;bolt;;Verktøy – verksted
 214;bone;;Dyr – fôring
 215;bone_2;;Helse – kroppsdeler
-216;bonfire;;Bygning – hage og gård
+216;bonfire;bål;Bygning – hage og gård
 217;Bonfire_Night;;Feiring – arrangement
 218;book_end;;Bygning – innhold
 219;book_ends;;Bygning – innhold
-220;book_shelf;;Bygning – møbler
+220;book_shelf;hylle;Bygning – møbler
 221;bookcase;;Bygning – møbler
 222;bootees;;Klær – generelt
-223;boots;;Klær – generelt
+223;boots;støvler;Klær – generelt
 224;both;;Beskrivende mengde
 225;bottom;;Beskrivende posisjon
 226;bottom_2;;Beskrivende posisjon
@@ -229,9 +229,9 @@
 228;bow;;Klær – tilbehør
 229;bow_and_arrow;;Sport – utstyr
 230;bow_tie;;Klær – tilbehør
-231;bowl;;Mat – kjøkkenutstyr
+231;bowl;skål;Mat – kjøkkenutstyr
 232;bowler_1;;Sport
-233;bowling;;Sport
+233;bowling;bowling;Sport
 234;bowling_ball;;Sport – utstyr
 235;bowling_gutter;;Sport – utstyr
 236;bowling_pins;;Sport – utstyr
@@ -242,25 +242,25 @@
 241;bra;;Klær – generelt
 242;bracelet_1;;Klær – smykker
 243;bracelet_2;;Klær – smykker
-244;brain;;Helse – kroppsdeler
+244;brain;hjerne;Helse – kroppsdeler
 245;branch;;Planter og trær
 246;brazil_nut;;Mat – nøtter
 247;bread;brød;Mat – brød og bakst
 248;bread_crumbs;;Mat – brød og bakst
-249;bread_roll;;Mat – brød og bakst
+249;bread_roll;rundstykke;Mat – brød og bakst
 250;bread_roll_2;;Mat – brød og bakst
 251;bread_roll_3;;Mat – brød og bakst
 252;bread_roll_filled;;Mat – brød og bakst
 253;bread_roll_granary;;Mat – brød og bakst
-254;bread_slice;;Mat – brød og bakst
+254;bread_slice;brødskive;Mat – brød og bakst
 255;bread_sliced;;Mat – brød og bakst
 256;breafkfast_continental_1;;Mat – måltider og småmat
 257;breafkfast_continental_2;;Mat – måltider og småmat
 258;breafkfast_fried;;Mat – måltider og småmat
 259;break_,_to;;Beskrivende tilstand
-260;break_2;;Beskrivende tilstand
+260;break_2;pause;Beskrivende tilstand
 261;break_egg_,_to;;Mat – kjøkkenhandlinger
-262;break_time_1;;Arbeid og skole – timeplan
+262;break_time_1;friminutt;Arbeid og skole – timeplan
 263;break_time_2;;Arbeid og skole – timeplan
 264;breakfast_1;frokost;Mat – måltider og småmat
 265;breakfast_2;;Mat – måltider og småmat
@@ -270,72 +270,72 @@
 269;breakfast_6;;Mat – måltider og småmat
 270;breakfast_time;;Beskrivende tid
 271;breakfast_time_1;;Beskrivende tid
-272;bricks;;Fritid – leker
+272;bricks;klosser;Fritid – leker
 273;bridle;;Dyr – stell
 274;briefcase_1;;Klær – tilbehør
 275;briefcase_2;;Klær – tilbehør
 276;bright;;Elektrisk – generelt
 277;bright_room;;Beskrivende tilstand
 278;broad_beans;;Mat – grønnsaker og salat
-279;broccoli;;Mat – grønnsaker og salat
+279;broccoli;brokkoli;Mat – grønnsaker og salat
 280;broken;;Beskrivende tilstand
 281;broken_bone;;Helse – sykdom og plager
 282;brooch;;Klær – smykker
-283;broom;;Bygning – innhold
+283;broom;kost;Bygning – innhold
 284;broomstick;;Feiring – ting
-285;brother;;Mennesker – relasjoner
-286;brown;;Kunst – farger
+285;brother;bror;Mennesker – relasjoner
+286;brown;brun;Kunst – farger
 287;brush_animal_,_to;;Dyr – stell
-288;brush_hair_,_to;;Helse – personlig hygiene
-289;brush_teeth_,_to;;Helse – personlig hygiene
+288;brush_hair_,_to;kamme håret;Helse – personlig hygiene
+289;brush_teeth_,_to;pusse tenner;Helse – personlig hygiene
 290;brussel_sprouts;;Mat – grønnsaker og salat
 291;bubble_bath;;Helse – hygieneartikler
 292;bubble_gum_-_blow;;Mat – godteri og dessert
 293;bubble_mixture;;Fritid – leker
 294;bubble_wand;;Fritid – leker
 295;bubble_wrap;;Arbeid og skole – skrivesaker
-296;bubbles;;Fritid – leker
+296;bubbles;bobler;Fritid – leker
 297;bubbles_blow;;Fritid – leker
-298;bucket;;Fritid – leker
+298;bucket;spann;Fritid – leker
 299;buckle;;Klær – tilbehør
 300;bud;;Planter og trær
 301;budgie;;Dyr – fugler
 302;buffalo;;Dyr – pattedyr
 303;bulb_holder;;Elektrisk – generelt
 304;bulb_holder_2;;Elektrisk – generelt
-305;bumpy;;Beskrivende form
+305;bumpy;ru;Beskrivende form
 306;bun_-_hot_cross;;Mat – brød og bakst
-307;bun_currant;;Mat – brød og bakst
+307;bun_currant;bolle;Mat – brød og bakst
 308;bunk_beds;;Bygning – møbler
 309;burn;;Helse – sykdom og plager
 310;bus;buss;Fritid – leker
 311;bus_double_decker;;Transport – vei
 312;bus_single_decker;;Transport – vei
-313;bush;;Planter og trær
+313;bush;busk;Planter og trær
 314;busy;;Mennesker – beskrivelse
-315;butter;;Mat – meieri
-316;butterfly;;Dyr – edderkopper og insekter
+315;butter;smør;Mat – meieri
+316;butterfly;sommerfugl;Dyr – edderkopper og insekter
 317;butternut_squash;;Mat – grønnsaker og salat
 318;button;;Klær – tilbehør
 319;C;;Alfabet
 320;c_-_lower_case;;Alfabet
-321;cabbage;;Mat – grønnsaker og salat
+321;cabbage;kål;Mat – grønnsaker og salat
 322;cable_tv;;Elektrisk – TV
 323;cactus;;Planter og trær
-324;cafe;;Mat – spising og mating
+324;cafe;kafé;Mat – spising og mating
 325;cafe_2;;Mat – spising og mating
 326;cage;;Dyr – leveområder
-327;cake;;Mat – brød og bakst
+327;cake;kake;Mat – brød og bakst
 328;cake_bar;;Mat – brød og bakst
 329;cake_case;;Mat – kjøkkenutstyr
-330;cake_cup_cake;;Mat – brød og bakst
+330;cake_cup_cake;muffins;Mat – brød og bakst
 331;cake_mix;;Mat – brød og bakst
 332;cake_slice;;Mat – brød og bakst
 333;cake_slice_2;;Mat – brød og bakst
 334;cake_sponge;;Mat – brød og bakst
 335;cake_tin;;Mat – kjøkkenutstyr
 336;calculator;;Arbeid og skole – skrivesaker
-337;calendar;;Arbeid og skole – timeplan
+337;calendar;kalender;Arbeid og skole – timeplan
 338;calendar_month;;Beskrivende tid
 339;calf;;Helse – kroppsdeler
 340;camel;;Dyr – pattedyr
@@ -349,12 +349,12 @@
 348;candy_floss;;Mat – godteri og dessert
 349;candy_hearts;;Mat – godteri og dessert
 350;canoe;;Transport – vann
-351;cap;;Klær – generelt
+351;cap;caps;Klær – generelt
 352;car;bil;Transport – vei
 353;car_2;;Transport – vei
 354;car_boot;;Transport – vei
 355;car_bumper;;Transport – vei
-356;car_mechanic_1a;;Mennesker – yrker
+356;car_mechanic_1a;bilmekaniker;Mennesker – yrker
 357;car_mechanic_1b;;Mennesker – yrker
 358;car_mechanic_2a;;Mennesker – yrker
 359;car_mechanic_2b;;Mennesker – yrker
@@ -364,9 +364,9 @@
 363;carbohydrates;;Mat – kosthold
 364;card;;Feiring – ting
 365;cardboard;;Arbeid og skole – skrivesaker
-366;care_assistant_1a;;Mennesker – yrker
+366;care_assistant_1a;personale;Mennesker – yrker
 367;care_assistant_1b;;Mennesker – yrker
-368;care_assistant_2a;;Mennesker – yrker
+368;care_assistant_2a;assistent;Mennesker – yrker
 369;care_assistant_2b;;Mennesker – yrker
 370;care_assistant_3a;;Mennesker – yrker
 371;care_assistant_3b;;Mennesker – yrker
@@ -376,12 +376,12 @@
 375;care_assistant_5b;;Mennesker – yrker
 376;care_assistant_6a;;Mennesker – yrker
 377;care_assistant_6b;;Mennesker – yrker
-378;caretaker_1a;;Mennesker – yrker
+378;caretaker_1a;vaktmester;Mennesker – yrker
 379;caretaker_1b;;Mennesker – yrker
 380;caretaker_2a;;Mennesker – yrker
 381;caretaker_2b;;Mennesker – yrker
 382;carol_singer;;Religion – personer
-383;carpenter_1a;;Mennesker – yrker
+383;carpenter_1a;snekker;Mennesker – yrker
 384;carpenter_1b;;Mennesker – yrker
 385;carpenter_2a;;Mennesker – yrker
 386;carpenter_2b;;Mennesker – yrker
@@ -391,29 +391,29 @@
 390;carton_2;;Drikke – beholdere og mål
 391;cash_point;;Penger
 392;cashew;;Mat – nøtter
-393;casserole;;Mat – kjøkkenutstyr
+393;casserole;gryte;Mat – kjøkkenutstyr
 394;casserole_1;;Mat – kjøkkenutstyr
 395;casserole_2;;Mat – kjøkkenutstyr
 396;cassette_tape;;Elektrisk – medier
 397;castle;;Bygning – offentlige
 398;castor_sugar;;Mat – ingredienser
-399;cat;;Dyr – pattedyr
+399;cat;katt;Dyr – pattedyr
 400;cat_bed;;Dyr – leveområder
 401;cat_biscuits;;Dyr – fôring
 402;cat_food;;Dyr – fôring
 403;caterpillar;;Dyr – edderkopper og insekter
 404;catherine_wheel;;Feiring – ting
-405;cauliflower;;Mat – grønnsaker og salat
+405;cauliflower;blomkål;Mat – grønnsaker og salat
 406;cctv;;Elektrisk – medier
 407;CD_player_personal;;Elektrisk – medier
 408;ceiling;;Bygning – konstruksjon
 409;ceiling_light;;Bygning – konstruksjon
 410;celebrate_2_,_to;;Feiring – arrangement
 411;celebrate_3_,_to;;Feiring – arrangement
-412;celebrate_birthday;;Feiring – arrangement
+412;celebrate_birthday;fødselsdag;Feiring – arrangement
 413;celebration;;Feiring – arrangement
 414;celeriac;;Mat – grønnsaker og salat
-415;celery;;Mat – grønnsaker og salat
+415;celery;selleri;Mat – grønnsaker og salat
 416;cement_mixer;;Verktøy – verksted
 417;centipede;;Dyr – edderkopper og insekter
 418;cereal;;Mat – brød og bakst
@@ -421,9 +421,9 @@
 420;cereal_box_bran;;Mat – brød og bakst
 421;cereal_box_museli;;Mat – brød og bakst
 422;cereal_bran;;Mat – brød og bakst
-423;cereal_museli;;Mat – brød og bakst
+423;cereal_museli;frokostblanding;Mat – brød og bakst
 424;certificate;;Arbeid og skole – utdanning
-425;chair;;Bygning – møbler
+425;chair;stol;Bygning – møbler
 426;chair_computer;;Bygning – møbler
 427;chair_dining;;Bygning – møbler
 428;chair_wing_back;;Bygning – møbler
@@ -448,15 +448,15 @@
 447;cheese_stilton;;Mat – meieri
 448;cheetah;;Dyr – pattedyr
 449;cheque_book;;Penger
-450;cherry;;Mat – frukt
+450;cherry;kirsebær;Mat – frukt
 451;chest_female;;Helse – kroppsdeler
-452;chest_male;;Helse – kroppsdeler
+452;chest_male;bryst;Helse – kroppsdeler
 453;chest_of_drawers;;Bygning – møbler
 454;chestnuts;;Mat – nøtter
-455;chewing_gum;;Mat – godteri og dessert
+455;chewing_gum;tyggegummi;Mat – godteri og dessert
 456;chewy_tube;;Mat – spising og mating
 457;chick;;Dyr – fugler
-458;chicken;;Mat – fjærfe
+458;chicken;kylling;Mat – fjærfe
 459;chicken_breast;;Mat – fjærfe
 460;chicken_deep_fried;;Mat – fjærfe
 461;chicken_house;;Dyr – leveområder
@@ -476,7 +476,7 @@
 475;chipmunk;;Dyr – pattedyr
 476;chipmunk_2;;Dyr – pattedyr
 477;chipmunk_3;;Dyr – pattedyr
-478;chips;;Mat – grønnsaker og salat
+478;chips;pommes frites;Mat – grønnsaker og salat
 479;chips_packet;;Mat – grønnsaker og salat
 480;chisel;;Verktøy – verksted
 481;chocolate;sjokolade;Mat – godteri og dessert
@@ -498,15 +498,15 @@
 497;Christmas_lights;;Feiring – ting
 498;Christmas_pudding;;Mat – brød og bakst
 499;Christmas_sock;;Feiring – ting
-500;Christmas_tree;;Feiring – ting
+500;Christmas_tree;juletre;Feiring – ting
 501;Christmas_wreath;;Feiring – ting
-502;church;;Bygning – offentlige
+502;church;kirke;Bygning – offentlige
 503;cigarette;;Fritid – generelt
-504;circle;;Beskrivende form
+504;circle;sirkel;Beskrivende form
 505;circle_time;;Arbeid og skole – timeplan
 506;circuit;;Elektrisk – generelt
 507;clamp;;Verktøy – verksted
-508;class_room;;Bygning – skole
+508;class_room;klasse;Bygning – skole
 509;claw;;Dyr – kjennetegn
 510;clay;;Naturfag
 511;clean_dishes;;Beskrivende tilstand
@@ -514,7 +514,7 @@
 513;clean_room;;Beskrivende tilstand
 514;clean_shoes_,_to;;Bygning – husarbeid
 515;clean_window_,_to;;Bygning – husarbeid
-516;cleaner_1a;;Mennesker – yrker
+516;cleaner_1a;renholder;Mennesker – yrker
 517;cleaner_1b;;Mennesker – yrker
 518;cleaner_2a;;Mennesker – yrker
 519;cleaner_2b;;Mennesker – yrker
@@ -526,7 +526,7 @@
 525;clip_nails_,_to;;Helse – personlig hygiene
 526;clipboard;;Kunst – lage
 527;clock;;Elektrisk – generelt
-528;clock_radio;;Elektrisk – generelt
+528;clock_radio;radio;Elektrisk – generelt
 529;close_to;;Beskrivende posisjon
 530;closed;;Beskrivende posisjon
 531;closed_shop;;Bygning – butikk
@@ -543,14 +543,14 @@
 542;cloudy;;Miljø – vær
 543;clover;;Planter og trær
 544;coach;;Transport – vei
-545;coat;;Klær – generelt
+545;coat;vinterjakke;Klær – generelt
 546;coated_spoon;;Mat – spising og mating
 547;cockatiel;;Dyr – fugler
 548;cockerel;;Dyr – fugler
 549;coconut;;Mat – nøtter
 550;coffee;kaffe;Drikke – typer
 551;coffee_instant;;Drikke – typer
-552;coffee_maker;;Mat – kjøkkenutstyr
+552;coffee_maker;kaffetrakter;Mat – kjøkkenutstyr
 553;coffee_table;;Bygning – møbler
 554;colander;;Mat – kjøkkenutstyr
 555;collar_1;;Klær – generelt
@@ -573,7 +573,7 @@
 572;communication_book;;Kommunikasjonshjelpemidler
 573;communication_book_portable;;Kommunikasjonshjelpemidler
 574;communication_device;;Kommunikasjonshjelpemidler
-575;computer_1;nettbrett;Elektrisk – datamaskin
+575;computer_1;datamaskin;Elektrisk – datamaskin
 576;computer_2;;Elektrisk – datamaskin
 577;computer_art;;Elektrisk – datamaskin
 578;computer_cable;;Elektrisk – datamaskin
@@ -590,17 +590,17 @@
 589;concentrating_lady;;Mennesker – følelser
 590;concentrating_man;;Mennesker – følelser
 591;confused_lady;;Mennesker – følelser
-592;confused_man;;Mennesker – følelser
+592;confused_man;forvirret;Mennesker – følelser
 593;conical_flask;;Mat – kjøkkenutstyr
 594;connection;;Elektrisk – datamaskin
 595;cook_,_to;lage mat;Mat – kjøkkenhandlinger
-596;cook_chef_1a;;Mennesker – yrker
+596;cook_chef_1a;kokk;Mennesker – yrker
 597;cook_chef_1b;;Mennesker – yrker
 598;cook_chef_2a;;Mennesker – yrker
 599;cook_chef_2b;;Mennesker – yrker
 600;cook_school_1a;;Mennesker – yrker
 601;cook_school_1b;;Mennesker – yrker
-602;cooker;;Mat – kjøkkenutstyr
+602;cooker;komfyr;Mat – kjøkkenutstyr
 603;cooking_oil;;Mat – ingredienser
 604;copy;;Datamaskin – ikoner
 605;corned_beef;;Mat – kjøtt
@@ -608,7 +608,7 @@
 607;corner_cabinet_2;;Bygning – møbler
 608;cornet;;Mat – godteri og dessert
 609;cornflakes;;Mat – brød og bakst
-610;correct;;Beskrivende tilstand
+610;correct;ja;Beskrivende tilstand
 611;correct_thought;;Mennesker – beskrivelse
 612;cot;;Bygning – møbler
 613;cottage_cheese;;Mat – meieri
@@ -804,7 +804,7 @@
 803;country_Zambia;;Land – kart
 804;courgette;;Mat – grønnsaker og salat
 805;cover_food_,_to;;Mat – kjøkkenhandlinger
-806;cow;;Dyr – pattedyr
+806;cow;ku;Dyr – pattedyr
 807;cow_shed;;Dyr – leveområder
 808;crab;;Dyr – skalldyr og bløtdyr
 809;cracker;;Feiring – ting
@@ -814,7 +814,7 @@
 813;crane;;Verktøy – verksted
 814;crane_fly;;Dyr – edderkopper og insekter
 815;crayon;;Arbeid og skole – skrivesaker
-816;cream;;Mat – meieri
+816;cream;krem;Mat – meieri
 817;cream_2;;Mat – meieri
 818;cream_ointment;;Helse – hygieneartikler
 819;creme_fraiche;;Mat – meieri
@@ -822,10 +822,10 @@
 821;cricket_2;;Dyr – edderkopper og insekter
 822;cricket_ball;;Sport – utstyr
 823;cricket_bowler;;Sport
-824;crisp_bread;;Mat – måltider og småmat
-825;crisps;;Mat – måltider og småmat
+824;crisp_bread;knekkebrød;Mat – måltider og småmat
+825;crisps;potetgull;Mat – måltider og småmat
 826;crisps_cheese_puffs;;Mat – måltider og småmat
-827;crocodile;;Dyr – krypdyr og amfibier
+827;crocodile;krokodille;Dyr – krypdyr og amfibier
 828;crocodile_2;;Dyr – krypdyr og amfibier
 829;croissant;;Mat – brød og bakst
 830;crooked;;Beskrivende form
@@ -838,18 +838,18 @@
 837;crunchy;;Mat – spising og mating
 838;crush_,_to;;Mat – kjøkkenhandlinger
 839;crush_garlic_,_to;;Mat – kjøkkenhandlinger
-840;crutches;;Helse – medisinsk utstyr
+840;crutches;krykker;Helse – medisinsk utstyr
 841;crutches_1;;Helse – medisinsk utstyr
-842;cucumber;;Mat – grønnsaker og salat
+842;cucumber;agurk;Mat – grønnsaker og salat
 843;cup_non_spill;kopp;Mat – spising og mating
 844;cupboard;;Bygning – møbler
 845;curly;;Beskrivende form
 846;curly_hair;;Mennesker – beskrivelse
 847;currants;;Mat – frukt
 848;curry;;Mat – måltider og småmat
-849;curtains;;Bygning – innhold
+849;curtains;gardin;Bygning – innhold
 850;cushion_2;;Bygning – møbler
-851;cut;;Helse – sykdom og plager
+851;cut;sår;Helse – sykdom og plager
 852;cut_and_paste;;Kunst – lage
 853;cycle_,_to;sykle;Sport
 854;cycle_helmet;;Klær – sport
@@ -864,32 +864,32 @@
 863;darts;;Fritid – spill
 864;date;;Beskrivende tid
 865;dates;;Mat – frukt
-866;daughter;;Mennesker – relasjoner
-867;day;;Beskrivende tid
+866;daughter;datter;Mennesker – relasjoner
+867;day;dag;Beskrivende tid
 868;dead;;Beskrivende tilstand
 869;dead_plant;;Planter og trær
 870;decorate_cake_,_to;;Mat – kjøkkenhandlinger
 871;decorate_tree_,_to;;Feiring – arrangement
 872;deep;;Beskrivende mengde
 873;deep_fat_fryer;;Mat – kjøkkenutstyr
-874;deer;;Dyr – pattedyr
+874;deer;hjort;Dyr – pattedyr
 875;delicious_drink;;Mat – spising og mating
-876;delicious_food;;Mat – spising og mating
+876;delicious_food;god;Mat – spising og mating
 877;delivery_person_1a;;Mennesker – yrker
 878;delivery_person_1b;;Mennesker – yrker
 879;delivery_person_2a;;Mennesker – yrker
 880;delivery_person_2b;;Mennesker – yrker
 881;delivery_trolley;;Verktøy – verksted
 882;dental_floss;;Helse – hygieneartikler
-883;dentist_1a;;Mennesker – yrker
+883;dentist_1a;tannlege;Mennesker – yrker
 884;dentist_1b;;Mennesker – yrker
 885;dentist_2a;;Mennesker – yrker
 886;dentist_2b;;Mennesker – yrker
-887;deodorant;;Helse – hygieneartikler
+887;deodorant;deodorant;Helse – hygieneartikler
 888;deodorant_spray;;Helse – hygieneartikler
 889;desiring_lady;;Mennesker – følelser
 890;desiring_man;;Mennesker – følelser
-891;desk;;Bygning – møbler
+891;desk;pult;Bygning – møbler
 892;dessert;;Mat – godteri og dessert
 893;dessert_menu;;Mat – måltider og småmat
 894;diamond;;Beskrivende form
@@ -907,7 +907,7 @@
 906;dinner_time_1;;Beskrivende tid
 907;dinosaur;;Fritid – leker
 908;dip_food_,_to;;Mat – kjøkkenhandlinger
-909;dirty;;Beskrivende tilstand
+909;dirty;skittent;Beskrivende tilstand
 910;dirty_dishes;;Mat – kjøkkenutstyr
 911;disabled_sign;;Kommunikasjon – skilt
 912;disabled_toilet;;Bygning – offentlige
@@ -917,7 +917,7 @@
 916;dish_cloth;;Mat – kjøkkenutstyr
 917;dish_partitioned;;Mat – spising og mating
 918;dishes;;Mat – kjøkkenutstyr
-919;dishwasher;;Bygning – utstyr og apparater
+919;dishwasher;oppvaskmaskin;Bygning – utstyr og apparater
 920;dishwasher_powder;;Bygning – innhold
 921;dive_2_,_to;;Sport
 922;divide;;Tall – aktivitet
@@ -925,7 +925,7 @@
 924;doctor_1b;;Mennesker – yrker
 925;doctor_2a;;Mennesker – yrker
 926;doctor_2b;;Mennesker – yrker
-927;dog;;Dyr – pattedyr
+927;dog;hund;Dyr – pattedyr
 928;dog_basket;;Dyr – leveområder
 929;dog_bed;;Dyr – leveområder
 930;dog_biscuits;;Dyr – fôring
@@ -935,14 +935,14 @@
 934;dog_kennel;;Dyr – leveområder
 935;doidy_cup;;Mat – spising og mating
 936;doll;;Fritid – leker
-937;dolphin;;Dyr – fisk og sjøpattedyr
-938;donkey;;Dyr – pattedyr
-939;door;;Bygning – konstruksjon
+937;dolphin;delfin;Dyr – fisk og sjøpattedyr
+938;donkey;esel;Dyr – pattedyr
+939;door;dør;Bygning – konstruksjon
 940;door_2;;Bygning – konstruksjon
 941;double_bed;;Bygning – møbler
 942;doughnut;;Mat – brød og bakst
 943;dove;;Dyr – fugler
-944;down;;Beskrivende retning
+944;down;ned;Beskrivende retning
 945;download;;Datamaskin – ikoner
 946;dragonfly;;Dyr – edderkopper og insekter
 947;draining_board;;Bygning – møbler
@@ -950,16 +950,16 @@
 949;drama_class;;Arbeid og skole – timeplan
 950;drawer;;Bygning – møbler
 951;drawing_pin;;Arbeid og skole – skrivesaker
-952;dress;;Klær – generelt
+952;dress;kjole;Klær – generelt
 953;dresser;;Bygning – møbler
 954;dressing_gown;;Klær – generelt
 955;dressing_table;;Bygning – møbler
 956;dribble_football_,_to;;Sport
 957;drill_bit;;Verktøy – verksted
 958;drill_electric;;Verktøy – verksted
-959;drink;Drikke;Drikke – typer
-960;drink_,_to;drikke;Drikke – handlinger
-961;drink_cold;kald;Drikke – beskrivelse
+959;drink;drikke;Drikke – typer
+960;drink_,_to;;Drikke – handlinger
+961;drink_cold;;Drikke – beskrivelse
 962;drink_cold_2;;Drikke – beskrivelse
 963;drink_consistency_firm_spoon;;Mat – spising og mating
 964;drink_consistency_honey_cup;;Mat – spising og mating
@@ -971,15 +971,15 @@
 970;drink_small;;Drikke – beholdere og mål
 971;drinks;;Drikke – beskrivelse
 972;dropper_pipette;;Naturfag
-973;drum;;Musikk – instrumenter
+973;drum;trommer;Musikk – instrumenter
 974;drumsticks;;Fritid – leker
-975;dry;;Beskrivende tilstand
+975;dry;tørr;Beskrivende tilstand
 976;dry_face_,_to;;Helse – personlig hygiene
 977;dry_hair_,_to;;Helse – personlig hygiene
 978;dry_hair_2_,_to;;Helse – personlig hygiene
 979;dry_hands_,_to;;Helse – personlig hygiene
 980;dry_hands_2_,_to;;Helse – personlig hygiene
-981;duck;;Dyr – fugler
+981;duck;and;Dyr – fugler
 982;dumper_truck;;Transport – vei
 983;dust_,_to;;Bygning – husarbeid
 984;DVD_player;;Elektrisk – medier
@@ -1001,7 +1001,7 @@
 1000;earthworm;;Dyr – andre virvelløse
 1001;earwig;;Dyr – edderkopper og insekter
 1002;east;;Beskrivende retning
-1003;Easter_egg;;Feiring – ting
+1003;Easter_egg;påskeegg;Feiring – ting
 1004;Easter_egg_hunt;;Feiring – arrangement
 1005;egg;egg;Mat – egg
 1006;egg_boiled;;Mat – egg
@@ -1012,28 +1012,28 @@
 1011;egg_yolk;;Mat – egg
 1012;eggs;;Mat – egg
 1013;eggs_scrambled;;Mat – egg
-1014;eight;;Tall
+1014;eight;åtte;Tall
 1015;eight_dots;;Tall
 1016;eighteen;;Tall
 1017;eighth;;Beskrivende mengde
 1018;eighty;;Tall
 1019;either;;Beskrivende mengde
-1020;elbow;;Helse – kroppsdeler
+1020;elbow;albue;Helse – kroppsdeler
 1021;elearning;;Elektrisk – datamaskin
-1022;elephant;;Dyr – pattedyr
-1023;eleven;;Tall
+1022;elephant;elefant;Dyr – pattedyr
+1023;eleven;elleve;Tall
 1024;elf;;Feiring – ting
 1025;emagazine;;Elektrisk – datamaskin
-1026;email;;Datamaskin – ikoner
+1026;email;e-post;Datamaskin – ikoner
 1027;email_attachment;;Datamaskin – ikoner
 1028;email_send_,_to;;Datamaskin – ikoner
 1029;emery_board;;Helse – hygieneartikler
-1030;empty;;Beskrivende mengde
+1030;empty;tom;Beskrivende mengde
 1031;energy_monitor;;Elektrisk – generelt
 1032;engine;;Transport – vei
 1033;english;;Arbeid og skole – fag
 1034;english_class;;Arbeid og skole – timeplan
-1035;enough;;Beskrivende mengde
+1035;enough;nok;Beskrivende mengde
 1036;enter_,_to;;Beskrivende retning
 1037;enter_door_,_to;;Mennesker – handlinger
 1038;envelope;;Arbeid og skole – skrivesaker
@@ -1041,15 +1041,15 @@
 1040;even;;Beskrivende form
 1041;every;;Beskrivende mengde
 1042;excited_lady;;Mennesker – følelser
-1043;excited_man;;Mennesker – følelser
-1044;exercise_,_to;;Sport
+1043;excited_man;spent;Mennesker – følelser
+1044;exercise_,_to;trene;Sport
 1045;exit_,_to;;Beskrivende retning
 1046;exit_door_,_to;;Mennesker – handlinger
 1047;extension_lead;;Elektrisk – generelt
 1048;extra;;Beskrivende mengde
 1049;extra_2;;Beskrivende mengde
 1050;extra_large;;Beskrivende mengde
-1051;eye;;Helse – kroppsdeler
+1051;eye;øye;Helse – kroppsdeler
 1052;eye_drops;;Helse – medisinsk utstyr
 1053;eye_shadow;;Helse – hygieneartikler
 1054;eyebrow;;Helse – kroppsdeler
@@ -1065,19 +1065,19 @@
 1064;F;;Alfabet
 1065;f_-_lower_case;;Alfabet
 1066;fabric;;Naturfag
-1067;face_neutral_3;;Mennesker – følelser
+1067;face_neutral_3;ansikt;Mennesker – følelser
 1068;fairy;;Feiring – ting
-1069;family;;Mennesker – relasjoner
+1069;family;familie;Mennesker – relasjoner
 1070;family_2;;Mennesker – relasjoner
 1071;fancy;;Beskrivende tilstand
 1072;fangs;;Dyr – kjennetegn
-1073;farmer_1a;;Mennesker – yrker
+1073;farmer_1a;bonde;Mennesker – yrker
 1074;farmer_1b;;Mennesker – yrker
 1075;farmer_2a;;Mennesker – yrker
 1076;farmer_2b;;Mennesker – yrker
 1077;fast_2;;Beskrivende mengde
 1078;fat;;Mennesker – beskrivelse
-1079;Father_Christmas;;Feiring – ting
+1079;Father_Christmas;julenisse;Feiring – ting
 1080;Father_Christmas_sack;;Feiring – ting
 1081;fats;;Mat – kosthold
 1082;fats_high;;Mat – kosthold
@@ -1094,11 +1094,11 @@
 1093;female_side;;Mennesker – følelser
 1094;fennel;;Mat – grønnsaker og salat
 1095;ferret;;Dyr – pattedyr
-1096;ferry;;Transport – vann
+1096;ferry;ferge;Transport – vann
 1097;fibre_optic_lamp;;Fritid – leker
 1098;field;;Bygning – hage og gård
 1099;fifteen;;Tall
-1100;fifty;;Tall
+1100;fifty;femti;Tall
 1101;fifty_percent;;Beskrivende mengde
 1102;fig;;Mat – frukt
 1103;file;;Verktøy – verksted
@@ -1106,27 +1106,27 @@
 1105;filing_cabinet;;Bygning – møbler
 1106;filter_paper;;Naturfag
 1107;fin;;Dyr – kjennetegn
-1108;finger;;Helse – kroppsdeler
+1108;finger;finger;Helse – kroppsdeler
 1109;finger_painting;;Kunst – lage
 1110;finger_puppet;;Fritid – leker
 1111;fingernail;;Helse – kroppsdeler
 1112;fingernails;;Helse – kroppsdeler
 1113;fingers;;Helse – kroppsdeler
-1114;finish;ferdig;Beskrivende retning
+1114;finish;ferdig / Jeg er ferdig;Beskrivende retning
 1115;fir_tree;;Planter og trær
 1116;fire;;Beskrivende tilstand
 1117;fire_engine;;Transport – vei
 1118;fire_helmet;;Klær – generelt
 1119;fire_hose;;Verktøy – verksted
 1120;fireplace;;Bygning – konstruksjon
-1121;fireworks;;Feiring – ting
+1121;fireworks;fyrverkeri;Feiring – ting
 1122;fireworks_2;;Feiring – ting
 1123;first;;Beskrivende posisjon
 1124;first_2;;Beskrivende posisjon
 1125;first_aid_box;;Helse – medisinsk utstyr
 1126;first_base;;Sport – utstyr
-1127;fish;;Dyr – fisk og sjøpattedyr
-1128;fish_,_to;;Sport
+1127;fish;fisk;Dyr – fisk og sjøpattedyr
+1128;fish_,_to;fiske;Sport
 1129;fish_and_chips;;Mat – måltider og småmat
 1130;fish_battered;;Mat – måltider og småmat
 1131;fish_burger;;Mat – måltider og småmat
@@ -1136,7 +1136,7 @@
 1135;fish_tank;;Dyr – leveområder
 1136;fish_tropical;;Dyr – fisk og sjøpattedyr
 1137;fist;;Helse – kroppsdeler
-1138;five;;Tall
+1138;five;fem;Tall
 1139;five_dots;;Tall
 1140;flag_Aboriginal_Peoples;;Land – flagg
 1141;flag_Abu_Dhabi_-_UAE;;Land – flagg
@@ -1408,19 +1408,19 @@
 1407;florist_2b;;Mennesker – yrker
 1408;flour_plain;;Mat – brød og bakst
 1409;flour_self_raising;;Mat – brød og bakst
-1410;flower;;Planter og trær
+1410;flower;blomst;Planter og trær
 1411;flush_toilet_,_to;;Helse – personlig hygiene
 1412;flute;;Musikk – instrumenter
-1413;fly;;Dyr – edderkopper og insekter
+1413;fly;flue;Dyr – edderkopper og insekter
 1414;fold_clothes_,_to;;Bygning – husarbeid
-1415;food;Mat;Mat – brød og bakst
+1415;food;;Mat – brød og bakst
 1416;food_blender;;Mat – kjøkkenutstyr
 1417;food_bowl_dog;;Dyr – fôring
 1418;food_bowl_horse;;Dyr – fôring
 1419;food_cold;;Mat – måltider og småmat
 1420;food_hot;;Mat – spising og mating
 1421;foot;fot;Helse – kroppsdeler
-1422;football;;Sport – utstyr
+1422;football;fotball;Sport – utstyr
 1423;football_kit_Arsenal;;Klær – sport
 1424;football_kit_Aston_Villa;;Klær – sport
 1425;football_kit_Barnsley;;Klær – sport
@@ -1467,43 +1467,43 @@
 1466;football_kit_Wigan_Athletic;;Klær – sport
 1467;football_kit_Wolves;;Klær – sport
 1468;forearm;;Helse – kroppsdeler
-1469;fork;;Mat – kjøkkenutstyr
+1469;fork;gaffel;Mat – kjøkkenutstyr
 1470;fork_adapted;;Mat – spising og mating
 1471;fork_lift_truck;;Transport – vei
 1472;forty;;Tall
 1473;forward;;Beskrivende retning
 1474;forwards;;Beskrivende retning
-1475;four;;Tall
+1475;four;fire;Tall
 1476;four_dots;;Tall
 1477;fourteen;;Tall
-1478;fox;;Dyr – pattedyr
+1478;fox;rev;Dyr – pattedyr
 1479;frankincense;;Religion – generelt
 1480;freckles;;Helse – kroppsdeler
-1481;freezer;;Mat – kjøkkenutstyr
+1481;freezer;fryser;Mat – kjøkkenutstyr
 1482;french_stick;;Mat – brød og bakst
 1483;friction;;Naturfag
-1484;fridge;;Mat – kjøkkenutstyr
+1484;fridge;kjøleskap;Mat – kjøkkenutstyr
 1485;frog;;Dyr – krypdyr og amfibier
 1486;fromage_frais;;Mat – meieri
 1487;front;;Helse – kroppsdeler
 1488;front_door;;Bygning – konstruksjon
 1489;frozen_chips;;Mat – måltider og småmat
-1490;frozen_fish_fingers;;Mat – måltider og småmat
+1490;frozen_fish_fingers;fiskepinner;Mat – måltider og småmat
 1491;frozen_food_box;;Mat – måltider og småmat
 1492;frozen_pizza;;Mat – måltider og småmat
 1493;fruit;frukt;Mat – frukt
 1494;fruit_tree;;Planter og trær
 1495;fry_,_to;;Mat – kjøkkenhandlinger
-1496;frying_pan;;Mat – kjøkkenutstyr
-1497;full;;Beskrivende mengde
+1496;frying_pan;stekepanne;Mat – kjøkkenutstyr
+1497;full;full;Beskrivende mengde
 1498;funnel;;Mat – kjøkkenutstyr
-1499;funny_laugh;;Mennesker – beskrivelse
+1499;funny_laugh;morsomt;Mennesker – beskrivelse
 1500;furniture;;Bygning – møbler
 1501;future;;Beskrivende tid
 1502;fuzzy;;Beskrivende tilstand
 1503;G;;Alfabet
 1504;g_-_lower_case;;Alfabet
-1505;garage;;Bygning – bolig
+1505;garage;garasje;Bygning – bolig
 1506;garden_chair_folding;;Ferie og reise
 1507;garden_clippers;;Verktøy – hage
 1508;gardener_1a;;Mennesker – yrker
@@ -1517,19 +1517,19 @@
 1516;geography_class;;Arbeid og skole – timeplan
 1517;get_dressed_,_to;;Helse – personlig hygiene
 1518;ghost;;Feiring – ting
-1519;giraffe;;Dyr – pattedyr
+1519;giraffe;sjiraff;Dyr – pattedyr
 1520;glass;;Naturfag
 1521;glass_,_drinking;glass;Naturfag
-1522;glasses;;Helse – medisinsk utstyr
+1522;glasses;briller;Helse – medisinsk utstyr
 1523;glitter;;Arbeid og skole – skrivesaker
 1524;globe;;Arbeid og skole – utdanning
-1525;gloves;;Klær – generelt
-1526;glue;;Arbeid og skole – skrivesaker
+1525;gloves;hansker;Klær – generelt
+1526;glue;lim;Arbeid og skole – skrivesaker
 1527;glue_stick;;Arbeid og skole – skrivesaker
 1528;gnat;;Dyr – edderkopper og insekter
 1529;go_through_door_,_to;;Beskrivende retning
 1530;goal;;Sport – utstyr
-1531;gold_bar;;Penger
+1531;gold_bar;gull;Penger
 1532;goldfish;;Dyr – fisk og sjøpattedyr
 1533;goldfish_bowl;;Dyr – leveområder
 1534;golf;;Sport
@@ -1544,22 +1544,22 @@
 1543;gooseberry;;Mat – frukt
 1544;gorilla;;Dyr – pattedyr
 1545;grains;;Mat – brød og bakst
-1546;grandfather;;Mennesker – relasjoner
-1547;grandmother;;Mennesker – relasjoner
+1546;grandfather;bestefar;Mennesker – relasjoner
+1547;grandmother;bestemor;Mennesker – relasjoner
 1548;grandparents;;Mennesker – relasjoner
 1549;grape_juice;;Drikke – typer
 1550;grapefruit;;Mat – frukt
 1551;grapefruit_juice;;Drikke – typer
-1552;grapes;;Mat – frukt
+1552;grapes;druer;Mat – frukt
 1553;graph_column;;Tall – aktivitet
-1554;grass;;Planter og trær
+1554;grass;gress;Planter og trær
 1555;grate_,_to;;Mat – kjøkkenhandlinger
 1556;grater;;Mat – kjøkkenutstyr
 1557;gravity;;Naturfag
 1558;gravy_boat;;Mat – kjøkkenutstyr
 1559;gravy_pour_,_to;;Verb
-1560;great;;Beskrivende tilstand
-1561;green;;Kunst – farger
+1560;great;flott;Beskrivende tilstand
+1561;green;grønn;Kunst – farger
 1562;green_beans;;Mat – grønnsaker og salat
 1563;green_dark;;Kunst – farger
 1564;green_light;;Kunst – farger
@@ -1567,14 +1567,14 @@
 1566;greengrocer_1b;;Mennesker – yrker
 1567;greengrocer_2a;;Mennesker – yrker
 1568;greengrocer_2b;;Mennesker – yrker
-1569;grey_dark;;Kunst – farger
+1569;grey_dark;grå;Kunst – farger
 1570;grey_light;;Kunst – farger
 1571;grill_,_to;;Mat – kjøkkenhandlinger
 1572;grill_pan;;Mat – kjøkkenutstyr
 1573;ground;;Planter og trær
 1574;group_work;;Arbeid og skole – fag
-1575;guinea_pig;;Dyr – pattedyr
-1576;guitar;;Musikk – instrumenter
+1575;guinea_pig;marsvin;Dyr – pattedyr
+1576;guitar;gitar;Musikk – instrumenter
 1577;gum;;Helse – kroppsdeler
 1578;guy;;Feiring – ting
 1579;Guy_Fawkes;;Feiring – arrangement
@@ -1594,14 +1594,14 @@
 1593;haircut;;Helse – personlig hygiene
 1594;hairdryer;;Helse – hygieneartikler
 1595;hairspray;;Helse – hygieneartikler
-1596;half;;Beskrivende mengde
+1596;half;halv;Beskrivende mengde
 1597;Halloween;;Feiring – arrangement
-1598;ham;;Mat – kjøtt
+1598;ham;skinke;Mat – kjøtt
 1599;ham_packet;;Mat – kjøtt
 1600;hamburger;;Mat – måltider og småmat
 1601;hamburger_carton;;Mat – måltider og småmat
-1602;hammer;;Verktøy – verksted
-1603;hamster;;Dyr – pattedyr
+1602;hammer;hammer;Verktøy – verksted
+1603;hamster;hamster;Dyr – pattedyr
 1604;hamster_food;;Dyr – fôring
 1605;hamster_maze;;Dyr – leveområder
 1606;hand_bag;;Klær – tilbehør
@@ -1615,13 +1615,13 @@
 1614;hankerchief;;Klær – tilbehør
 1615;happy_lady;;Mennesker – følelser
 1616;happy_man;glad;Mennesker – følelser
-1617;hard;;Beskrivende tilstand
+1617;hard;hard;Beskrivende tilstand
 1618;hard_hat;;Klær – generelt
-1619;hare;;Dyr – pattedyr
+1619;hare;hare;Dyr – pattedyr
 1620;harvest;;Feiring – ting
 1621;Harvest_Festival;;Religion – høytid
 1622;hat_-_ladies;;Klær – generelt
-1623;hat_-_mans;;Klær – generelt
+1623;hat_-_mans;lue;Klær – generelt
 1624;hat_Christmas;;Feiring – ting
 1625;hat_too_big;;Beskrivende mengde
 1626;haunted_house;;Feiring – ting
@@ -1631,29 +1631,29 @@
 1630;head_teacher_1b;;Mennesker – yrker
 1631;head_teacher_2a;;Mennesker – yrker
 1632;head_teacher_2b;;Mennesker – yrker
-1633;headache;vondt;Helse – sykdom og plager
+1633;headache;vondt / vondt i hodet / Jeg har vondt;Helse – sykdom og plager
 1634;headband;;Helse – hygieneartikler
 1635;headboard;;Bygning – møbler
 1636;headlamp;;Transport – vei
 1637;headmouse;;Kommunikasjonshjelpemidler
-1638;headphones;;Elektrisk – medier
+1638;headphones;hodetelefoner;Elektrisk – medier
 1639;headpointer_2;;Kommunikasjonshjelpemidler
 1640;healthy;;Helse – sykdom og plager
 1641;hear_,_to;;Helse – kroppsdeler
-1642;hearing_aid_1;;Helse – medisinsk utstyr
+1642;hearing_aid_1;høreapparat;Helse – medisinsk utstyr
 1643;hearing_aid_2;;Helse – medisinsk utstyr
 1644;heart;;Helse – kroppsdeler
 1645;heart_shape;;Beskrivende form
 1646;heat_,_to;;Mat – kjøkkenhandlinger
-1647;heavy;;Beskrivende mengde
+1647;heavy;tung;Beskrivende mengde
 1648;hedge;;Planter og trær
 1649;hedge_cutters;;Verktøy – hage
 1650;hedgehog;;Dyr – pattedyr
 1651;heel;;Helse – kroppsdeler
 1652;heel_of_shoe;;Klær – generelt
-1653;helicopter;;Transport – luft
+1653;helicopter;helikopter;Transport – luft
 1654;hello;hei;Kommunikasjon – samtale
-1655;helmet;;Klær – sport
+1655;helmet;hjelm;Klær – sport
 1656;helmet_pilot;;Klær – generelt
 1657;heptagon;;Beskrivende form
 1658;heron;;Dyr – fugler
@@ -1661,7 +1661,7 @@
 1660;high;;Beskrivende mengde
 1661;high_chair;;Bygning – møbler
 1662;highest;;Beskrivende posisjon
-1663;hip;;Helse – kroppsdeler
+1663;hip;hofte;Helse – kroppsdeler
 1664;hippopotamus;;Dyr – pattedyr
 1665;hips;;Helse – kroppsdeler
 1666;history;;Arbeid og skole – fag
@@ -1674,31 +1674,31 @@
 1673;hollow;;Beskrivende form
 1674;holly;;Planter og trær
 1675;homepage;;Datamaskin – ikoner
-1676;honey;;Mat – ingredienser
+1676;honey;honning;Mat – ingredienser
 1677;hood_hoodie;;Klær – generelt
 1678;hooded_top;;Klær – generelt
 1679;hoof;;Dyr – kjennetegn
 1680;hoover_,_to;;Bygning – husarbeid
 1681;horns;;Dyr – kjennetegn
-1682;horse;;Dyr – pattedyr
+1682;horse;hest;Dyr – pattedyr
 1683;hose;;Verktøy – hage
 1684;hot;varm;Beskrivende mengde
 1685;hot_air_balloon;;Transport – luft
 1686;hot_brush;;Helse – hygieneartikler
-1687;hot_chocolate;kakao;Drikke – typer
+1687;hot_chocolate;;Drikke – typer
 1688;hot_dog;;Mat – måltider og småmat
 1689;hot_person;;Mennesker – beskrivelse
 1690;house;;Bygning – bolig
 1691;Houses_of_Parliament;;Politikk
-1692;how;;Spørsmål
+1692;how;hvordan;Spørsmål
 1693;how_many;;Beskrivende mengde
-1694;hundred;;Tall
-1695;hungry;sulten;Mat – spising og mating
+1694;hundred;hundre;Tall
+1695;hungry;sulten / Jeg er sulten;Mat – spising og mating
 1696;husband;;Mennesker – relasjoner
 1697;I;jeg;Alfabet
 1698;i_-_lower_case;;Alfabet
 1699;ice_cream;is;Mat – godteri og dessert
-1700;ice_cream_2;;Mat – godteri og dessert
+1700;ice_cream_2;iskrem;Mat – godteri og dessert
 1701;ice_cream_tub;;Mat – godteri og dessert
 1702;ice_lolly;;Mat – godteri og dessert
 1703;in;i;Beskrivende posisjon
@@ -1711,11 +1711,11 @@
 1710;inside_room;;Beskrivende posisjon
 1711;install_software;;Datamaskin – ikoner
 1712;intellikeys;;Kommunikasjonshjelpemidler
-1713;internet;;Datamaskin – ikoner
+1713;internet;internett;Datamaskin – ikoner
 1714;intestine;;Helse – kroppsdeler
 1715;iPhone;;Elektrisk – telefon
 1716;iPod;;Elektrisk – medier
-1717;iron;;Bygning – innhold
+1717;iron;strykejern;Bygning – innhold
 1718;iron_,_to;;Bygning – husarbeid
 1719;ironing_board;;Bygning – innhold
 1720;is_this_enough;;Beskrivende mengde
@@ -1725,21 +1725,21 @@
 1724;IT_assistant_2b;;Mennesker – yrker
 1725;IT_class;;Arbeid og skole – timeplan
 1726;IT_room;;Bygning – skole
-1727;itch;;Helse – sykdom og plager
+1727;itch;kløe;Helse – sykdom og plager
 1728;ivy;;Planter og trær
 1729;ivy_2;;Planter og trær
 1730;J;;Alfabet
 1731;j_-_lower_case;;Alfabet
 1732;jack_in_box;;Fritid – leker
-1733;jacket;;Klær – generelt
+1733;jacket;jakke;Klær – generelt
 1734;jacket_-_mans;;Klær – generelt
 1735;jacket_2;;Klær – generelt
 1736;jacket_potato_1;;Mat – grønnsaker og salat
-1737;jam;;Mat – godteri og dessert
+1737;jam;syltetøy;Mat – godteri og dessert
 1738;jam_tart;;Mat – godteri og dessert
 1739;jar;;Mat – kjøkkenutstyr
 1740;jealous_lady;;Mennesker – følelser
-1741;jealous_man;;Mennesker – følelser
+1741;jealous_man;sjalu;Mennesker – følelser
 1742;jeans;;Klær – generelt
 1743;jeep;;Transport – vei
 1744;jelly;;Mat – godteri og dessert
@@ -1755,7 +1755,7 @@
 1754;Judas;;Religion – personer
 1755;judo;;Sport
 1756;judo_belt;;Klær – sport
-1757;jumper;;Klær – generelt
+1757;jumper;genser;Klær – generelt
 1758;jungle_gym;;Fritid – lekeplass
 1759;Jupiter;;Naturfag – astronomi
 1760;K;;Alfabet
@@ -1763,19 +1763,19 @@
 1762;kangaroo;;Dyr – pattedyr
 1763;kebab;;Mat – måltider og småmat
 1764;kennel;;Dyr – leveområder
-1765;kettle;;Mat – kjøkkenutstyr
-1766;key_1;;Bygning – innhold
+1765;kettle;vannkoker;Mat – kjøkkenutstyr
+1766;key_1;nøkkel;Bygning – innhold
 1767;key_2;;Bygning – innhold
 1768;keyboard_electric;;Musikk – instrumenter
 1769;kick_ball_1_,_to;;Sport
 1770;kick_ball_2_,_to;;Sport
 1771;kidneys;;Helse – kroppsdeler
-1772;killer_whale;;Dyr – fisk og sjøpattedyr
+1772;killer_whale;hval;Dyr – fisk og sjøpattedyr
 1773;kite;;Fritid – leker
-1774;kiwi;;Mat – frukt
-1775;knee;;Helse – kroppsdeler
+1774;kiwi;kiwi;Mat – frukt
+1775;knee;kne;Helse – kroppsdeler
 1776;knickers;;Klær – generelt
-1777;knife;;Mat – kjøkkenutstyr
+1777;knife;kniv;Mat – kjøkkenutstyr
 1778;knife_adapted;;Mat – spising og mating
 1779;knife_adapted_2;;Mat – spising og mating
 1780;koala;;Dyr – pattedyr
@@ -1785,39 +1785,39 @@
 1784;labels;;Arbeid og skole – skrivesaker
 1785;ladies_toilet;;Bygning – offentlige
 1786;ladle;;Mat – kjøkkenutstyr
-1787;lady_-_face;;Mennesker – følelser
+1787;lady_-_face;kvinne;Mennesker – følelser
 1788;lager;;Drikke – typer
 1789;lamb;;Mat – kjøtt
 1790;lamb_2;;Dyr – pattedyr
-1791;lamp;;Elektrisk – generelt
+1791;lamp;lampe;Elektrisk – generelt
 1792;lampshade;;Bygning – innhold
 1793;lampshade_2;;Bygning – innhold
 1794;lantern;;Elektrisk – generelt
 1795;lantern_2;;Elektrisk – generelt
 1796;laptop;;Elektrisk – datamaskin
 1797;large;stor;Beskrivende mengde
-1798;lasagne;;Mat – måltider og småmat
+1798;lasagne;lasagne;Mat – måltider og småmat
 1799;last;;Beskrivende posisjon
 1800;last_2;;Beskrivende posisjon
 1801;last_month;;Beskrivende tid
 1802;Last_Supper;;Religion – høytid
 1803;laughing_lady;;Mennesker – følelser
-1804;laughing_man;;Mennesker – følelser
-1805;laundry_basket;;Bygning – innhold
+1804;laughing_man;le;Mennesker – følelser
+1805;laundry_basket;klesvask / skittentøy;Bygning – innhold
 1806;lava_lamp;;Fritid – leker
 1807;lawnmower;;Verktøy – hage
 1808;lead;;Dyr – stell
-1809;leaf;;Planter og trær
+1809;leaf;blad;Planter og trær
 1810;leaves;;Planter og trær
 1811;leek;;Mat – grønnsaker og salat
-1812;left;;Beskrivende retning
+1812;left;venstre;Beskrivende retning
 1813;left_click;;Elektrisk – datamaskin
 1814;left_hand;;Helse – kroppsdeler
 1815;leg;bein;Helse – kroppsdeler
 1816;leg_warmers;;Klær – generelt
 1817;lego;;Fritid – leker
 1818;legs;;Helse – kroppsdeler
-1819;lemon;;Mat – frukt
+1819;lemon;sitron;Mat – frukt
 1820;lemon_squash;;Drikke – typer
 1821;lemonade;brus;Drikke – typer
 1822;lemonade_2;;Drikke – typer
@@ -1826,19 +1826,19 @@
 1825;lentils;;Mat – grønnsaker og salat
 1826;leopard;;Dyr – pattedyr
 1827;letter;;Arbeid og skole – skrivesaker
-1828;lettuce;;Mat – grønnsaker og salat
+1828;lettuce;salathode;Mat – grønnsaker og salat
 1829;lid;;Mat – kjøkkenutstyr
 1830;lid_2;;Mat – kjøkkenutstyr
-1831;lift;;Bygning – konstruksjon
-1832;light;;Beskrivende mengde
+1831;lift;heis;Bygning – konstruksjon
+1832;light;lys;Beskrivende mengde
 1833;lightbulb;;Elektrisk – generelt
 1834;lily;;Planter og trær
 1835;lime;;Mat – frukt
 1836;line_diagonal;;Beskrivende form
-1837;line_horizontal;;Beskrivende form
+1837;line_horizontal;strek;Beskrivende form
 1838;line_parallel;;Beskrivende form
 1839;line_vertical;;Beskrivende form
-1840;lion;;Dyr – pattedyr
+1840;lion;løve;Dyr – pattedyr
 1841;lip_balm;;Helse – hygieneartikler
 1842;lip_bottom;;Helse – kroppsdeler
 1843;lip_top;;Helse – kroppsdeler
@@ -1851,26 +1851,26 @@
 1850;locker;;Bygning – møbler
 1851;log;;Planter og trær
 1852;lollipop;;Mat – godteri og dessert
-1853;long;;Beskrivende mengde
+1853;long;lang;Beskrivende mengde
 1854;long_hair;;Mennesker – beskrivelse
 1855;long_johns;;Klær – generelt
 1856;look_in_mirror_,_to;;Helse – personlig hygiene
-1857;lorry;;Transport – vei
+1857;lorry;lastebil;Transport – vei
 1858;lorry_2;;Transport – vei
 1859;lost;;Mennesker – beskrivelse
 1860;lotion;;Helse – hygieneartikler
-1861;lots_more;;Beskrivende mengde
-1862;loud;;Beskrivende tilstand
+1861;lots_more;mye;Beskrivende mengde
+1862;loud;høyt;Beskrivende tilstand
 1863;low_fat_2;;Mat – kosthold
 1864;lowest;;Beskrivende posisjon
 1865;lucky;;Beskrivende tilstand
 1866;lump;;Helse – sykdom og plager
-1867;lunch_1;;Mat – spising og mating
+1867;lunch_1;lunsj;Mat – spising og mating
 1868;lunch_2;;Mat – spising og mating
 1869;lunch_box;;Mat – spising og mating
 1870;lunch_box_1;;Mat – spising og mating
 1871;lunch_time;;Arbeid og skole – timeplan
-1872;lungs;;Helse – kroppsdeler
+1872;lungs;lunger;Helse – kroppsdeler
 1873;M;;Alfabet
 1874;m_-_lower_case;;Alfabet
 1875;macadamias;;Mat – nøtter
@@ -1882,28 +1882,28 @@
 1881;mains_socket;;Elektrisk – generelt
 1882;make_the_bed_,_to;;Bygning – husarbeid
 1883;make_up;;Helse – hygieneartikler
-1884;male_body;Kropp og helse;Helse – kroppsdeler
-1885;man_-_face;;Mennesker – følelser
+1884;male_body;;Helse – kroppsdeler
+1885;man_-_face;mann;Mennesker – følelser
 1886;mange_tout;;Mat – grønnsaker og salat
 1887;manger;;Religion – generelt
-1888;mango;;Mat – frukt
+1888;mango;mango;Mat – frukt
 1889;marbles;;Fritid – leker
 1890;margarine;;Mat – meieri
 1891;marmite;;Mat – ingredienser
 1892;married;;Mennesker – relasjoner
-1893;marrow;;Mat – grønnsaker og salat
+1893;marrow;squash;Mat – grønnsaker og salat
 1894;Mars;;Naturfag – astronomi
 1895;marshmallows;;Mat – godteri og dessert
 1896;Mary;;Religion – personer
 1897;mascara;;Helse – hygieneartikler
 1898;mash_,_to;;Mat – kjøkkenhandlinger
 1899;mash_potato_,_to;;Mat – kjøkkenhandlinger
-1900;mash_potato_1;;Mat – måltider og småmat
+1900;mash_potato_1;potetmos;Mat – måltider og småmat
 1901;mash_potato_2;;Mat – måltider og småmat
 1902;masher;;Mat – kjøkkenutstyr
 1903;mask_dustmask;;Verktøy – verksted
 1904;masking_tape;;Arbeid og skole – skrivesaker
-1905;maths;;Arbeid og skole – fag
+1905;maths;matte;Arbeid og skole – fag
 1906;maths_class;;Arbeid og skole – timeplan
 1907;mauve;;Kunst – farger
 1908;mauve_dark;;Kunst – farger
@@ -1912,12 +1912,12 @@
 1911;measuring_cups;;Mat – kjøkkenutstyr
 1912;measuring_jug;;Mat – kjøkkenutstyr
 1913;measuring_spoons;;Mat – kjøkkenutstyr
-1914;meat;;Mat – kjøtt
+1914;meat;kjøtt;Mat – kjøtt
 1915;meatballs_and_spaghetti;;Mat – måltider og småmat
 1916;medal;;Sport – utstyr
-1917;medicine;medisin;Helse – medisinsk utstyr
+1917;medicine;medisin / ta medisin;Helse – medisinsk utstyr
 1918;medicine_cabinet;;Bygning – møbler
-1919;melon;;Mat – frukt
+1919;melon;vannmelon / melon;Mat – frukt
 1920;melt_,_to;;Mat – kjøkkenhandlinger
 1921;memory_card;;Elektrisk – medier
 1922;memory_card_2;;Elektrisk – medier
@@ -1931,7 +1931,7 @@
 1930;messy_room;;Beskrivende tilstand
 1931;microphone;;Musikk – instrumenter
 1932;microscope;;Naturfag
-1933;microwave;;Mat – kjøkkenutstyr
+1933;microwave;mikrobølgeovn;Mat – kjøkkenutstyr
 1934;middle;;Beskrivende posisjon
 1935;milk;melk;Drikke – typer
 1936;milk_2_litre;;Mat – meieri
@@ -1941,7 +1941,7 @@
 1940;milk_person_1b;;Mennesker – yrker
 1941;milk_person_2a;;Mennesker – yrker
 1942;milk_person_2b;;Mennesker – yrker
-1943;milkshake;;Drikke – typer
+1943;milkshake;milkshake;Drikke – typer
 1944;milkshake_banana;;Mat – godteri og dessert
 1945;milkshake_chocolate;;Mat – godteri og dessert
 1946;milkshake_strawberry;;Mat – godteri og dessert
@@ -1950,16 +1950,16 @@
 1949;minced_meat;;Mat – kjøtt
 1950;mini_bus;;Transport – vei
 1951;mints;;Mat – godteri og dessert
-1952;minute;;Beskrivende tid
-1953;mirror;;Helse – hygieneartikler
+1952;minute;minutt;Beskrivende tid
+1953;mirror;speil;Helse – hygieneartikler
 1954;mirror_1;;Bygning – møbler
 1955;mirror_2;;Bygning – møbler
 1956;mirror_ball;;Fritid – leker
 1957;mistake_no_wrong;nei;Beskrivende tilstand
 1958;mistletoe;;Planter og trær
-1959;mittens;;Klær – generelt
+1959;mittens;votter;Klær – generelt
 1960;mixer;;Mat – kjøkkenutstyr
-1961;mobile_phone;;Elektrisk – telefon
+1961;mobile_phone;mobil;Elektrisk – telefon
 1962;mobile_phone_camera;;Elektrisk – telefon
 1963;mobile_phone_case;;Elektrisk – telefon
 1964;mobile_phone_cover;;Elektrisk – telefon
@@ -1967,38 +1967,38 @@
 1966;mobile_phone_number;;Elektrisk – telefon
 1967;mobile_phone_ring_tone;;Elektrisk – telefon
 1968;mobile_phone_silent;;Elektrisk – telefon
-1969;mobile_phone_text_message;;Elektrisk – telefon
+1969;mobile_phone_text_message;sende melding;Elektrisk – telefon
 1970;mobile_phone_video;;Elektrisk – telefon
 1971;mole;;Helse – kroppsdeler
 1972;money;;Penger
 1973;monster;;Feiring – ting
-1974;Moon;;Naturfag – astronomi
-1975;mop;;Bygning – innhold
-1976;moped;;Transport – vei
-1977;more;mer;Beskrivende mengde
-1978;morning;;Beskrivende tid
+1974;Moon;måne;Naturfag – astronomi
+1975;mop;mopp;Bygning – innhold
+1976;moped;moped;Transport – vei
+1977;more;mer / flere / Jeg vil ha mer;Beskrivende mengde
+1978;morning;morgen;Beskrivende tid
 1979;most;;Beskrivende mengde
 1980;moth;;Dyr – edderkopper og insekter
 1981;motor_home;;Transport – vei
-1982;motorcycle;;Transport – vei
-1983;mountains;;Ferie og reise
-1984;mouse;;Dyr – pattedyr
+1982;motorcycle;motorsykkel;Transport – vei
+1983;mountains;fjell;Ferie og reise
+1984;mouse;mus;Dyr – pattedyr
 1985;mouse_mat;;Elektrisk – datamaskin
-1986;mouth;;Helse – kroppsdeler
+1986;mouth;munn;Helse – kroppsdeler
 1987;mouthwash;;Helse – hygieneartikler
 1988;mouthwash_1;;Helse – hygieneartikler
-1989;muesli;;Mat – brød og bakst
-1990;mug_2;;Drikke – beholdere og mål
+1989;muesli;müsli;Mat – brød og bakst
+1990;mug_2;krus;Drikke – beholdere og mål
 1991;multi_media;;Elektrisk – medier
 1992;multiply;;Tall – aktivitet
 1993;mum_parent;mamma;Mennesker – relasjoner
 1994;muscles;;Helse – kroppsdeler
-1995;mushroom;;Mat – grønnsaker og salat
+1995;mushroom;sopp;Mat – grønnsaker og salat
 1996;music;musikk;Arbeid og skole – fag
-1997;music_class;;Arbeid og skole – timeplan
+1997;music_class;musikktime;Arbeid og skole – timeplan
 1998;music_room;;Bygning – skole
 1999;musical_instruments;;Fritid – leker
-2000;musician_1a;;Mennesker – yrker
+2000;musician_1a;musiker;Mennesker – yrker
 2001;musician_1b;;Mennesker – yrker
 2002;musician_2a;;Mennesker – yrker
 2003;musician_2b;;Mennesker – yrker
@@ -2008,15 +2008,15 @@
 2007;n_-_lower_case;;Alfabet
 2008;nail;;Verktøy – verksted
 2009;nail_care;;Helse – hygieneartikler
-2010;nail_clippers;;Helse – hygieneartikler
+2010;nail_clippers;klippe negler;Helse – hygieneartikler
 2011;nail_file;;Helse – hygieneartikler
 2012;nail_polish;;Helse – hygieneartikler
 2013;nail_polish_remover;;Helse – hygieneartikler
-2014;nappy;;Helse – hygieneartikler
+2014;nappy;bleie;Helse – hygieneartikler
 2015;Nativity;;Religion – høytid
-2016;near;;Beskrivende posisjon
+2016;near;nær;Beskrivende posisjon
 2017;neck;;Helse – kroppsdeler
-2018;necklace;;Klær – smykker
+2018;necklace;smykke;Klær – smykker
 2019;necklace_2;;Klær – smykker
 2020;need_toilet;Jeg må på do;Kommunikasjon – samtale
 2021;neither;;Beskrivende mengde
@@ -2032,44 +2032,44 @@
 2031;newspaper_person_2b;;Mennesker – yrker
 2032;next;;Beskrivende posisjon
 2033;next_month;;Beskrivende tid
-2034;next_week;;Beskrivende tid
-2035;night;;Beskrivende tid
+2034;next_week;neste uke;Beskrivende tid
+2035;night;natt;Beskrivende tid
 2036;nightgown;;Klær – generelt
-2037;nine;;Tall
+2037;nine;ni;Tall
 2038;nine_dots;;Tall
 2039;nineteen;;Tall
 2040;ninety;;Tall
 2041;no_class;;Arbeid og skole – timeplan
 2042;no_smoking_sign;;Beskrivende tilstand
-2043;noisy;;Beskrivende tilstand
+2043;noisy;bråk;Beskrivende tilstand
 2044;non_speaking;;Mennesker – beskrivelse
 2045;non-permeable;;Naturfag – miljø
-2046;noodles;;Mat – pasta og ris
+2046;noodles;nudler;Mat – pasta og ris
 2047;north;;Beskrivende retning
 2048;north_east;;Beskrivende retning
 2049;north_west;;Beskrivende retning
 2050;nosey_cup;;Mat – spising og mating
 2051;nostril;;Helse – kroppsdeler
-2052;notebook;;Arbeid og skole – skrivesaker
+2052;notebook;skrivebok;Arbeid og skole – skrivesaker
 2053;notepad;;Arbeid og skole – skrivesaker
 2054;now;nå;Beskrivende tid
-2055;nurse_1a;personale;Mennesker – yrker
+2055;nurse_1a;sykepleier;Mennesker – yrker
 2056;nurse_1b;;Mennesker – yrker
 2057;nurse_2a;;Mennesker – yrker
 2058;nurse_2b;;Mennesker – yrker
-2059;nuts;;Mat – nøtter
+2059;nuts;nøtter;Mat – nøtter
 2060;O;;Alfabet
 2061;o_-_lower_case;;Alfabet
 2062;oak_leaf;;Planter og trær
-2063;occupational_therapist_1a;;Mennesker – yrker
+2063;occupational_therapist_1a;ergoterapeut;Mennesker – yrker
 2064;occupational_therapist_1b;;Mennesker – yrker
 2065;occupational_therapist_2a;;Mennesker – yrker
 2066;occupational_therapist_2b;;Mennesker – yrker
 2067;octagon;;Beskrivende form
 2068;off;;Beskrivende posisjon
-2069;office_block;;Bygning – kontor og fabrikk
+2069;office_block;kontor;Bygning – kontor og fabrikk
 2070;old_object;;Beskrivende tilstand
-2071;old_person_1;;Mennesker – beskrivelse
+2071;old_person_1;eldre;Mennesker – beskrivelse
 2072;old_person_2;;Mennesker – beskrivelse
 2073;old_person_3;;Mennesker – beskrivelse
 2074;olive_oil;;Mat – ingredienser
@@ -2078,13 +2078,13 @@
 2077;olympic_rings;;Sport – utstyr
 2078;olympic_torch;;Sport – utstyr
 2079;olympic_torch_2;;Sport – utstyr
-2080;omelette;;Mat – egg
+2080;omelette;omelett;Mat – egg
 2081;on;på;Beskrivende posisjon
-2082;one;;Tall
+2082;one;en;Tall
 2083;one_dot;;Tall
-2084;one_hour;;Beskrivende tid
+2084;one_hour;time;Beskrivende tid
 2085;one_third;;Beskrivende form
-2086;onion;;Mat – grønnsaker og salat
+2086;onion;løk;Mat – grønnsaker og salat
 2087;onion_rings;;Mat – måltider og småmat
 2088;opaque;;Naturfag
 2089;open;;Beskrivende tilstand
@@ -2094,25 +2094,25 @@
 2093;operating_theatre;;Bygning – offentlige
 2094;operation;;Helse – sykdom og plager
 2095;opposite;;Beskrivende posisjon
-2096;orange;;Mat – frukt
-2097;orange_2;;Mat – frukt
+2096;orange;appelsin;Mat – frukt
+2097;orange_2;oransje;Mat – frukt
 2098;orange_fizzy_drink;;Drikke – typer
 2099;orange_juice;juice;Drikke – typer
 2100;orange_squash;saft;Drikke – typer
 2101;ostrich;;Dyr – fugler
-2102;out;;Beskrivende retning
+2102;out;ut;Beskrivende retning
 2103;outbox;;Datamaskin – ikoner
 2104;outside;ute;Beskrivende posisjon
-2105;oval;;Beskrivende form
-2106;over;;Beskrivende posisjon
-2107;owl;;Dyr – fugler
+2105;oval;oval;Beskrivende form
+2106;over;over;Beskrivende posisjon
+2107;owl;ugle;Dyr – fugler
 2108;oxygen_mask;;Helse – medisinsk utstyr
 2109;oyster;;Dyr – skalldyr og bløtdyr
 2110;oyster_2;;Dyr – skalldyr og bløtdyr
 2111;ozone_layer;;Naturfag
 2112;P;;Alfabet
 2113;p_-_lower_case;;Alfabet
-2114;packed_lunch;;Mat – måltider og småmat
+2114;packed_lunch;matpakke;Mat – måltider og småmat
 2115;packed_lunch_2;;Mat – måltider og småmat
 2116;paddles;;Transport – vann
 2117;paint;;Verktøy – verksted
@@ -2124,7 +2124,7 @@
 2123;Palm_Sunday;;Religion – høytid
 2124;palm_tree;;Ferie og reise
 2125;pancake_2;;Mat – brød og bakst
-2126;pancakes;;Mat – brød og bakst
+2126;pancakes;pannekaker;Mat – brød og bakst
 2127;panda;;Dyr – pattedyr
 2128;pants;;Klær – generelt
 2129;paper;;Arbeid og skole – skrivesaker
@@ -2140,51 +2140,51 @@
 2139;paramedic_1b;;Mennesker – yrker
 2140;paramedic_2a;;Mennesker – yrker
 2141;paramedic_2b;;Mennesker – yrker
-2142;parents;;Mennesker – relasjoner
+2142;parents;foreldre;Mennesker – relasjoner
 2143;parrot;;Dyr – fugler
 2144;parsnip;;Mat – grønnsaker og salat
 2145;part;;Beskrivende mengde
-2146;partner;;Mennesker – relasjoner
-2147;party_celebration;;Feiring – arrangement
+2146;partner;kjæreste;Mennesker – relasjoner
+2147;party_celebration;fest;Feiring – arrangement
 2148;party_popper;;Feiring – ting
 2149;passion_flower;;Planter og trær
 2150;passion_fruit;;Mat – frukt
-2151;passport;;Ferie og reise
+2151;passport;pass;Ferie og reise
 2152;past;;Beskrivende tid
-2153;pasta;;Mat – pasta og ris
+2153;pasta;pasta;Mat – pasta og ris
 2154;pasta_sauce;;Mat – ingredienser
 2155;paste;;Datamaskin – ikoner
 2156;pastie;;Mat – måltider og småmat
 2157;pastry;;Mat – brød og bakst
 2158;patch_on_clothes;;Klær – generelt
-2159;pate;;Mat – måltider og småmat
+2159;pate;leverpostei;Mat – måltider og småmat
 2160;paw;;Dyr – kjennetegn
 2161;paw_1;;Dyr – kjennetegn
-2162;PE;;Arbeid og skole – fag
+2162;PE;gym;Arbeid og skole – fag
 2163;PE_class;;Arbeid og skole – timeplan
 2164;pea;;Mat – grønnsaker og salat
-2165;peach;;Mat – frukt
+2165;peach;fersken;Mat – frukt
 2166;peacock;;Dyr – fugler
 2167;peanut;;Mat – nøtter
 2168;peanut_2;;Mat – nøtter
-2169;peanut_butter;;Mat – ingredienser
-2170;pear;;Mat – frukt
-2171;peas;;Mat – grønnsaker og salat
+2169;peanut_butter;peanøttsmør;Mat – ingredienser
+2170;pear;pære;Mat – frukt
+2171;peas;erter;Mat – grønnsaker og salat
 2172;pecan;;Mat – nøtter
 2173;peel_,_to;;Mat – kjøkkenhandlinger
 2174;peeler;;Mat – kjøkkenutstyr
 2175;pelican;;Dyr – fugler
-2176;pen;;Arbeid og skole – skrivesaker
+2176;pen;penn;Arbeid og skole – skrivesaker
 2177;pen_and_paper;;Kunst – lage
 2178;pen_and_paper_2;;Kunst – lage
-2179;pencil;;Arbeid og skole – skrivesaker
+2179;pencil;blyant;Arbeid og skole – skrivesaker
 2180;pencil_and_paper;;Kunst – lage
 2181;pencil_and_paper_2;;Kunst – lage
 2182;pencil_box;;Arbeid og skole – skrivesaker
 2183;pencil_case;;Arbeid og skole – skrivesaker
 2184;pencil_sharpener;;Arbeid og skole – skrivesaker
 2185;pencil_sharpener_2;;Arbeid og skole – skrivesaker
-2186;penguin;;Dyr – fugler
+2186;penguin;pingvin;Dyr – fugler
 2187;penis;;Helse – kroppsdeler
 2188;pentagon;;Beskrivende form
 2189;pepper;;Mat – grønnsaker og salat
@@ -2205,31 +2205,31 @@
 2204;petticoat;;Klær – generelt
 2205;phone_picture_video;;Elektrisk – telefon
 2206;photocopier;;Bygning – utstyr og apparater
-2207;photographs;;Ferie og reise
-2208;physio_therapist_1a;;Mennesker – yrker
+2207;photographs;bilder;Ferie og reise
+2208;physio_therapist_1a;fysioterapeut;Mennesker – yrker
 2209;physio_therapist_1b;;Mennesker – yrker
 2210;physio_therapist_2a;;Mennesker – yrker
 2211;physio_therapist_2b;;Mennesker – yrker
-2212;piano;;Musikk – instrumenter
-2213;pick_and_mix;;Mat – godteri og dessert
+2212;piano;piano;Musikk – instrumenter
+2213;pick_and_mix;smågodt;Mat – godteri og dessert
 2214;picnic;;Mat – måltider og småmat
-2215;picture;;Bygning – møbler
+2215;picture;bilde;Bygning – møbler
 2216;picture_frame;;Bygning – møbler
 2217;pie;;Mat – brød og bakst
 2218;pie_apple;;Mat – godteri og dessert
 2219;pie_chart;;Tall – aktivitet
 2220;pie_cherry;;Mat – godteri og dessert
 2221;pie_meat;;Mat – kjøtt
-2222;piglet;;Dyr – pattedyr
-2223;pilot_1a;;Mennesker – yrker
+2222;piglet;gris;Dyr – pattedyr
+2223;pilot_1a;pilot;Mennesker – yrker
 2224;pilot_1b;;Mennesker – yrker
 2225;pilot_2a;;Mennesker – yrker
 2226;pilot_2b;;Mennesker – yrker
-2227;pine_cone;;Planter og trær
+2227;pine_cone;kongle;Planter og trær
 2228;pine_nut;;Mat – nøtter
-2229;pineapple;;Mat – frukt
+2229;pineapple;ananas;Mat – frukt
 2230;pineapple_juice;;Drikke – typer
-2231;pink;;Kunst – farger
+2231;pink;rosa;Kunst – farger
 2232;pink_bright;;Kunst – farger
 2233;pink_pale;;Kunst – farger
 2234;pint;;Drikke – beholdere og mål
@@ -2244,18 +2244,18 @@
 2243;plane_landing;;Transport – luft
 2244;plane_take_off;;Transport – luft
 2245;planets;;Naturfag – astronomi
-2246;plant;;Planter og trær
-2247;plaster;;Helse – medisinsk utstyr
+2246;plant;plante;Planter og trær
+2247;plaster;plaster;Helse – medisinsk utstyr
 2248;plastic;;Naturfag
 2249;plastic_bag;;Naturfag
 2250;plastic_pocket;;Arbeid og skole – skrivesaker
-2251;plate;;Mat – kjøkkenutstyr
+2251;plate;tallerken;Mat – kjøkkenutstyr
 2252;plate_guard;;Mat – spising og mating
 2253;plate_lipped;;Mat – spising og mating
-2254;play_area;;Fritid – lekeplass
-2255;playdough;;Naturfag
+2254;play_area;lekeplass;Fritid – lekeplass
+2255;playdough;leire;Naturfag
 2256;playing_card_picture;;Fritid – spill
-2257;playing_cards;spille;Fritid – spill
+2257;playing_cards;spille / kortspill;Fritid – spill
 2258;playing_cards_clubs;;Fritid – spill
 2259;playing_cards_diamonds;;Fritid – spill
 2260;playing_cards_hearts;;Fritid – spill
@@ -2264,14 +2264,14 @@
 2263;playstation;;Elektrisk – medier
 2264;pliers;;Verktøy – verksted
 2265;plug_2;;Elektrisk – generelt
-2266;plum;;Mat – frukt
+2266;plum;plomme;Mat – frukt
 2267;plum_tomato;;Mat – grønnsaker og salat
 2268;Pluto;;Naturfag – astronomi
 2269;pocket;;Klær – generelt
 2270;point_,_to;;Beskrivende retning
 2271;pointed;;Beskrivende form
-2272;polar_bear;;Dyr – pattedyr
-2273;police_1a;;Mennesker – yrker
+2272;polar_bear;isbjørn;Dyr – pattedyr
+2273;police_1a;politi;Mennesker – yrker
 2274;police_1b;;Mennesker – yrker
 2275;police_car;;Transport – vei
 2276;police_helmet;;Klær – generelt
@@ -2285,12 +2285,12 @@
 2284;poppadoms;;Mat – brød og bakst
 2285;porcupine;;Dyr – pattedyr
 2286;pork_chop;;Mat – kjøtt
-2287;porridge;;Mat – brød og bakst
+2287;porridge;havregrøt;Mat – brød og bakst
 2288;porter_hospital_1a;;Mennesker – yrker
 2289;porter_hospital_1b;;Mennesker – yrker
 2290;porter_hospital_2a;;Mennesker – yrker
 2291;porter_hospital_2b;;Mennesker – yrker
-2292;post_person_1a;;Mennesker – yrker
+2292;post_person_1a;postbud;Mennesker – yrker
 2293;post_person_1b;;Mennesker – yrker
 2294;post_person_2a;;Mennesker – yrker
 2295;post_person_2b;;Mennesker – yrker
@@ -2298,7 +2298,7 @@
 2297;post-it;;Arbeid og skole – skrivesaker
 2298;pot;;Verktøy – hage
 2299;pot_noodle;;Mat – måltider og småmat
-2300;potato;;Mat – grønnsaker og salat
+2300;potato;poteter / potet;Mat – grønnsaker og salat
 2301;potted_plant;;Planter og trær
 2302;pottery;;Naturfag
 2303;potty_chair;;Helse – hygieneartikler
@@ -2307,11 +2307,11 @@
 2306;pour_custard_,_to;;Mat – godteri og dessert
 2307;powder_puff;;Helse – hygieneartikler
 2308;power_switch;;Elektrisk – generelt
-2309;prawn;;Dyr – skalldyr og bløtdyr
+2309;prawn;reker;Dyr – skalldyr og bløtdyr
 2310;pray_,_to;;Religion – generelt
 2311;prayer;;Religion – generelt
-2312;present;;Feiring – ting
-2313;pretty;;Mennesker – beskrivelse
+2312;present;gave;Feiring – ting
+2313;pretty;pen;Mennesker – beskrivelse
 2314;pretzel;;Mat – brød og bakst
 2315;prickles;;Dyr – kjennetegn
 2316;print;;Datamaskin – ikoner
@@ -2331,13 +2331,13 @@
 2330;pureed_food;;Mat – måltider og småmat
 2331;pureed_food_2;;Mat – måltider og småmat
 2332;Puritans;;Religion – personer
-2333;purple;;Kunst – farger
+2333;purple;lilla;Kunst – farger
 2334;purse;;Klær – tilbehør
 2335;put_in_bin_,_to;;Bygning – husarbeid
 2336;put_on_cap_,_to;;Helse – personlig hygiene
 2337;put_on_coat_,_to;;Helse – personlig hygiene
 2338;put_out_rubbish_,_to;;Bygning – husarbeid
-2339;pyjamas;;Klær – generelt
+2339;pyjamas;pyjamas;Klær – generelt
 2340;pyramid_square_base;;Beskrivende form
 2341;pyramid_triangular_base;;Beskrivende form
 2342;Q;;Alfabet
@@ -2346,22 +2346,22 @@
 2345;quail;;Dyr – fugler
 2346;quarter;;Beskrivende mengde
 2347;quiche_flan;;Mat – måltider og småmat
-2348;quiet;;Mennesker – beskrivelse
+2348;quiet;stille;Mennesker – beskrivelse
 2349;R;;Alfabet
 2350;r_-_lower_case;;Alfabet
-2351;rabbit;;Dyr – pattedyr
+2351;rabbit;kanin;Dyr – pattedyr
 2352;rabbit_hutch;;Dyr – leveområder
 2353;race_athletics;;Sport
-2354;radish;;Mat – grønnsaker og salat
-2355;rain;;Miljø – vær
-2356;rainbow;;Miljø – vær
-2357;raincoat;;Klær – generelt
-2358;raisin;;Mat – frukt
-2359;raisin_currants;;Mat – frukt
+2354;radish;reddik;Mat – grønnsaker og salat
+2355;rain;regn;Miljø – vær
+2356;rainbow;regnbue;Miljø – vær
+2357;raincoat;regnjakke;Klær – generelt
+2358;raisin;tørkede frukter;Mat – frukt
+2359;raisin_currants;rosiner;Mat – frukt
 2360;rake;;Verktøy – hage
 2361;ram;;Dyr – pattedyr
 2362;ramp;;Helse – medisinsk utstyr
-2363;rash;;Helse – sykdom og plager
+2363;rash;utslett;Helse – sykdom og plager
 2364;rat;;Dyr – pattedyr
 2365;rattle_snake;;Dyr – krypdyr og amfibier
 2366;ravioli;;Mat – pasta og ris
@@ -2373,11 +2373,11 @@
 2372;ready_meal_lamb;;Mat – måltider og småmat
 2373;receive_email_,_to;;Datamaskin – ikoner
 2374;recipe;;Mat – måltider og småmat
-2375;rectangle;;Beskrivende form
+2375;rectangle;rektangel;Beskrivende form
 2376;recycle_bin;;Datamaskin – ikoner
 2377;recycle_logo;;Naturfag – miljø
 2378;recycling_bins;;Bygning – innhold
-2379;red;;Kunst – farger
+2379;red;rød;Kunst – farger
 2380;refridgerate_,_to;;Mat – kjøkkenhandlinger
 2381;refuse_collector_1a;;Mennesker – yrker
 2382;refuse_collector_1b;;Mennesker – yrker
@@ -2386,26 +2386,26 @@
 2385;refuse_lorry;;Transport – vei
 2386;reindeer;;Dyr – pattedyr
 2387;relax_3_,_to;;Mennesker – handlinger
-2388;remote_control;;Elektrisk – medier
+2388;remote_control;fjernkontroll;Elektrisk – medier
 2389;retire_,_to;;Mennesker – handlinger
 2390;retired;;Mennesker – beskrivelse
 2391;rhinoceros;;Dyr – pattedyr
 2392;rhombus;;Beskrivende form
 2393;rhubarb;;Mat – grønnsaker og salat
 2394;ribbon;;Feiring – ting
-2395;rice;;Mat – pasta og ris
+2395;rice;ris;Mat – pasta og ris
 2396;rice_cake;;Mat – pasta og ris
 2397;rice_packet;;Mat – pasta og ris
-2398;ride_horse_,_to;;Sport
+2398;ride_horse_,_to;ri;Sport
 2399;riding_hat;;Klær – sport
 2400;rifle;;Militært
-2401;right;;Beskrivende retning
+2401;right;høyre;Beskrivende retning
 2402;right_click;;Elektrisk – datamaskin
 2403;right_hand;hånd;Helse – kroppsdeler
 2404;ring;;Klær – smykker
 2405;ring_binder;;Arbeid og skole – skrivesaker
 2406;risen;;Religion – høytid
-2407;road;;Ferie og reise
+2407;road;vei;Ferie og reise
 2408;roast_dinner;;Mat – måltider og småmat
 2409;robin;;Dyr – fugler
 2410;rocket;;Transport – rom
@@ -2419,14 +2419,14 @@
 2418;roman_blind;;Bygning – innhold
 2419;room;;Bygning – offentlige
 2420;roots;;Planter og trær
-2421;rose;;Planter og trær
+2421;rose;rose;Planter og trær
 2422;rosette;;Sport – utstyr
 2423;rotary_washing_line;;Bygning – innhold
 2424;rowing_boat;;Transport – vann
 2425;Rudolph;;Feiring – ting
-2426;rug;;Bygning – innhold
+2426;rug;teppe;Bygning – innhold
 2427;rugby_ball;;Sport – utstyr
-2428;run_,_to;;Sport
+2428;run_,_to;løpe;Sport
 2429;S;;Alfabet
 2430;s_-_lower_case;;Alfabet
 2431;sack;;Feiring – ting
@@ -2438,11 +2438,11 @@
 2437;safety_pin;;Helse – hygieneartikler
 2438;sailor_1a;;Mennesker – yrker
 2439;sailor_1b;;Mennesker – yrker
-2440;salad;;Mat – grønnsaker og salat
+2440;salad;salat;Mat – grønnsaker og salat
 2441;salad_packet;;Mat – grønnsaker og salat
 2442;salad_plate;;Mat – grønnsaker og salat
-2443;salami_sausage;;Mat – kjøtt
-2444;salt;;Mat – kjøkkenutstyr
+2443;salami_sausage;salami;Mat – kjøtt
+2444;salt;salt;Mat – kjøkkenutstyr
 2445;salt_,_to;;Mat – spising og mating
 2446;salty;;Mat – spising og mating
 2447;same;;Beskrivende mengde
@@ -2463,7 +2463,7 @@
 2462;sauce_brown;;Mat – ingredienser
 2463;sauce_cranberry;;Mat – ingredienser
 2464;sauce_tomato;;Mat – kjøkkenutstyr
-2465;saucepan;;Mat – kjøkkenutstyr
+2465;saucepan;kjele;Mat – kjøkkenutstyr
 2466;saucer;;Mat – kjøkkenutstyr
 2467;sausage_and_mash;;Mat – måltider og småmat
 2468;sausage_cumberland;;Mat – kjøtt
@@ -2479,7 +2479,7 @@
 2478;scanning;;Datamaskin – ikoner
 2479;scar;;Helse – kroppsdeler
 2480;scarecrow;;Verktøy – hage
-2481;scarf;;Klær – generelt
+2481;scarf;skjerf;Klær – generelt
 2482;scary;;Mennesker – beskrivelse
 2483;school;skole;Bygning – skole
 2484;school_1;;Bygning – skole
@@ -2487,18 +2487,18 @@
 2486;science;;Arbeid og skole – fag
 2487;science_class;;Arbeid og skole – timeplan
 2488;science_room;;Bygning – skole
-2489;scissors;;Helse – hygieneartikler
+2489;scissors;saks;Helse – hygieneartikler
 2490;scoop;;Mat – kjøkkenutstyr
 2491;scoop_,_to;;Mat – kjøkkenhandlinger
 2492;score_goal_,_to;;Sport
 2493;screw;;Verktøy – verksted
-2494;screwdriver;;Verktøy – verksted
+2494;screwdriver;skrutrekker;Verktøy – verksted
 2495;scrubbing_brush;;Bygning – innhold
 2496;seagull;;Dyr – fugler
 2497;seahorse;;Dyr – fisk og sjøpattedyr
-2498;seal;;Dyr – fisk og sjøpattedyr
-2499;seat_belt;;Transport – vei
-2500;second;;Beskrivende tid
+2498;seal;sel;Dyr – fisk og sjøpattedyr
+2499;seat_belt;sikkerhetsbelte;Transport – vei
+2500;second;sekund;Beskrivende tid
 2501;second_3;;Beskrivende posisjon
 2502;secretary_1a;;Mennesker – yrker
 2503;secretary_1b;;Mennesker – yrker
@@ -2512,47 +2512,47 @@
 2511;sensory_room;;Bygning – skole
 2512;sensory_tube;;Kommunikasjonshjelpemidler
 2513;serene_lady;;Mennesker – følelser
-2514;serene_man;;Mennesker – følelser
+2514;serene_man;rolig;Mennesker – følelser
 2515;serve_,_to;;Mat – kjøkkenhandlinger
 2516;serviette;;Mat – spising og mating
 2517;set_the_table_,_to;;Bygning – husarbeid
 2518;set_timer_,_to;;Mat – kjøkkenhandlinger
-2519;settee_1;;Bygning – møbler
+2519;settee_1;sofa;Bygning – møbler
 2520;settee_2;;Bygning – møbler
-2521;seven;;Tall
+2521;seven;sju;Tall
 2522;seven_dots;;Tall
 2523;seventeen;;Tall
 2524;seventy;;Tall
 2525;seventy_five_percent;;Beskrivende mengde
 2526;shallow;;Beskrivende mengde
-2527;shampoo;;Helse – hygieneartikler
+2527;shampoo;sjampo;Helse – hygieneartikler
 2528;shampoo_animal_,_to;;Dyr – stell
 2529;shampoo_hair_,_to;;Helse – personlig hygiene
 2530;shape_puzzle;;Fritid – leker
 2531;shapes;;Beskrivende form
 2532;shapesorter;;Fritid – leker
 2533;sharp;;Beskrivende form
-2534;shave_,_to;;Helse – personlig hygiene
+2534;shave_,_to;barbere;Helse – personlig hygiene
 2535;shave_underarm_,_to;;Helse – personlig hygiene
 2536;shave_with_razor_,_to;;Helse – personlig hygiene
 2537;shaving_cream;;Helse – hygieneartikler
-2538;sheep;;Dyr – pattedyr
+2538;sheep;sau;Dyr – pattedyr
 2539;shells;;Naturfag – miljø
 2540;shepherd_1a;;Mennesker – yrker
 2541;shepherd_1b;;Mennesker – yrker
 2542;shin;;Helse – kroppsdeler
 2543;shiny;;Beskrivende tilstand
-2544;shirt;;Klær – generelt
+2544;shirt;skjorte;Klær – generelt
 2545;shoe_-_ladies;;Klær – generelt
-2546;shoe_-_mans;;Klær – generelt
+2546;shoe_-_mans;sko;Klær – generelt
 2547;shooting_star;;Naturfag
 2548;shop;butikk;Bygning – butikk
 2549;shop_2;handle;Bygning – butikk
-2550;short;;Mennesker – beskrivelse
+2550;short;kort;Mennesker – beskrivelse
 2551;short_2;;Beskrivende mengde
 2552;short_hair;;Mennesker – beskrivelse
 2553;shorts;;Klær – generelt
-2554;shoulder;;Helse – kroppsdeler
+2554;shoulder;skulder;Helse – kroppsdeler
 2555;shower;dusj;Helse – hygieneartikler
 2556;shower_1_,_to;;Helse – personlig hygiene
 2557;shower_2_,_to;;Helse – personlig hygiene
@@ -2573,13 +2573,13 @@
 2572;singer_1b;;Mennesker – yrker
 2573;singer_2a;;Mennesker – yrker
 2574;singer_2b;;Mennesker – yrker
-2575;single_bed;rommet mitt;Bygning – møbler
-2576;sink;;Mat – kjøkkenutstyr
+2575;single_bed;;Bygning – møbler
+2576;sink;vask;Mat – kjøkkenutstyr
 2577;sink_2;;Bygning – innhold
-2578;sister;;Mennesker – relasjoner
+2578;sister;søster;Mennesker – relasjoner
 2579;sit_at_computer_,_to;;Elektrisk – datamaskin
 2580;sit_at_computer_,_to_2;;Elektrisk – datamaskin
-2581;six;;Tall
+2581;six;seks;Tall
 2582;six_dots;;Tall
 2583;sixteen;;Tall
 2584;sixty;;Tall
@@ -2587,38 +2587,38 @@
 2586;skateboard;;Transport – vei
 2587;skeleton;;Helse – kroppsdeler
 2588;ski_,_to;;Sport
-2589;skin;;Helse – kroppsdeler
-2590;skirt;;Klær – generelt
+2589;skin;hud;Helse – kroppsdeler
+2590;skirt;skjørt;Klær – generelt
 2591;skis;;Sport – utstyr
 2592;skull;;Helse – kroppsdeler
 2593;skunk;;Dyr – pattedyr
-2594;sledge;;Transport – vei
+2594;sledge;aking;Transport – vei
 2595;sleep_suit_baby;;Klær – generelt
 2596;sleigh;;Transport – vei
 2597;slice;;Beskrivende form
-2598;slide;;Fritid – lekeplass
+2598;slide;sklie;Fritid – lekeplass
 2599;sling;;Helse – medisinsk utstyr
-2600;slippers;;Klær – generelt
-2601;slippery;;Mennesker – beskrivelse
+2600;slippers;tøfler;Klær – generelt
+2601;slippery;glatt;Mennesker – beskrivelse
 2602;slug;;Dyr – skalldyr og bløtdyr
 2603;smoke_,_to;;Helse – sykdom og plager
 2604;smooth;;Naturfag
-2605;snail;;Dyr – skalldyr og bløtdyr
+2605;snail;snegle;Dyr – skalldyr og bløtdyr
 2606;snake;;Dyr – krypdyr og amfibier
 2607;sneering_lady;;Mennesker – følelser
 2608;sneering_man;;Mennesker – følelser
 2609;sneeze_cold;;Helse – sykdom og plager
-2610;snow;;Miljø – vær
-2611;soap;;Helse – hygieneartikler
-2612;socks;;Klær – generelt
-2613;soft;;Beskrivende tilstand
+2610;snow;snø;Miljø – vær
+2611;soap;såpe;Helse – hygieneartikler
+2612;socks;sokker;Klær – generelt
+2613;soft;myk;Beskrivende tilstand
 2614;soldier_1a;;Mennesker – yrker
 2615;soldier_1b;;Mennesker – yrker
 2616;soldier_2a;;Mennesker – yrker
 2617;soldier_2b;;Mennesker – yrker
 2618;sole;;Helse – kroppsdeler
 2619;some;;Beskrivende mengde
-2620;son;;Mennesker – relasjoner
+2620;son;sønn;Mennesker – relasjoner
 2621;soup;suppe;Mat – måltider og småmat
 2622;soup_carrot;;Mat – måltider og småmat
 2623;soup_chicken;;Mat – måltider og småmat
@@ -2627,7 +2627,7 @@
 2626;soup_pea;;Mat – måltider og småmat
 2627;soup_tomato;;Mat – måltider og småmat
 2628;soup_vegetable;;Mat – måltider og småmat
-2629;sour;;Mat – spising og mating
+2629;sour;sur;Mat – spising og mating
 2630;sour_cream;;Mat – meieri
 2631;south;;Beskrivende retning
 2632;south_east;;Beskrivende retning
@@ -2635,7 +2635,7 @@
 2634;space_bar;;Datamaskin – ikoner
 2635;spaceship;;Transport – rom
 2636;spade;;Fritid – leker
-2637;spaghetti;;Mat – pasta og ris
+2637;spaghetti;spaghetti;Mat – pasta og ris
 2638;spaghetti_bolognaise;;Mat – måltider og småmat
 2639;sparkler;;Feiring – ting
 2640;spatula;;Mat – kjøkkenutstyr
@@ -2644,13 +2644,13 @@
 2643;speech_language_therapist_1b;;Mennesker – yrker
 2644;speech_language_therapist_2a;;Mennesker – yrker
 2645;speech_language_therapist_2b;;Mennesker – yrker
-2646;spicy;;Mat – spising og mating
-2647;spider;;Dyr – edderkopper og insekter
+2646;spicy;sterk;Mat – spising og mating
+2647;spider;edderkopp;Dyr – edderkopper og insekter
 2648;spiders_web;;Dyr – leveområder
-2649;spinach;;Mat – grønnsaker og salat
+2649;spinach;spinat;Mat – grønnsaker og salat
 2650;spine;;Helse – kroppsdeler
 2651;sponge;;Helse – hygieneartikler
-2652;spoon;;Mat – kjøkkenutstyr
+2652;spoon;skje;Mat – kjøkkenutstyr
 2653;spoon_adapted;;Mat – spising og mating
 2654;spot_light;;Bygning – innhold
 2655;spotty;;Beskrivende tilstand
@@ -2659,22 +2659,22 @@
 2658;spring;;Beskrivende tid
 2659;spring_onions;;Mat – grønnsaker og salat
 2660;sprinkle_,_to;;Mat – kjøkkenhandlinger
-2661;square;;Beskrivende form
+2661;square;firkant;Beskrivende form
 2662;square_setsquare;;Verktøy – verksted
 2663;squash;;Drikke – typer
 2664;squash_,_to;;Mat – kjøkkenhandlinger
 2665;squeak_,_to;;Dyr – kjennetegn
-2666;squirrel_1a;;Dyr – pattedyr
+2666;squirrel_1a;ekorn;Dyr – pattedyr
 2667;squirrel_1b;;Dyr – pattedyr
 2668;stable;;Dyr – leveområder
 2669;stable_1;;Dyr – leveområder
 2670;stable_2;;Dyr – leveområder
 2671;stag;;Dyr – pattedyr
-2672;stairs;;Bygning – konstruksjon
+2672;stairs;trapp;Bygning – konstruksjon
 2673;standard_lamp;;Bygning – møbler
 2674;staple_,_to;;Arbeid og skole – skrivesaker
 2675;stapler;;Arbeid og skole – skrivesaker
-2676;star;;Naturfag – astronomi
+2676;star;stjerne;Naturfag – astronomi
 2677;star_2;;Naturfag – astronomi
 2678;star_stacker;;Fritid – leker
 2679;starfish;;Dyr – andre virvelløse
@@ -2705,13 +2705,13 @@
 2704;stock_cubes;;Mat – ingredienser
 2705;stomach;mage;Helse – kroppsdeler
 2706;stomach_1;;Helse – kroppsdeler
-2707;stomach_ache;;Helse – sykdom og plager
-2708;stone;;Planter og trær
+2707;stomach_ache;vondt i magen;Helse – sykdom og plager
+2708;stone;stein;Planter og trær
 2709;stool;;Bygning – møbler
 2710;straight;;Beskrivende form
 2711;strain_,_to;;Mat – kjøkkenhandlinger
 2712;straw;sugerør;Mat – kjøkkenutstyr
-2713;strawberry;;Mat – frukt
+2713;strawberry;jordbær;Mat – frukt
 2714;strawberry_jam;;Mat – godteri og dessert
 2715;string;;Bygning – innhold
 2716;striped;;Beskrivende tilstand
@@ -2725,29 +2725,29 @@
 2724;sugar_brown;;Mat – ingredienser
 2725;sugar_white;;Mat – ingredienser
 2726;suit_-_ladys;;Klær – generelt
-2727;suit_-_mans;;Klær – generelt
-2728;suitcase_1;;Ferie og reise
+2727;suit_-_mans;dress;Klær – generelt
+2728;suitcase_1;koffert;Ferie og reise
 2729;suitcase_2;;Ferie og reise
 2730;sum;;Tall – aktivitet
-2731;summer;;Beskrivende tid
-2732;sun;;Beskrivende tid
+2731;summer;sommer;Beskrivende tid
+2732;sun;sol;Beskrivende tid
 2733;sun_lounger;;Ferie og reise
 2734;sunglasses;;Klær – tilbehør
 2735;sunscreen;;Helse – hygieneartikler
-2736;surgery_health_centre;;Bygning – offentlige
+2736;surgery_health_centre;sykehus;Bygning – offentlige
 2737;surprised_lady;;Mennesker – følelser
 2738;surprised_man;overrasket;Mennesker – følelser
 2739;swan;;Dyr – fugler
 2740;sweatshirt;;Klær – generelt
 2741;swede;;Mat – grønnsaker og salat
-2742;sweet;;Mat – godteri og dessert
+2742;sweet;søt;Mat – godteri og dessert
 2743;sweet_2;;Mat – spising og mating
 2744;sweet_potato;;Mat – grønnsaker og salat
-2745;sweetcorn;;Mat – grønnsaker og salat
+2745;sweetcorn;mais;Mat – grønnsaker og salat
 2746;swim_,_to;svømme;Sport
 2747;swimming_cap;;Klær – sport
 2748;swimming_class;;Arbeid og skole – timeplan
-2749;swimming_costume;;Klær – sport
+2749;swimming_costume;badetøy;Klær – sport
 2750;swimming_trunks;;Klær – sport
 2751;swing;;Fritid – lekeplass
 2752;swing_,_to;;Fritid – lekeplass
@@ -2761,11 +2761,11 @@
 2760;syringe;;Helse – medisinsk utstyr
 2761;T;;Alfabet
 2762;t_-_lower_case;;Alfabet
-2763;table;;Bygning – møbler
+2763;table;bord;Bygning – møbler
 2764;table_2;;Bygning – møbler
 2765;table_cloth;;Mat – kjøkkenutstyr
 2766;tablecloth;;Mat – spising og mating
-2767;tablet_blister_pack;;Helse – medisinsk utstyr
+2767;tablet_blister_pack;tablett;Helse – medisinsk utstyr
 2768;tablets;;Helse – medisinsk utstyr
 2769;take_a_work_break_,_to;;Mennesker – handlinger
 2770;take_off_cap_,_to;;Helse – personlig hygiene
@@ -2775,16 +2775,16 @@
 2774;takeaway_container;;Mat – måltider og småmat
 2775;takeaway_indian;;Mat – måltider og småmat
 2776;takeaway_pizza;;Mat – måltider og småmat
-2777;tall;;Mennesker – beskrivelse
+2777;tall;høy;Mennesker – beskrivelse
 2778;tampon;;Helse – hygieneartikler
 2779;tap;;Helse – hygieneartikler
 2780;tape_measure;;Verktøy – verksted
 2781;tape_recorder;;Elektrisk – generelt
 2782;tart;;Mat – godteri og dessert
 2783;tartan;;Klær – generelt
-2784;taste_,_to;;Mat – spising og mating
+2784;taste_,_to;smake;Mat – spising og mating
 2785;tattoo;;Mennesker – beskrivelse
-2786;taxi;;Transport – vei
+2786;taxi;drosje;Transport – vei
 2787;taxi_driver_1a;;Mennesker – yrker
 2788;taxi_driver_1b;;Mennesker – yrker
 2789;taxi_driver_1c;;Mennesker – yrker
@@ -2799,39 +2799,39 @@
 2798;tea_spoon;;Mat – kjøkkenutstyr
 2799;tea_time;;Beskrivende tid
 2800;tea_towel;;Mat – kjøkkenutstyr
-2801;teacher_1a;;Mennesker – yrker
+2801;teacher_1a;lærer;Mennesker – yrker
 2802;teacher_1b;;Mennesker – yrker
 2803;teacher_2a;;Mennesker – yrker
 2804;teacher_2b;;Mennesker – yrker
 2805;teapot;;Mat – kjøkkenutstyr
 2806;technology;;Elektrisk – generelt
-2807;teddy_bear;;Fritid – leker
+2807;teddy_bear;bamse;Fritid – leker
 2808;teeth;;Helse – kroppsdeler
 2809;teeth_2;;Helse – kroppsdeler
 2810;telephone_handset;;Elektrisk – telefon
 2811;telephone_toy;;Fritid – leker
 2812;temple;;Helse – kroppsdeler
-2813;ten;;Tall
-2814;tennis;;Sport
+2813;ten;ti;Tall
+2814;tennis;tennis;Sport
 2815;terracotta;;Kunst – farger
 2816;test;;Arbeid og skole – utdanning
 2817;test_tube;;Naturfag
 2818;text_mobile_message_,_to;;Elektrisk – telefon
 2819;text_phone;;Elektrisk – telefon
 2820;theme_park;;Ferie og reise
-2821;thermometer;;Helse – medisinsk utstyr
+2821;thermometer;termometer;Helse – medisinsk utstyr
 2822;thermometer_2;;Naturfag
-2823;thick;;Beskrivende mengde
+2823;thick;tykk;Beskrivende mengde
 2824;thigh;;Helse – kroppsdeler
-2825;thin;;Mennesker – beskrivelse
+2825;thin;tynn;Mennesker – beskrivelse
 2826;thin_2;;Beskrivende mengde
-2827;thirsty;tørst;Mat – spising og mating
+2827;thirsty;tørst / Jeg er tørst;Mat – spising og mating
 2828;thirteen;;Tall
 2829;thirty;;Tall
 2830;this_month;;Beskrivende tid
 2831;this_week;;Beskrivende tid
 2832;thousand;;Tall
-2833;three;;Tall
+2833;three;tre;Tall
 2834;three_dots;;Tall
 2835;three_quarters;;Beskrivende mengde
 2836;three_wise_kings;;Religion – personer
@@ -2839,15 +2839,15 @@
 2838;through;;Beskrivende retning
 2839;thumb;;Helse – kroppsdeler
 2840;thumbs;;Helse – kroppsdeler
-2841;thunder_storm;;Miljø – vær
+2841;thunder_storm;torden;Miljø – vær
 2842;tidy_up_,_to;;Bygning – husarbeid
 2843;tie;;Klær – generelt
 2844;tie_2_,_to;;Helse – personlig hygiene
-2845;tiger;;Dyr – pattedyr
-2846;tights;;Klær – generelt
+2845;tiger;tiger;Dyr – pattedyr
+2846;tights;strømper;Klær – generelt
 2847;time_out;;Arbeid og skole – timeplan
 2848;timer_2;;Mat – kjøkkenutstyr
-2849;tin;;Mat – kjøkkenutstyr
+2849;tin;boks;Mat – kjøkkenutstyr
 2850;tin_can;;Mat – måltider og småmat
 2851;tin_foil;;Mat – kjøkkenutstyr
 2852;tinned_apricots;;Mat – frukt
@@ -2864,27 +2864,27 @@
 2863;tippex;;Arbeid og skole – skrivesaker
 2864;tissues;;Helse – hygieneartikler
 2865;toad;;Dyr – krypdyr og amfibier
-2866;toast;;Mat – kjøkkenutstyr
-2867;toaster;;Mat – kjøkkenutstyr
-2868;today;;Beskrivende tid
+2866;toast;toast;Mat – kjøkkenutstyr
+2867;toaster;brødrister;Mat – kjøkkenutstyr
+2868;today;i dag;Beskrivende tid
 2869;toe_nail;;Helse – kroppsdeler
 2870;toilet;toalett;Helse – hygieneartikler
 2871;toilet_,_go_to_the;;Helse – hygieneartikler
-2872;toilet_roll;;Helse – hygieneartikler
+2872;toilet_roll;toalettpapir;Helse – hygieneartikler
 2873;toilets;;Kommunikasjon – skilt
-2874;tomato;;Mat – grønnsaker og salat
+2874;tomato;tomat;Mat – grønnsaker og salat
 2875;tomato_juice;;Drikke – typer
 2876;tomato_slice;;Mat – grønnsaker og salat
 2877;tomb_1;;Bygning – offentlige
 2878;tomb_2;;Bygning – offentlige
-2879;tomorrow;;Beskrivende tid
+2879;tomorrow;i morgen;Beskrivende tid
 2880;tongs;;Mat – kjøkkenutstyr
-2881;tongue;;Helse – kroppsdeler
+2881;tongue;tunge;Helse – kroppsdeler
 2882;tooth;tann;Helse – kroppsdeler
-2883;toothache;;Helse – sykdom og plager
-2884;toothbrush;;Helse – hygieneartikler
+2883;toothache;vondt i tannen;Helse – sykdom og plager
+2884;toothbrush;tannbørste;Helse – hygieneartikler
 2885;toothbrush_electric;;Helse – hygieneartikler
-2886;toothpaste;;Helse – hygieneartikler
+2886;toothpaste;tannkrem;Helse – hygieneartikler
 2887;top;;Beskrivende posisjon
 2888;top_2;;Beskrivende posisjon
 2889;topsoil;;Naturfag – miljø
@@ -2895,18 +2895,18 @@
 2894;toss_pancake_,_to;;Mat – brød og bakst
 2895;touch_screen;;Elektrisk – datamaskin
 2896;toupee;;Helse – hygieneartikler
-2897;towel;;Helse – hygieneartikler
+2897;towel;håndkle;Helse – hygieneartikler
 2898;toy_box;;Fritid – leker
 2899;toy_car;;Fritid – leker
 2900;toy_soldier;;Fritid – leker
-2901;toys;;Fritid – leker
+2901;toys;leker;Fritid – leker
 2902;trachea;;Helse – kroppsdeler
 2903;tracksuit;;Klær – sport
-2904;tractor;;Transport – vei
+2904;tractor;traktor;Transport – vei
 2905;traffic_lights;;Transport – vei
-2906;train;;Transport – skinner
+2906;train;tog;Transport – skinner
 2907;trainers;;Klær – generelt
-2908;trampoline;;Sport – utstyr
+2908;trampoline;trampoline;Sport – utstyr
 2909;trampoline_,_to;;Sport
 2910;transparent;;Naturfag
 2911;trap;;Dyr – diverse
@@ -2916,7 +2916,7 @@
 2915;tree;;Planter og trær
 2916;tree_ornament_chocolate;;Feiring – ting
 2917;tree_trunk;;Planter og trær
-2918;triangle_acute;;Beskrivende form
+2918;triangle_acute;trekant;Beskrivende form
 2919;triangle_equilateral;;Beskrivende form
 2920;triangle_isosceles;;Beskrivende form
 2921;triangle_obtuse;;Beskrivende form
@@ -2924,7 +2924,7 @@
 2923;triangle_scalene;;Beskrivende form
 2924;trick_or_treat;;Feiring – arrangement
 2925;tripod;;Naturfag
-2926;trousers;;Klær – generelt
+2926;trousers;bukse;Klær – generelt
 2927;trowel;;Verktøy – hage
 2928;t-shirt;;Klær – generelt
 2929;tulip;;Planter og trær
@@ -2938,42 +2938,42 @@
 2937;turnip;;Mat – grønnsaker og salat
 2938;turtle;;Dyr – krypdyr og amfibier
 2939;tv_drama;;Elektrisk – TV
-2940;twelve;;Tall
-2941;twenty;;Tall
+2940;twelve;tolv;Tall
+2941;twenty;tjue;Tall
 2942;twenty_five_percent;;Beskrivende mengde
-2943;two;;Tall
+2943;two;to;Tall
 2944;two_dots;;Tall
 2945;two_thirds;;Beskrivende mengde
 2946;U;;Alfabet
 2947;u_-_lower_case;;Alfabet
-2948;ugly;;Mennesker – beskrivelse
+2948;ugly;stygg;Mennesker – beskrivelse
 2949;umbrella;;Klær – tilbehør
 2950;unbuckle_,_to;;Helse – personlig hygiene
 2951;unbutton_,_to;;Helse – personlig hygiene
-2952;uncle_maternal;;Mennesker – relasjoner
+2952;uncle_maternal;onkel;Mennesker – relasjoner
 2953;uncle_paternal;;Mennesker – relasjoner
 2954;under_1;;Beskrivende posisjon
 2955;underarm;;Helse – kroppsdeler
 2956;underarm_hair;;Helse – kroppsdeler
 2957;underground_sign;;Transport – skinner
 2958;underground_train;;Transport – skinner
-2959;undress_,_to;;Helse – personlig hygiene
+2959;undress_,_to;kle av;Helse – personlig hygiene
 2960;untie_,_to;;Helse – personlig hygiene
-2961;up;;Beskrivende retning
+2961;up;opp;Beskrivende retning
 2962;upper_arm;;Helse – kroppsdeler
 2963;Uranus;;Naturfag – astronomi
 2964;usb_stick;;Elektrisk – datamaskin
 2965;use_computer_,_to;;Elektrisk – datamaskin
 2966;V;;Alfabet
 2967;v_-_lower_case;;Alfabet
-2968;vacuum_cleaner_1;;Bygning – innhold
+2968;vacuum_cleaner_1;støvsuger;Bygning – innhold
 2969;vacuum_cleaner_2;;Bygning – innhold
 2970;vacuum_cleaner_hand_held;;Bygning – innhold
 2971;vagina;;Helse – kroppsdeler
 2972;van;;Transport – vei
 2973;varnish;;Verktøy – verksted
 2974;vase;;Bygning – innhold
-2975;vegetables;;Mat – grønnsaker og salat
+2975;vegetables;grønnsaker;Mat – grønnsaker og salat
 2976;Venus;;Naturfag – astronomi
 2977;vertical_blinds;;Bygning – innhold
 2978;vest;;Klær – generelt
@@ -2983,12 +2983,12 @@
 2982;video_tape;;Elektrisk – medier
 2983;vine;;Planter og trær
 2984;vinegar;;Mat – ingredienser
-2985;visitor_1a;;Mennesker – yrker
+2985;visitor_1a;gjest;Mennesker – yrker
 2986;visitor_1b;;Mennesker – yrker
 2987;visor;;Klær – generelt
 2988;visor_2;;Klær – sport
 2989;volleyball;;Sport
-2990;vomit_,_to;syk;Helse – sykdom og plager
+2990;vomit_,_to;oppkast;Helse – sykdom og plager
 2991;vulture;;Dyr – fugler
 2992;W;;Alfabet
 2993;w_-_lower_case;;Alfabet
@@ -3004,22 +3004,22 @@
 3003;wallet;;Klær – tilbehør
 3004;walnut;;Mat – nøtter
 3005;walrus;;Dyr – fisk og sjøpattedyr
-3006;wardrobe;;Bygning – møbler
+3006;wardrobe;skap;Bygning – møbler
 3007;warm_clothes;;Klær – generelt
 3008;warm_fire;;Beskrivende tilstand
 3009;warning_light;;Elektrisk – generelt
 3010;wash_clothes_,_to;;Bygning – husarbeid
-3011;wash_face_,_to;;Helse – personlig hygiene
-3012;wash_hands_,_to;;Helse – personlig hygiene
+3011;wash_face_,_to;vaske ansikt;Helse – personlig hygiene
+3012;wash_hands_,_to;vaske hender;Helse – personlig hygiene
 3013;wash_up_,_to;;Bygning – husarbeid
 3014;wash_vegetables_,_to;;Mat – kjøkkenhandlinger
-3015;washing_machine;;Bygning – utstyr og apparater
-3016;washing_powder;;Bygning – innhold
-3017;washing_up_bowl;;Bygning – innhold
+3015;washing_machine;vaskemaskin;Bygning – utstyr og apparater
+3016;washing_powder;vaskepulver;Bygning – innhold
+3017;washing_up_bowl;oppvask;Bygning – innhold
 3018;washing_up_liquid;;Bygning – innhold
-3019;wasp;;Dyr – edderkopper og insekter
+3019;wasp;veps;Dyr – edderkopper og insekter
 3020;waste_paper_bin;;Bygning – innhold
-3021;watch;;Klær – smykker
+3021;watch;klokke;Klær – smykker
 3022;water;vann;Drikke – typer
 3023;water_bottle_hamster;;Dyr – fôring
 3024;water_bowl;;Dyr – fôring
@@ -3035,17 +3035,17 @@
 3034;webbed_foot;;Dyr – kjennetegn
 3035;webcam;;Elektrisk – datamaskin
 3036;weeds;;Planter og trær
-3037;week;;Beskrivende tid
+3037;week;uke;Beskrivende tid
 3038;week_1;;Beskrivende tid
-3039;weekend;;Beskrivende tid
+3039;weekend;helg;Beskrivende tid
 3040;weigh_,_to;;Beskrivende mengde
 3041;wellington_boots;;Klær – generelt
 3042;west;;Beskrivende retning
-3043;wet;;Beskrivende tilstand
+3043;wet;våt;Beskrivende tilstand
 3044;wet_1;;Beskrivende tilstand
 3045;what;hva;Spørsmål
 3046;wheelbarrow;;Verktøy – hage
-3047;wheelchair;;Transport – vei
+3047;wheelchair;rullestol;Transport – vei
 3048;wheelchair_and_switch_mount;;Kommunikasjonshjelpemidler
 3049;wheelchair_communication_aid;;Kommunikasjonshjelpemidler
 3050;wheelie_bin;;Bygning – innhold
@@ -3058,7 +3058,7 @@
 3057;whisk;;Mat – kjøkkenutstyr
 3058;whisk_,_to;;Mat – kjøkkenhandlinger
 3059;whiskers;;Dyr – kjennetegn
-3060;white;;Kunst – farger
+3060;white;hvit;Kunst – farger
 3061;whiteboard;;Bygning – utstyr og apparater
 3062;who;hvem;Spørsmål
 3063;whole;;Beskrivende mengde
@@ -3068,19 +3068,19 @@
 3067;wig_2;;Helse – hygieneartikler
 3068;Wii;;Elektrisk – medier
 3069;Wii_Fit;;Elektrisk – medier
-3070;window;;Bygning – konstruksjon
+3070;window;vindu;Bygning – konstruksjon
 3071;windpipe;;Helse – kroppsdeler
 3072;wine;;Drikke – typer
 3073;wing;;Dyr – kjennetegn
 3074;winner;;Sport
-3075;winter;;Beskrivende tid
+3075;winter;vinter;Beskrivende tid
 3076;wipe_table_,_to;;Bygning – husarbeid
 3077;wire_break;;Elektrisk – generelt
 3078;wishbone;;Mat – fjærfe
 3079;witch;;Feiring – ting
 3080;witches_hat;;Feiring – ting
-3081;wolf;;Dyr – pattedyr
-3082;wood;;Verktøy – verksted
+3081;wolf;ulv;Dyr – pattedyr
+3082;wood;skog;Verktøy – verksted
 3083;wood_lathe;;Verktøy – verksted
 3084;wooden_spoon;;Mat – kjøkkenutstyr
 3085;woodstain;;Verktøy – verksted
@@ -3103,8 +3103,8 @@
 3102;xylophone;;Musikk – instrumenter
 3103;Y;;Alfabet
 3104;y_-_lower_case;;Alfabet
-3105;yellow;;Kunst – farger
-3106;yesterday;;Beskrivende tid
+3105;yellow;gul;Kunst – farger
+3106;yesterday;i går;Beskrivende tid
 3107;yogurt;yoghurt;Mat – meieri
 3108;yorkshire_pudding;;Mat – måltider og småmat
 3109;young;;Mennesker – beskrivelse
@@ -3114,12 +3114,12 @@
 3113;yummy;;Mat – spising og mating
 3114;Z;;Alfabet
 3115;z_-_lower_case;;Alfabet
-3116;zebra;;Dyr – pattedyr
+3116;zebra;sebra;Dyr – pattedyr
 3117;zebra_crossing;;Transport – vei
-3118;Zero;;Tall
+3118;Zero;null;Tall
 3119;zip;;Klær – tilbehør
 3120;arrest_,_to;;Verb
-3121;ask_,_to;;Verb
+3121;ask_,_to;spørre;Verb
 3122;attract_,_to;;Verb
 3123;bend_,_to;;Verb
 3124;bend_2_,_to;;Verb
@@ -3130,16 +3130,16 @@
 3129;bounce_,_to;;Verb
 3130;bounce_ball_,_to;;Verb
 3131;box_,_to;;Verb
-3132;bring_,_to;;Verb
-3133;build_,_to;;Verb
+3132;bring_,_to;bringe;Verb
+3133;build_,_to;bygge;Verb
 3134;burn_2_,_to;;Verb
 3135;call_out_,_to;;Verb
-3136;camp_,_to;;Verb
-3137;carry_,_to;;Verb
+3136;camp_,_to;camping;Verb
+3137;carry_,_to;bære;Verb
 3138;carry_books_,_to;;Verb
 3139;carve_meat_,_to;;Verb
 3140;carve_wood_,_to;;Verb
-3141;catch_,_to;;Verb
+3141;catch_,_to;fange;Verb
 3142;catch_2_,_to;;Verb
 3143;celebrate_1_,_to;;Verb
 3144;change_,_to;;Verb
@@ -3148,27 +3148,27 @@
 3147;change_weather_,_to;;Verb
 3148;chase_,_to;;Verb
 3149;cheat_,_to;;Verb
-3150;chew_,_to;;Verb
+3150;chew_,_to;tygge;Verb
 3151;choke_,_to;;Verb
 3152;chop_wood_,_to;;Verb
 3153;clap_hands_,_to;;Verb
 3154;climb_down_,_to;;Verb
 3155;climb_tree_,_to;;Verb
 3156;climb_up_,_to;;Verb
-3157;close_,_to;;Verb
+3157;close_,_to;lukke;Verb
 3158;close_door_,_to;;Verb
 3159;collect_,_to;;Verb
 3160;come_,_to;komme;Verb
 3161;communicate_,_to;;Verb
 3162;computer_folder;;Verb
 3163;copy_,_to;;Verb
-3164;count_,_to;;Verb
+3164;count_,_to;telle;Verb
 3165;count_2_,_to;;Verb
 3166;crawl_,_to;;Verb
 3167;cross_fingers_,_to;;Verb
 3168;crouch_,_to;;Verb
 3169;crumple_paper_,_to;;Verb
-3170;cut_,_to;;Verb
+3170;cut_,_to;klippe / skjære;Verb
 3171;cut_with_scissors_,_to;;Verb
 3172;dance_,_to;danse;Verb
 3173;dance_2_,_to;;Verb
@@ -3188,7 +3188,7 @@
 3187;drink_2_,_to;;Verb
 3188;drink_3_,_to;;Verb
 3189;drip_,_to;;Verb
-3190;drive_,_to;;Verb
+3190;drive_,_to;kjøre;Verb
 3191;drown_,_to;;Verb
 3192;eat_,_to;spise;Verb
 3193;eat_1_,_to;;Verb
@@ -3196,14 +3196,14 @@
 3195;escape_,_to;;Verb
 3196;fall_off_,_to;;Verb
 3197;fall_over_,_to;;Verb
-3198;fasten_,_to;;Verb
+3198;fasten_,_to;feste;Verb
 3199;feed_someone_,_to;;Verb
 3200;feed_someone_2_,_to;;Verb
 3201;fight_,_to;;Verb
 3202;file_metal_,_to;;Verb
 3203;file_wood_,_to;;Verb
-3204;fill_2_,_to;;Verb
-3205;find_,_to;;Verb
+3204;fill_2_,_to;fylle;Verb
+3205;find_,_to;finne;Verb
 3206;flip_coin_,_to;;Verb
 3207;forward_wind;;Verb
 3208;fried_breakfast;;Verb
@@ -3211,7 +3211,7 @@
 3210;get_off_bus_,_to;;Verb
 3211;get_on_bus_,_to;;Verb
 3212;get_out_of_chair_,_to;;Verb
-3213;get_up_,_to;;Verb
+3213;get_up_,_to;stå opp;Verb
 3214;get_up_2_,_to;;Verb
 3215;give_,_to;gi;Verb
 3216;give_up_cake_,_to;;Verb
@@ -3230,41 +3230,41 @@
 3229;hang_,_to;;Verb
 3230;hang_coat_,_to;;Verb
 3231;hatch_,_to;;Verb
-3232;help_,_to;hjelp;Verb
+3232;help_,_to;hjelp / Jeg trenger hjelp;Verb
 3233;hike_,_to;;Verb
 3234;hike_2_,_to;;Verb
 3235;hit_,_to;;Verb
 3236;hit_something_,_to;;Verb
-3237;hold_,_to;;Verb
+3237;hold_,_to;holde;Verb
 3238;hold_hands_,_to;;Verb
 3239;hold_sledge_hammer_,_to;;Verb
 3240;hop_,_to;;Verb
 3241;hop_2_,_to;;Verb
-3242;hug_,_to;;Verb
+3242;hug_,_to;klem;Verb
 3243;hunt_,_to;;Verb
 3244;insert_,_to;;Verb
-3245;jog_,_to;;Verb
+3245;jog_,_to;jogge;Verb
 3246;join_,_to;;Verb
 3247;join_2_,_to;;Verb
 3248;join_3;;Verb
-3249;jump_,_to;;Verb
+3249;jump_,_to;hoppe;Verb
 3250;jump_2_,_to;;Verb
 3251;keep_,_to;;Verb
 3252;kick_ball_,_to;;Verb
 3253;kick_person_,_to;;Verb
 3254;kick_swimming_,_to;;Verb
 3255;kill_,_to;;Verb
-3256;knit_,_to;;Verb
+3256;knit_,_to;strikke;Verb
 3257;knock_,_to;;Verb
 3258;knock_down_,_to;;Verb
 3259;lie_on_back_,_to;;Verb
 3260;look_,_to;se;Verb
-3261;make_,_to;gjøre;Verb
+3261;make_,_to;gjøre / lage;Verb
 3262;meet_,_to;;Verb
 3263;miss_bus_,_to;;Verb
 3264;move_,_to;;Verb
 3265;nod_,_to;;Verb
-3266;open_,_to;;Verb
+3266;open_,_to;åpne;Verb
 3267;open_2_,_to;;Verb
 3268;open_door_,_to;;Verb
 3269;open_door_1_,_to;;Verb
@@ -3272,7 +3272,7 @@
 3271;order_1_,_to;;Verb
 3272;order_2_,_to;;Verb
 3273;pack_suitcase_,_to;;Verb
-3274;paint_,_to;;Verb
+3274;paint_,_to;male;Verb
 3275;paint_1_,_to;;Verb
 3276;paint_2_,_to;;Verb
 3277;park_,_to;;Verb
@@ -3290,12 +3290,12 @@
 3289;press_button_,_to;;Verb
 3290;prop_up_,_to;;Verb
 3291;protect_,_to;;Verb
-3292;pull_,_to;;Verb
+3292;pull_,_to;dra;Verb
 3293;pull_2_,_to;;Verb
-3294;push_,_to;;Verb
+3294;push_,_to;skyve;Verb
 3295;push_2_,_to;;Verb
 3296;push_down_,_to;;Verb
-3297;put_,_to;;Verb
+3297;put_,_to;legge / sette;Verb
 3298;put_away_,_to;;Verb
 3299;put_in_,_to;;Verb
 3300;put_in_cassette_tape_,_to;;Verb
@@ -3308,15 +3308,15 @@
 3307;raise_head_,_to;;Verb
 3308;rake_2_,_to;;Verb
 3309;reach_for_,_to;;Verb
-3310;read_,_to;;Verb
+3310;read_,_to;lese;Verb
 3311;read_2_,_to;;Verb
 3312;read_3_,_to;;Verb
 3313;read_book_,_to;bok;Verb
 3314;receive_,_to;;Verb
-3315;relax_,_to;rolig;Verb
+3315;relax_,_to;slappe av;Verb
 3316;relax_2_,_to;;Verb
 3317;remove_,_to;;Verb
-3318;rest_,_to;;Verb
+3318;rest_,_to;hvile;Verb
 3319;return_,_to;;Verb
 3320;return_book_,_to;;Verb
 3321;rewind;;Verb
@@ -3333,7 +3333,7 @@
 3332;seal_envelope_,_to;;Verb
 3333;separate_,_to;;Verb
 3334;serve_2_,_to;;Verb
-3335;set_table_,_to;;Verb
+3335;set_table_,_to;dekke bordet;Verb
 3336;sew_,_to;;Verb
 3337;shake_,_to;;Verb
 3338;shake_hands_,_to;;Verb
@@ -3341,13 +3341,13 @@
 3340;share_,_to;;Verb
 3341;sharpen_,_to;;Verb
 3342;shoot_,_to;;Verb
-3343;shout_,_to;;Verb
-3344;show_me_,_to;;Verb
+3343;shout_,_to;rope;Verb
+3344;show_me_,_to;vise;Verb
 3345;sign_,_to;;Verb
 3346;sing_,_to;synge;Verb
 3347;sink_,_to;;Verb
 3348;sink_2_,_to;;Verb
-3349;sit_,_to;;Verb
+3349;sit_,_to;sitte / sette seg;Verb
 3350;sit_2_,_to;;Verb
 3351;sit_in_beanbag_,_to;;Verb
 3352;sit_on_floor_,_to;;Verb
@@ -3361,7 +3361,7 @@
 3360;slide_backwards_,_to;;Verb
 3361;slide_forwards_,_to;;Verb
 3362;smear_,_to;;Verb
-3363;smile_,_to;;Verb
+3363;smile_,_to;smile;Verb
 3364;sneak_,_to;;Verb
 3365;sort_,_to;;Verb
 3366;spell_,_to;;Verb
@@ -3371,30 +3371,30 @@
 3370;squeeze_,_to;;Verb
 3371;squirt_,_to;;Verb
 3372;stamp_,_to;;Verb
-3373;stand_,_to;;Verb
+3373;stand_,_to;stå;Verb
 3374;steal_,_to;;Verb
 3375;stir_,_to;;Verb
 3376;stretch_,_to;;Verb
 3377;stroke_2_,_to;;Verb
 3378;study_,_to;;Verb
 3379;swim_2_,_to;;Verb
-3380;take_,_to;ta;Verb
+3380;take_,_to;;Verb
 3381;take_care_of_,_to;;Verb
 3382;take_off_lid_,_to;;Verb
 3383;take_out_,_to;;Verb
-3384;take_picture_,_to;;Verb
-3385;talk_1_,_to;;Verb
+3384;take_picture_,_to;ta bilde;Verb
+3385;talk_1_,_to;snakke;Verb
 3386;talk_2_,_to;;Verb
 3387;talk_3_,_to;;Verb
 3388;talk_4_,_to;;Verb
 3389;tear_,_to;;Verb
-3390;telephone_2_,_to;;Verb
+3390;telephone_2_,_to;ringe;Verb
 3391;telephone_mobile_,_to;;Verb
 3392;telephone_mobile_2_,_to;;Verb
-3393;think_,_to;;Verb
+3393;think_,_to;tenke;Verb
 3394;throw_away_,_to;;Verb
 3395;tickle_,_to;;Verb
-3396;tidy_2_,_to;;Verb
+3396;tidy_2_,_to;rydde;Verb
 3397;tie_,_to;;Verb
 3398;tighten_,_to;;Verb
 3399;touch_,_to;;Verb
@@ -3404,33 +3404,33 @@
 3403;trim_hedge_,_to;;Verb
 3404;turn_,_to;;Verb
 3405;turn_down_light_,_to;;Verb
-3406;turn_off_,_to;;Verb
-3407;turn_on_,_to;;Verb
+3406;turn_off_,_to;slå av;Verb
+3407;turn_on_,_to;slå på;Verb
 3408;turn_up_light_,_to;;Verb
 3409;type_,_to;;Verb
 3410;unbutton_2_,_to;;Verb
 3411;unlock_,_to;;Verb
 3412;verbs_collective;;Verb
-3413;visit_,_to;;Verb
+3413;visit_,_to;besøke;Verb
 3414;vomit_2_,_to;kvalm;Verb
 3415;vote_,_to;;Verb
-3416;wait_,_to;vente;Verb
+3416;wait_,_to;vente / Vent litt;Verb
 3417;wait_table_,_to;;Verb
-3418;wake_up_,_to;;Verb
-3419;walk_,_to;tur;Verb
+3418;wake_up_,_to;våkne;Verb
+3419;walk_,_to;gå tur;Verb
 3420;walk_downstairs_,_to;;Verb
 3421;walk_upstairs_,_to;;Verb
 3422;walk_up_to_,_to;;Verb
 3423;want_,_to;vil;Verb
-3424;watch_,_to;se TV;Verb
+3424;watch_,_to;;Verb
 3425;wear_helmet_,_to;;Verb
 3426;weigh_food_,_to;;Verb
 3427;weigh_person_,_to;;Verb
-3428;whisper_,_to;;Verb
+3428;whisper_,_to;hviske;Verb
 3429;wiggle_,_to;;Verb
 3430;work_2_,_to;;Verb
 3431;wrestle_,_to;;Verb
-3432;write_,_to;;Verb
+3432;write_,_to;skrive;Verb
 3433;write_cheque_,_to;;Verb
 3434;write_letter_,_to;;Verb
 3435;yawn_,_to;;Verb

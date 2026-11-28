@@ -1,7 +1,7 @@
-# PrateBoks (pb) – v0.1 prototype
+# PrateBoks (pb) – v0.3 prototype
 
 Et enkelt norsk talebrett (ASK) for iPad, laget etter `prateboks-spec/PRATEBOKS-SPEC.md` v0.2.
-Ren statisk PWA: vanilla JS (ES-moduler), ingen byggesteg, ingen server-lagring. **Alt tm-oppsett ligger i IndexedDB på iPaden.**
+Ren statisk PWA: vanilla JS (ES-moduler), ingen byggesteg. **Arbeidskopien av tm-oppsettet ligger i IndexedDB på iPaden.** Den eneste server-lagringen er den krypterte sikkerhetskopien (serveren ser bare chiffertekst, se under).
 
 ## Prøve appen
 Live på GitHub Pages: https://remimarents.github.io/prateboks/
@@ -16,9 +16,12 @@ Felles innlogging med Dagsplan er **ikke** koblet på i v1.
 
 ## Hva som er med i v1
 - **Oppsettveiviser** første gang: nivå 1/2/3, visningsnavn (valgfritt, kun lokalt), stemme + test, 4-sifret voksenkode (ingen hovedkode), tips om Hjem-skjerm og Guidet tilgang.
-- **Tm-modus**: kjerneord på faste plasser med Fitzgerald-farger (kant/fyll/av). Nivå 1 = 3×4, nivå 2 = 5×6, nivå 3 = 6×8. Ord på nivå 2 står på samme rad/kolonne på nivå 3.
+- **Tm-modus**: kjerneord på faste plasser med Fitzgerald-farger (kant/fyll/av). Nivå 1 = 4×3 (12), nivå 2 = 6×6 (36), nivå 3 = 8×6 (48). Ord på nivå 2 står på samme rad/kolonne på nivå 3 (testet automatisk).
 - **Meldingsstripe** øverst: «Slett siste», «Tøm», stor «Tal». Valg: si ordet + legg i stripen / bare si / bare stripe.
-- **Seks temamapper** (Mat, Drikke, Følelser, Kropp og helse, Steder og folk, Aktiviteter) med setningsstarter, og automatisk tilbake til Hjem etter valgt ord (kan slås av).
+- **Ordforråd v3: ca. 1 000 ord i 20 kategorier** (se «Kategoristruktur» under), med setningsstarter på hver ordside, brødsmulesti i navigasjonen og automatisk tilbake til Hjem etter valgt ord (kan slås av).
+- **Mine kort**: egen hovedkategori med Familie, Venner, **Personale**, Favorittaktiviteter, Steder jeg liker og Favoritter og ting. Personalet legger inn **bilde + navn** per kort («＋ Nytt kort» i redigering). Bilder beskjæres til firkant, lagres bare i IndexedDB på iPaden og følger med i den krypterte `.prateboks`-filen. Slettes et kort, slettes bildet også.
+- **Hvem er på jobb i dag?**: personalkort kan hukes av som «på jobb i dag» (voksenmeny → «Hvem er på jobb i dag?», eller i redigering). Brukeren ser da store bilder + navn under Mine kort → Personale. Valget gjelder bare dagens dato og nullstilles av seg selv.
+- **Finn ord** (redigering): søker i hele tavla og viser hvor ordet ligger (f.eks. «Hjem › Folk › Yrker og hjelpere»), og hopper dit.
 - **Hurtigfraser** (egen knapp) inkl. «Ring etter hjelp!» med valgfri varsellyd.
 - **Berøringsvern**: holdetid (0–2000 ms, med fremdriftsstrek), aktiver ved slipp, pause etter valg (ignorer gjentatte trykk), ignorer flere fingre, markering (kontur/fyll/invertert/av), klikklyd, testflate. Ingen sveip/zoom/kontekstmeny.
 - **Tale**: Web Speech nb-NO, stemmevalg, hastighet, uttaleordliste («sies som»). Prioritet: eget opptak → uttale → tekst.
@@ -40,18 +43,29 @@ Felles innlogging med Dagsplan er **ikke** koblet på i v1.
 Ord fra ordlisten har `symbol.src = 'auto'` med både Dagsplan- og Mulberry-valg; Innstillinger → Symboler velger «Dagsplan først» (standard) eller «Mulberry først» uten å flytte knapper.
 
 ### Norsk oversettelse av Mulberry
-- `data/mulberry/NorwegianSymbolNames.csv` har **samme format som Mulberrys egen finske fil** (`scripts/data/FinnishSymbolNames.csv` i mulberry-symbols-repoet): UTF-8 med BOM, CRLF, semikolon, kolonnene `symbol-id;symbol-en;symbol-nb;category`. Alle 3 436 rader er med; alle 117 kategorier er oversatt; 116 symboler har norsk navn så langt (kjerneord og mappeord).
+- `data/mulberry/NorwegianSymbolNames.csv` har **samme format som Mulberrys egen finske fil** (`scripts/data/FinnishSymbolNames.csv` i mulberry-symbols-repoet): UTF-8 med BOM, CRLF, semikolon, kolonnene `symbol-id;symbol-en;symbol-nb;category`. Alle 3 436 rader er med; alle 117 kategorier er oversatt; 621 symboler har norsk navn så langt (ordlisten v3).
 - `data/mulberry-nb.json` er appens oppslagsfil (filnavn → `{id, nb:[ord], kategori}`), generert fra CSV-en/kurateringen av `prateboks-app-notes/tools/build_symbols.py`.
 - Når en ansatt velger et Mulberry-symbol i redigering, lagres knappeteksten som lokalt norsk navn; Innstillinger → Symboler → «Eksporter NorwegianSymbolNames.csv» fletter disse inn i fila. Slik kan oversettelsen vokse og senere sendes til Mulberry-prosjektet.
 
+## Kategoristruktur (v3)
+- **Hjem**: kolonner venstre→høyre følger Statpeds Peikeprate: spørreord | pronomen | hjelpeverb | handlingsverb | **substantiv (mapper)** | adjektiv/adverb/svar (ikke, mer, ferdig, ja, nei, hjelp) | beskrivelser (stopp, bra, dårlig, stor, liten, vondt) | tid og småord. Mapper på Hjem: Mat, Drikke, Følelser, Kropp og helse, Mine kort, Alle kategorier.
+- **Alle kategorier** (fast 6×5-side, samme sted hver gang): Mine kort, Folk, Følelser, Kropp og helse, Samtale, Flere ord, Mat, Drikke, Klær, Ting hjemme, Steder, Transport, Skole og arbeid, Aktiviteter, Dyr, Natur og vær, Tid, Tall og farger, Fest og høytid, Beskrivelser.
+- Kategorier med undersider (Mat → Middag …) viser undermapper; alle ordsider er 6×5 med **setningsstarter øverst til venstre** (f.eks. «Jeg vil ha …»). Ord står i fast, forfatterstyrt rekkefølge (kroppsdeler hode→fot, tall 0→20 osv.) og flyttes aldri av appen.
+- Hvert ord finnes ett sted (ett sted å lete).
+- Data: `data/vocab-nb.json` (v3). Kilde: `prateboks-app-notes/tools/vocab_tree.py` → `build_vocab3.py` (resolver Dagsplan/Mulberry, lager norsk navnefil og precache-liste). `ord-uten-symbol.json` lister ord som bare vises som tekst.
+- Eksisterende tavler (v1) oppgraderes automatisk ved start; den gamle ligger i Versjoner. Egne kort bevares ved senere oppgraderinger.
+
 ## Testet (headless Chromium, 1180×820)
+`prateboks-app-notes/tools/e2e2.py` (v0.2): rekkefølge på Hjem, motorplanlegging nivå 2→3 uten avvik, navigasjon Mat→Middag→pizza (tale + auto-hjem), Alle kategorier, nytt personalkort med bilde, «på jobb i dag»-liste og -visning, Finn ord, eksport → tøm → import gjenoppretter bilder og «på jobb»-status, oppgradering fra v1-tavle, nivå 3/1, ingen konsollfeil.
+
+Eldre test (v0.1):
 `node --check` på alle moduler. Ende-til-ende-skript `prateboks-app-notes/tools/e2e.py`: veiviser, ordtrykk → stripe + tale, mappe og auto-hjem, fraser, hjørne + feil/riktig kode, tegnliste, innstillinger, om symboler, eksport + import (feil og riktig passord), redigering (symbolsøk, skjul, tekst), nivå 3 og 1, reload beholder data, service worker registrert. Ingen konsollfeil. Talesyntesen er erstattet med en logg i testen (den henger nettleseren i containeren). Skjermbilder: `/workspace/prateboks-app-notes/screenshots/`.
 
 ## Gjenstår mot spesifikasjonen
 - Testing på ekte iPad: Web Speech-stemmer (Nora/Henrik), Hjem-skjerm-lagring, Web Share med fil, lydopptak (MediaRecorder i Safari), berøringsvern [T].
 - Felles innlogging med Dagsplan og utlegging på ferdighet.no/pb.
 - «Flett» ved import (bare «Erstatt alt» nå); påminnelse om sikkerhetskopi vises bare i voksenmenyen.
-- Ordlisten og plasseringene må valideres av logoped/Statped. 13 ord mangler symbol i begge kilder og vises som tekst (ja, noen, de, trenger, etterpå, igjen, med, kjeder meg, svimmel, kjøkken, «Jeg forstår ikke», «Si det igjen», «Takk») – kandidater for nye Dagsplan-symboler. Nivå 3 har bare 48 ruter (spesifikasjonens fulle nivå 3-liste er større; resten ligger i mappene).
+- Ordlisten og plasseringene må valideres av logoped/Statped. Om lag en tredjedel av ordene (konkrete substantiv som kjøkken, telt, innsjø, men også abstrakte ord som igjen, takk) finnes verken i Dagsplan eller Mulberry 3.6.1 og vises som tekst. Se `ord-uten-symbol.json`; kandidater for nye Dagsplan-symboler, norsk Mulberry-arbeid eller eget bilde.
 - v2-punkter: ordformer, ordsøk med sti, vokabularfilter, modellmodus/tellere, tastatur/prediksjon, Dagsplan-kobling, «Mine tegn»-PDF, tegn-merke på knapper, egne tegn-foto/-video.
 - Trykkflate-utvidelse, «koble flere trykk», egen flytteadvarsel på tvers av sider og opprydding av ubrukte foto/opptak i IndexedDB.
 - ARASAAC er tatt ut av v1 (kan legges til igjen som valgfri kilde).
@@ -66,3 +80,12 @@ js/vocab.js  state.js  store.js (IndexedDB)  backup.js (WebCrypto)  lock.js  rec
 data/vocab-nb.json  dagsplan-symbols.json  mulberry-nb.json  mulberry/NorwegianSymbolNames.csv
 img/tegn/{vil,ferdig,mer,hjelp}.jpg  icons/  symbols/dagsplan/  vendor/mulberry/
 ```
+
+## Deling med QR-tilgang og kryptert sikkerhetskopi
+Brukerens iPad har arbeidskopien. **Kryptert sikkerhetskopi står på som standard** og er med vilje bygd slik: oppsettet krypteres på enheten (AES-GCM 256) før det sendes, serveren lagrer bare uleselig chiffertekst og en tilfeldig rom-id, og nøkkelen finnes bare på enhetene som har fått QR-koden. Hjelpere (foreldre, lærere, miljøterapeuter) kobles til fra brukerens iPad med en engangs QR-kode eller engangskode (10 minutter, én gang) og får *Kan se* eller *Kan redigere*. *Fjern tilgang* bytter nøkkel.
+
+- Brukerveiledning, sikkerhetsdesign og oppsett av serveren: [docs/DELING.md](docs/DELING.md)
+- Server (PHP 8.3 + SQLite, én fil): [server/index.php](server/index.php)
+- Klient: `js/sync.js` (synk), `js/share-crypto.js` (kryptering), `js/share.js` (skjermer), `js/config.js` (API-adresse)
+- Inntil serveren er satt opp, viser appen «Ikke tilgjengelig ennå» og lagrer alt på iPaden som før.
+- Tredjepart: `vendor/qrcode` (qrcode-generator, MIT), `vendor/jsqr` (jsQR, Apache-2.0).

@@ -1,0 +1,10 @@
+# PrateBoks deling-API (Apache). Database og konfigurasjon skal aldri kunne lastes ned.
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "\.(sqlite|sqlite3|db|db-wal|db-shm|sqlite-wal|sqlite-shm)$|^config\.php$|^config\.example\.php$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+  php_value post_max_size 32M
+  php_value memory_limit 256M
+</IfModule>

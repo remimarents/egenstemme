@@ -13,7 +13,7 @@ export const SOURCES = {
 };
 
 const objectUrls = new Map();
-async function photoUrl(id) {
+export async function photoUrl(id) {
   if (objectUrls.has(id)) return objectUrls.get(id);
   const rec = await get('media', id);
   if (!rec?.blob) return null;
@@ -108,6 +108,17 @@ export async function downscaleImage(file, max = 600) {
   const c = document.createElement('canvas');
   c.width = Math.round(bmp.width * scale); c.height = Math.round(bmp.height * scale);
   c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+  return new Promise((res) => c.toBlob(res, 'image/jpeg', 0.85));
+}
+
+// Kvadratisk utsnitt (midten) – egnet for portrettfoto på kort. Respekterer EXIF-rotasjon.
+export async function downscaleSquare(file, size = 480) {
+  let bmp;
+  try { bmp = await createImageBitmap(file, { imageOrientation: 'from-image' }); } catch { bmp = await createImageBitmap(file); }
+  const side = Math.min(bmp.width, bmp.height);
+  const c = document.createElement('canvas');
+  c.width = c.height = Math.min(size, side);
+  c.getContext('2d').drawImage(bmp, (bmp.width - side) / 2, (bmp.height - side) / 2, side, side, 0, 0, c.width, c.height);
   return new Promise((res) => c.toBlob(res, 'image/jpeg', 0.85));
 }
 

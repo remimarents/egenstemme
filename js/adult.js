@@ -10,9 +10,20 @@ import { exportEncrypted, decryptFile, restorePayload } from './backup.js';
 import { listSnapshots, put, wipeEverything } from './store.js';
 import { enterEditMode } from './editor.js';
 import { openSignList } from './signs.js';
+import { openDutyList } from './cards.js';
+import { showWelcome, openAboutPrateboks } from './landing.js';
+import { openAccess } from './share.js';
+import { SHARING_ENABLED } from './config.js';
+import { isHelper } from './sync.js';
+
+// Planleggervisning direkte (?planlegger): uten kode hvis ingen kode er satt, ellers kodespørsmål
+export function openPlannerView() {
+  if (!state.profile?.lockHash) showMenu(); else openAdultMenu();
+}
 
 // ---------------- Kode og meny ----------------
 export async function openAdultMenu() {
+  if (isHelper()) { showMenu(); return; } // hjelperen er allerede godkjent med QR-koden
   const ok = await pinPad({
     title: 'Voksenmodus', subtitle: 'Skriv den lokale koden',
     onSubmit: async (pin) => {
@@ -35,20 +46,23 @@ function showMenu() {
       h('button', { class: 'btn small', onclick: openBackup }, 'Ta sikkerhetskopi nå')) : null,
     h('div', { class: 'tiles' },
       tile('✏️', 'Rediger tavla', 'Tekst, symbol, foto, lyd, skjul og flytt', () => { closePanel(); enterEditMode(); }),
+      tile('👥', 'Hvem er på jobb i dag?', 'Velg personale som vises for bruker', openDutyList),
       tile('🤟', 'Tegn til tale', 'Tegnliste: lærer / kan / bruker', openSignList),
       tile('⚙️', 'Innstillinger', 'Tale, berøring, nivå og visning', openSettings),
       tile('💾', 'Sikkerhetskopi', 'Kryptert .prateboks-fil', openBackup),
+      SHARING_ENABLED && tile('🔗', 'Tilgang', 'Gi hjelpere tilgang · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
+      tile('💬', 'Om PrateBoks', 'Dette er brukerens stemme', openAboutPrateboks),
       tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
     ),
-    h('p', { class: 'muted center' }, `PrateBoks ${APP_VERSION} · alt lagres bare på denne iPaden`));
+    h('p', { class: 'muted center' }, `PrateBoks ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
   openPanel('Voksenmeny', body);
 }
 
 // ---------------- Oppsettveiviser ----------------
 export function runSetupWizard() {
-  return new Promise((resolve) => {
+  return showWelcome().then(() => new Promise((resolve) => {
     const p = defaultProfile();
     let step = 0;
     const wrap = h('div', { class: 'wizard' });
@@ -60,9 +74,8 @@ export function runSetupWizard() {
 
     const steps = [
       () => h('div', {},
-        h('h1', {}, 'Velkommen til PrateBoks'),
-        h('p', { class: 'lead' }, 'Et enkelt talebrett for iPad. Alt oppsett lagres bare på denne iPaden – ingen navn eller tavler sendes til en server.'),
-        h('h2', {}, '1. Velg startnivå'),
+        h('h1', {}, '1. Velg startnivå'),
+        h('p', { class: 'lead' }, SHARING_ENABLED ? 'Alt oppsett lagres på denne iPaden. En kryptert sikkerhetskopi står på som standard – serveren kan ikke lese den.' : 'Alt oppsett lagres bare på denne iPaden – ingen navn eller tavler sendes til en server.'),
         h('div', { class: 'level-pick' }, ...[1, 2, 3].map((lv) => h('button', { class: `level-card${p.level === lv ? ' on' : ''}`, onclick: () => { p.level = lv; paint(); } },
           h('div', { class: 'mini-grid', style: { '--cols': LEVELS[lv].cols, '--rows': LEVELS[lv].rows } }, ...Array.from({ length: LEVELS[lv].cols * LEVELS[lv].rows }, () => h('i'))),
           h('strong', {}, LEVELS[lv].name),
@@ -115,7 +128,7 @@ export function runSetupWizard() {
     ];
     const paint = () => wrap.replaceChildren(h('div', { class: 'wiz-card' }, h('div', { class: 'wiz-steps' }, ...[0, 1, 2, 3].map((i) => h('span', { class: i <= step ? 'on' : '' }))), steps[step]()));
     paint();
-  });
+  }));
 }
 
 // ---------------- Innstillinger ----------------
@@ -326,7 +339,7 @@ function openAbout() {
     h('section', { class: 'set-sec' }, h('h3', {}, 'Statped – Tegnordbok'),
       h('p', {}, 'Knappen «Åpne i Tegnordbok» lenker til Statpeds Tegnordbok (tegnordbok.no / minetegn.no). Statped tillater lenking, men ikke innbygging eller kopiering. PrateBoks lagrer derfor ingen video eller tegninger fra Statped – bare ordet og statusen i tegnlisten.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Egne foto'),
-      h('p', {}, 'Foto du legger inn selv lagres bare på denne iPaden og i den krypterte sikkerhetskopien.')));
+      h('p', {}, 'Foto du legger inn selv (Mine kort, og egne symboler), også bilder av personale, lagres bare på denne iPaden og i den krypterte sikkerhetskopien. Ingenting sendes til noen server. Be om lov før du tar bilde av en person, og slett kortet når personen slutter – da fjernes bildet også.')));
   openPanel('Om symboler', body);
 }
 

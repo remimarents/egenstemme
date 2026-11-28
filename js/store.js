@@ -1,7 +1,13 @@
 // Lokal lagring (IndexedDB). Alt tm-data ligger kun på denne enheten.
-const DB_NAME = 'prateboks';
+let DB_NAME = 'prateboks';
 const DB_VERSION = 1;
 let dbPromise = null;
+
+// Hjelper-modus: hver bruker en hjelper er koblet til får sin egen, separate database
+export function setDbName(name) { DB_NAME = name; dbPromise = null; }
+export async function closeDb() { if (dbPromise) { (await dbPromise).close(); dbPromise = null; } }
+// Varsler synk om endringer i tavle, innstillinger og bilder
+const notify = (store, key) => { if (store === 'media' || (store === 'kv' && (key === 'board' || key === 'profile'))) window.dispatchEvent(new CustomEvent('pb-change', { detail: { store, key } })); };
 
 function open() {
   if (dbPromise) return dbPromise;
@@ -36,8 +42,8 @@ async function tx(store, mode, fn) {
 const reqP = (r) => new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
 
 export const get = (store, key) => tx(store, 'readonly', (s) => reqP(s.get(key)));
-export const put = (store, key, value) => tx(store, 'readwrite', (s) => { if (s.keyPath) s.put(value); else s.put(value, key); });
-export const del = (store, key) => tx(store, 'readwrite', (s) => { s.delete(key); });
+export const put = (store, key, value) => tx(store, 'readwrite', (s) => { if (s.keyPath) s.put(value); else s.put(value, key); }).then((r) => { notify(store, key); return r; });
+export const del = (store, key) => tx(store, 'readwrite', (s) => { s.delete(key); }).then((r) => { notify(store, key); return r; });
 export const clear = (store) => tx(store, 'readwrite', (s) => { s.clear(); });
 export const keys = (store) => tx(store, 'readonly', (s) => reqP(s.getAllKeys()));
 export const all = (store) => tx(store, 'readonly', (s) => reqP(s.getAll()));
