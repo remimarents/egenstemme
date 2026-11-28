@@ -66,6 +66,8 @@ export function refreshVoices(fn) {
   fn?.();
 }
 
+watchVoices();
+
 export function qualityLabel(name) {
   const n = name || '';
   if (/premium/i.test(n)) return 'Premium';
@@ -143,8 +145,10 @@ function voiceScore(v) {
   else if (lang.startsWith('no')) s += 10;
   else if (lang.startsWith('nn')) s += 6;
   else if (isNorwegian(v)) s += 8;
-  if (QUALITY_RE.test(v.name || '')) s += 50;
-  if (COMPACT_RE.test(v.name || '')) s -= 25;
+  const name = v.name || '';
+  if (/premium/i.test(name)) s += 60;
+  else if (QUALITY_RE.test(name)) s += 50;
+  if (COMPACT_RE.test(name)) s -= 25;
   if (v.localService !== false) s += 4;
   if (v.default) s += 2;
   if (/nora/i.test(v.name || '')) s += 8;

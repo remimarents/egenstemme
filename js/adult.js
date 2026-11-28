@@ -3,7 +3,7 @@ import { state, saveProfile, saveBoard, render, defaultProfile, snapshot, APP_VE
 import { h, openPanel, closePanel, toast, confirmDialog, pinPad, download, fmtDate } from './ui.js';
 import { hashPin, verifyPin, lockedFor } from './lock.js';
 import { LEVELS, defaultBoard, changeLevel, SIGN_SYMBOLS } from './vocab.js';
-import { norwegianVoices, voices, onVoicesChanged, speakSegments, setSpeechProfile } from './speech.js';
+import { speakSegments, setSpeechProfile, listPickerVoices, voiceKey, findVoice, voiceLabel, refreshVoices } from './speech.js';
 import { attachTouchGuard } from './touch-guard.js';
 import { offlineSymbolStatus, dagsplanUrl, mulberryUrl } from './symbols.js';
 import { exportEncrypted, decryptFile, restorePayload } from './backup.js';
@@ -86,17 +86,21 @@ export function runSetupWizard() {
         const nameIn = h('input', { class: 'input big', value: p.displayName, placeholder: 'Valgfritt – vises bare på denne iPaden', oninput: (e) => { p.displayName = e.target.value.trim(); } });
         const voiceSel = h('select', { class: 'input' });
         const fill = () => {
-          const nb = norwegianVoices(); const list = nb.length ? nb : voices();
-          voiceSel.replaceChildren(h('option', { value: '' }, nb.length ? 'Standard norsk stemme' : 'Ingen norsk stemme funnet – standard'), ...list.map((v) => h('option', { value: v.voiceURI, selected: p.voice?.uri === v.voiceURI }, `${v.name} (${v.lang})`)));
+          const { list, norwegian } = listPickerVoices();
+          const sel = p.voice;
+          voiceSel.replaceChildren(
+            h('option', { value: '' }, norwegian ? 'Standard norsk stemme' : 'Ingen norsk stemme funnet – standard'),
+            ...list.map((v, i) => h('option', { value: voiceKey(v, i), selected: !!(sel && ((sel.uri === v.voiceURI && sel.name === v.name) || sel.uri === voiceKey(v, i))) }, voiceLabel(v))),
+          );
         };
-        fill(); onVoicesChanged(fill);
-        voiceSel.onchange = () => { const v = voices().find((x) => x.voiceURI === voiceSel.value); p.voice = v ? { uri: v.voiceURI, name: v.name, lang: v.lang } : null; };
+        refreshVoices(fill);
+        voiceSel.onchange = () => { const v = findVoice(voiceSel.value); p.voice = v ? { uri: v.voiceURI, name: v.name, lang: v.lang } : null; };
         return h('div', {},
           h('h2', {}, '2. Navn og stemme'),
           h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Visningsnavn for tm'), nameIn),
           h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Stemme'), voiceSel),
           h('button', { class: 'btn', onclick: () => { setSpeechProfile(p); speakSegments([{ text: 'Hei! Jeg vil ha mer.' }]); } }, '▶ Test stemmen'),
-          h('p', { class: 'muted' }, 'Tips: Last ned de forbedrede stemmene Nora eller Henrik i iPad-innstillingene (Tilgjengelighet → Opplest innhold → Stemmer).'),
+          h('p', { class: 'muted' }, 'Tips: Last ned Nora eller Henrik under Tilgjengelighet → Opplest innhold (eller Les og snakk) → Stemmer, og åpne appen helt på nytt etterpå. Siri-stemmer og enkelte Premium-varianter vises ikke i Safari – det er en begrensning hos Apple.'),
           nav(() => { step = 0; paint(); }, () => { step = 2; paint(); }));
       },
       () => h('div', {},
@@ -148,11 +152,15 @@ function openSettings() {
   // Stemme
   const voiceSel = h('select', { class: 'input' });
   const fillVoices = () => {
-    const nb = norwegianVoices(); const list = nb.length ? nb : voices();
-    voiceSel.replaceChildren(h('option', { value: '' }, 'Standard norsk stemme'), ...list.map((v) => h('option', { value: v.voiceURI, selected: p.voice?.uri === v.voiceURI }, `${v.name} (${v.lang})${v.localService === false ? ' – nett' : ''}`)));
+    const { list, norwegian } = listPickerVoices();
+    const sel = p.voice;
+    voiceSel.replaceChildren(
+      h('option', { value: '' }, norwegian ? 'Standard norsk stemme' : 'Ingen norsk stemme funnet – standard'),
+      ...list.map((v, i) => h('option', { value: voiceKey(v, i), selected: !!(sel && ((sel.uri === v.voiceURI && sel.name === v.name) || sel.uri === voiceKey(v, i))) }, voiceLabel(v))),
+    );
   };
-  fillVoices(); onVoicesChanged(fillVoices);
-  voiceSel.onchange = () => { const v = voices().find((x) => x.voiceURI === voiceSel.value); p.voice = v ? { uri: v.voiceURI, name: v.name, lang: v.lang } : null; save(); };
+  refreshVoices(fillVoices);
+  voiceSel.onchange = () => { const v = findVoice(voiceSel.value); p.voice = v ? { uri: v.voiceURI, name: v.name, lang: v.lang } : null; save(); };
 
   // Uttaleordliste
   const pronList = h('ul', { class: 'pron-list' });
@@ -176,6 +184,7 @@ function openSettings() {
   const body = h('div', { class: 'settings' },
     sec('Tale',
       h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Stemme'), voiceSel),
+      h('p', { class: 'muted' }, 'Tips: Last ned Nora eller Henrik under Tilgjengelighet → Opplest innhold (eller Les og snakk) → Stemmer, og åpne appen helt på nytt etterpå. Siri-stemmer og enkelte Premium-varianter vises ikke i Safari – det er en begrensning hos Apple.'),
       range('Hastighet', 0.5, 1.5, 0.05, () => p.rate, (v) => { p.rate = v; }, (v) => `${Math.round(v * 100)} %`),
       h('button', { class: 'btn', onclick: () => speakSegments([{ text: 'Jeg vil ha mer drikke.' }]) }, '▶ Test'),
       h('h4', {}, 'Når tm trykker på et ord'),
