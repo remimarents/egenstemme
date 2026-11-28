@@ -5,6 +5,9 @@
 // Tom streng = finn automatisk på ferdighet.no; ellers «ikke tilgjengelig ennå».
 export const SHARE_API = '';
 
+// Slagordet vårt. Vises på forsiden, i voksenmenyen, i minitesten og i veiviseren – aldri på selve talebrettet.
+export const SLOGAN = 'Det burde være gratis å snakke.';
+
 // Deling med QR-kode og kryptert sikkerhetskopi er skjult i testversjonen. Sett til true for å slå på.
 export const SHARING_ENABLED = false;
 

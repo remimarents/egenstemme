@@ -1,5 +1,7 @@
 # Filformatet .prateboks
 
+*Det burde være gratis å snakke.*
+
 PrateBoks låser ikke brukerens oppsett inne. Sikkerhetskopifilen har et åpent, dokumentert format,
 så hvem som helst kan lese den ut igjen med passordet – også uten PrateBoks.
 
@@ -35,3 +37,7 @@ Vanlig UTF-8 JSON:
 - Voksenkoden følger aldri med filen.
 
 Med dette kan oppsettet flyttes til et annet verktøy eller leses av et enkelt skript, uten lisens og uten leverandør.
+
+---
+
+*Det burde være gratis å snakke.*

@@ -58,7 +58,7 @@ function renderGridOnly() {
 
 export function renderEditor() {
   const bar = $('#edit-bar');
-  bar.replaceChildren(
+  bar.replaceChildren(...[
     h('button', { class: 'btn primary', onclick: exitEditMode }, '✓ Ferdig'),
     h('button', { class: 'btn', onclick: undo, disabled: !ed.undo.length }, '↶ Angre'),
     h('button', { class: 'btn', onclick: redo, disabled: !ed.redo.length }, '↷ Gjør om'),
@@ -68,7 +68,7 @@ export function renderEditor() {
     h('span', { class: 'edit-hint' }, ed.moveMode
       ? (ed.moveFrom == null ? 'Trykk på knappen som skal flyttes.' : 'Trykk der den skal stå (bytter plass). Husk: ord bør stå fast.')
       : 'Trykk på en knapp for å endre den.'),
-  );
+  ].filter(Boolean)); // null her ble ellers vist som teksten «null» i redigeringslinjen
   renderGridOnly();
   renderPanel();
 }

@@ -1,6 +1,6 @@
 // PrateBoks v1 – hovedmodul (tm-modus)
 import { requestPersistence } from './store.js';
-import { loadVocab, defaultBoard, upgradeBoard, BOARD_VERSION, DUTY_ID } from './vocab.js';
+import { loadVocab, defaultBoard, upgradeBoard, refreshAutoSymbols, BOARD_VERSION, DUTY_ID } from './vocab.js';
 import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION, snapshot } from './state.js';
 import { renderGrid } from './board-view.js';
 import { attachTouchGuard } from './touch-guard.js';
@@ -129,6 +129,7 @@ async function boot() {
     await saveBoard();
     setTimeout(() => toast('Tavla er oppdatert med flere ord og kategorier. Den gamle ligger under Versjoner.', 6000), 800);
   }
+  if (refreshAutoSymbols(state.board)) await saveBoard(); // nye symboler til ord som manglet
   requestPersistence();
   onRender(renderAll);
 

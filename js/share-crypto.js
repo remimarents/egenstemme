@@ -59,11 +59,17 @@ export async function open(raw, str, aad) {
   return new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: u.slice(0, 12), additionalData: enc.encode(aad) }, await aesKey(raw), u.slice(12)));
 }
 
+// Eldre iPader/Safari mangler CompressionStream: da lagres oppsettet ukomprimert (JSON starter med «{»),
+// og gzip kjennes igjen på magiske bytes (1f 8b). Formatet er dermed bakoverkompatibelt begge veier.
+const hasGzip = () => typeof CompressionStream !== 'undefined' && typeof DecompressionStream !== 'undefined';
 async function gzip(bytes) {
+  if (!hasGzip()) return bytes;
   const s = new Blob([bytes]).stream().pipeThrough(new CompressionStream('gzip'));
   return new Uint8Array(await new Response(s).arrayBuffer());
 }
 async function gunzip(bytes) {
+  if (!(bytes[0] === 0x1f && bytes[1] === 0x8b)) return bytes; // ukomprimert
+  if (!hasGzip()) throw new Error('Denne enheten kan ikke åpne komprimerte data. Oppdater iPadOS.');
   const s = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new Uint8Array(await new Response(s).arrayBuffer());
 }

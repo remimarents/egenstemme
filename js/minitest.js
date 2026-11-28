@@ -3,6 +3,7 @@
 // Eneste som lagres i nettleseren, er datoen boksen sist ble lukket (så den ikke åpner seg igjen samme dag).
 // Intervjuforespørselen er en mailto-lenke. Ingenting sendes fra appen.
 import { MINITEST as C } from './minitest-sporsmal.js';
+import { SLOGAN } from './config.js';
 
 const DAY_KEY = 'pb.minitest.lukket.v1';
 
@@ -28,6 +29,7 @@ const recoBox = (knapp) => `<div class="mini-reco"><p class="eyebrow">${esc(C.re
   + `<p>${esc(C.reco.tekst)}</p>`
   + `<div class="mini-actions"><button class="btn primary" type="button" id="mini-start">${esc(knapp)} <span aria-hidden="true">→</span></button></div></div>`;
 
+const slogan = `<p class="mini-slogan">${esc(SLOGAN)}</p>`;
 const privacy = `<p class="mini-privacy"><span class="mini-lock" aria-hidden="true"></span>Svarene dine er bare i denne boksen og slettes når du lukker den.</p>`;
 
 /**
@@ -194,6 +196,7 @@ export function attachMinitest({ landing, auto = false, onStart } = {}) {
     content.innerHTML = `<p class="eyebrow">DIN ANBEFALING</p><h2 id="mini-title" tabindex="-1">${esc(R.tittel)}</h2>`
       + `<p>${esc(R.tekst)}</p>`
       + recoBox(R.knapp)
+      + slogan
       + privacy;
     content.querySelector('#mini-start').onclick = startApp;
     say(R.tittel);
@@ -211,6 +214,7 @@ export function attachMinitest({ landing, auto = false, onStart } = {}) {
       + `<div class="mini-actions"><a class="btn primary mini-mail" id="mini-mail" href="${esc(href)}">${esc(I.mailTekst)} <span aria-hidden="true">↗</span></a></div>`
       + `<p>${esc(I.mer)}</p>`
       + recoBox(I.knapp)
+      + slogan
       + privacy;
     content.querySelector('#mini-start').onclick = startApp;
     say(I.tittel);

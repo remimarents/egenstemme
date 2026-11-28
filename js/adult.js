@@ -15,7 +15,7 @@ import { openSignList } from './signs.js';
 import { openDutyList } from './cards.js';
 import { showWelcome, openAboutPrateboks } from './landing.js';
 import { openAccess } from './share.js';
-import { SHARING_ENABLED } from './config.js';
+import { SHARING_ENABLED, SLOGAN } from './config.js';
 import { isHelper } from './sync.js';
 
 // Planleggervisning direkte (?planlegger): uten kode hvis ingen kode er satt, ellers kodespørsmål
@@ -60,6 +60,7 @@ function showMenu() {
       tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
     ),
+    h('p', { class: 'menu-slogan' }, SLOGAN),
     h('p', { class: 'muted center' }, `PrateBoks ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
   openPanel('Voksenmeny', body);
 }
@@ -78,7 +79,7 @@ export function runSetupWizard() {
 
     const steps = [
       () => h('div', {},
-        h('h1', {}, '1. Velg startnivå'),
+        h('h2', {}, '1. Velg startnivå'),
         h('p', { class: 'lead' }, SHARING_ENABLED ? 'Alt oppsett lagres på denne iPaden. En kryptert sikkerhetskopi står på som standard – serveren kan ikke lese den.' : 'Alt oppsett lagres bare på denne iPaden – ingen navn eller tavler sendes til en server.'),
         h('div', { class: 'level-pick' }, ...[1, 2, 3].map((lv) => h('button', { class: `level-card${p.level === lv ? ' on' : ''}`, onclick: () => { p.level = lv; paint(); } },
           h('div', { class: 'mini-grid', style: { '--cols': LEVELS[lv].cols, '--rows': LEVELS[lv].rows } }, ...Array.from({ length: LEVELS[lv].cols * LEVELS[lv].rows }, () => h('i'))),
@@ -126,6 +127,7 @@ export function runSetupWizard() {
           h('li', {}, 'Legg PrateBoks til på Hjem-skjermen (Del-knappen i Safari → «Legg til på Hjem-skjerm»). Da beholdes dataene, og appen virker uten nett.'),
           h('li', {}, 'Slå på Guidet tilgang (Innstillinger → Tilgjengelighet) så tm ikke går ut av appen ved et uhell.'),
           h('li', {}, 'Ta en kryptert sikkerhetskopi fra voksenmenyen når oppsettet er klart.')),
+        h('p', { class: 'wiz-slogan' }, SLOGAN),
         nav(null, async () => {
           p.setupDone = true;
           state.profile = p;
@@ -367,7 +369,7 @@ function openHelp() {
     h('section', { class: 'set-sec' }, h('h3', {}, 'Voksenmenyen'),
       h('p', {}, 'Hold fingeren i 2 sekunder øverst til venstre på knappelinjen (til venstre for Hjem-knappen), og skriv koden. Fem feil gir 30 sekunders pause. Det finnes ingen hovedkode: har dere glemt koden, må appen slettes og sikkerhetskopien hentes inn.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Gode vaner'),
-      h('ul', {}, h('li', {}, 'Modeller: pek på ordene selv når du snakker med tm.'), h('li', {}, 'Vent: gi tm god tid til å svare, og ikke spør på nytt med en gang.'), h('li', {}, 'Ny hjelper? Bruk «Finn et ord» i voksenmenyen for å se hvor ordene står.'), h('li', {}, 'Ikke flytt ord som tm har lært hvor står.'), h('li', {}, 'Ta sikkerhetskopi etter større endringer.'),
+      h('ul', {}, h('li', {}, 'Modeller: pek på ordene selv når du snakker med tm.'), h('li', {}, 'Vent: gi tm god tid til å svare, og ikke spør på nytt med en gang.'), h('li', {}, 'Ny hjelper? Bruk «Finn et ord» i voksenmenyen for å se hvor ordene står.'), h('li', {}, 'Ikke flytt ord som tm allerede har lært plasseringen til.'), h('li', {}, 'Ta sikkerhetskopi etter større endringer.'),
         h('li', {}, 'Gratis kurs fra Statped: «Innføring og bruk av tegn-til-tale».'))),
     h('p', { class: 'muted' }, 'PrateBoks kan brukes alene eller sammen med en talemaskin fra NAV.'));
   openPanel('Hjelp og oppsett', body);

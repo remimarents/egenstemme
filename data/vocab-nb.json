@@ -559,14 +559,14 @@
 "label": "brannmann",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "fire_helmet"
 },
 "sjafor": {
 "id": "sjafor",
 "label": "sjåfør",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "taxi_driver_1a"
 },
 "postbud": {
 "id": "postbud",
@@ -769,7 +769,7 @@
 "label": "fornøyd",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "happy_man"
 },
 "sjalu": {
 "id": "sjalu",
@@ -811,7 +811,7 @@
 "label": "syk",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "thermometer"
 },
 "kvalm": {
 "id": "kvalm",
@@ -1021,7 +1021,7 @@
 "label": "hjerte",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "heart"
 },
 "lunger": {
 "id": "lunger",
@@ -1063,7 +1063,7 @@
 "label": "vondt i halsen",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "throat"
 },
 "vondt-i-ryggen": {
 "id": "vondt-i-ryggen",
@@ -1077,7 +1077,7 @@
 "label": "feber",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "thermometer"
 },
 "hoste": {
 "id": "hoste",
@@ -1091,13 +1091,13 @@
 "label": "forkjølelse",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "sneeze_cold"
 },
 "snorr": {
 "id": "snorr",
 "label": "snørr",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "snyte-nese",
 "mulberry": null
 },
 "oppkast": {
@@ -1175,7 +1175,7 @@
 "label": "smerte",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "headache"
 },
 "medisin": {
 "id": "medisin",
@@ -1203,7 +1203,7 @@
 "label": "sprøyte",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "syringe"
 },
 "termometer": {
 "id": "termometer",
@@ -1216,7 +1216,7 @@
 "id": "resept",
 "label": "resept",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "medisin",
 "mulberry": null
 },
 "blodprove": {
@@ -1238,7 +1238,7 @@
 "label": "røntgen",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "xray"
 },
 "sykehus": {
 "id": "sykehus",
@@ -1510,7 +1510,7 @@
 "id": "god-morgen",
 "label": "god morgen",
 "cls": "social",
-"dagsplan": null,
+"dagsplan": "morgen",
 "mulberry": null
 },
 "god-natt": {
@@ -1553,14 +1553,14 @@
 "label": "ja takk",
 "cls": "social",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "correct"
 },
 "nei-takk": {
 "id": "nei-takk",
 "label": "nei takk",
 "cls": "social",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "mistake_no_wrong"
 },
 "bra-gjort": {
 "id": "bra-gjort",
@@ -1595,7 +1595,7 @@
 "label": "ok",
 "cls": "social",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "good"
 },
 "start-jeg-synes": {
 "id": "start-jeg-synes",
@@ -1638,28 +1638,28 @@
 "label": "feil",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "mistake_no_wrong"
 },
 "sikkert": {
 "id": "sikkert",
 "label": "sikkert",
 "cls": "adv",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "correct"
 },
 "enig": {
 "id": "enig",
 "label": "enig",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "correct"
 },
 "uenig": {
 "id": "uenig",
 "label": "uenig",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "mistake_no_wrong"
 },
 "start-jeg-liker": {
 "id": "start-jeg-liker",
@@ -2041,7 +2041,7 @@
 "label": "hente",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "bring_,_to"
 },
 "bringe": {
 "id": "bringe",
@@ -2055,7 +2055,7 @@
 "label": "kaste",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "throw_away_,_to"
 },
 "fange": {
 "id": "fange",
@@ -2167,7 +2167,7 @@
 "label": "tømme",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "empty"
 },
 "si": {
 "id": "si",
@@ -2237,14 +2237,14 @@
 "label": "høre",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "hear_,_to"
 },
 "lytte": {
 "id": "lytte",
 "label": "lytte",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "hear_,_to"
 },
 "lese": {
 "id": "lese",
@@ -2594,7 +2594,7 @@
 "label": "litt",
 "cls": "adv",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "little"
 },
 "alltid": {
 "id": "alltid",
@@ -2922,7 +2922,7 @@
 "id": "laks",
 "label": "laks",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "fisk",
 "mulberry": null
 },
 "reker": {
@@ -3007,7 +3007,7 @@
 "label": "hamburger",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "hamburger"
 },
 "taco": {
 "id": "taco",
@@ -3048,7 +3048,7 @@
 "id": "lapskaus",
 "label": "lapskaus",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "suppe",
 "mulberry": null
 },
 "baked-beans": {
@@ -3203,7 +3203,7 @@
 "label": "mandarin",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "satsuma"
 },
 "avokado": {
 "id": "avokado",
@@ -3245,7 +3245,7 @@
 "label": "paprika",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "pepper"
 },
 "salathode": {
 "id": "salathode",
@@ -3294,7 +3294,7 @@
 "label": "bønner",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "green_beans"
 },
 "sopp": {
 "id": "sopp",
@@ -3378,7 +3378,7 @@
 "label": "godteri",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "sweet"
 },
 "potetgull": {
 "id": "potetgull",
@@ -3448,7 +3448,7 @@
 "label": "dessert",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "dessert"
 },
 "rosiner": {
 "id": "rosiner",
@@ -3511,14 +3511,14 @@
 "label": "bestikk",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "fork"
 },
 "serviett": {
 "id": "serviett",
 "label": "serviett",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "serviette"
 },
 "dekke-bordet": {
 "id": "dekke-bordet",
@@ -3693,7 +3693,7 @@
 "label": "flaske",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "milk_bottle"
 },
 "krus": {
 "id": "krus",
@@ -3910,7 +3910,7 @@
 "label": "seng",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "single_bed"
 },
 "stol": {
 "id": "stol",
@@ -3973,7 +3973,7 @@
 "label": "dyne",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "blanket"
 },
 "laken": {
 "id": "laken",
@@ -4078,7 +4078,7 @@
 "label": "ovn",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "cooker"
 },
 "mikrobolgeovn": {
 "id": "mikrobolgeovn",
@@ -4155,7 +4155,7 @@
 "label": "søppelspann",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "waste_paper_bin"
 },
 "oppvask": {
 "id": "oppvask",
@@ -4260,7 +4260,7 @@
 "label": "støvsuge",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "vacuum_cleaner_1"
 },
 "hjem": {
 "id": "hjem",
@@ -4295,7 +4295,7 @@
 "label": "bad",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "bath"
 },
 "gang": {
 "id": "gang",
@@ -4337,7 +4337,7 @@
 "label": "spisestue",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "dining_table"
 },
 "ute": {
 "id": "ute",
@@ -4351,7 +4351,7 @@
 "label": "inne",
 "cls": "adv",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "in"
 },
 "avlastning": {
 "id": "avlastning",
@@ -4385,7 +4385,7 @@
 "id": "restaurant",
 "label": "restaurant",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "kafe",
 "mulberry": null
 },
 "bibliotek": {
@@ -4442,20 +4442,20 @@
 "label": "postkontor",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "letter"
 },
 "busstopp": {
 "id": "busstopp",
 "label": "busstopp",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "buss",
 "mulberry": null
 },
 "stasjon": {
 "id": "stasjon",
 "label": "stasjon",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "tog",
 "mulberry": null
 },
 "flyplass": {
@@ -4463,7 +4463,7 @@
 "label": "flyplass",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "aeroplane"
 },
 "museum": {
 "id": "museum",
@@ -4498,13 +4498,13 @@
 "label": "gate",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "road"
 },
 "kjopesenter": {
 "id": "kjopesenter",
 "label": "kjøpesenter",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "butikk",
 "mulberry": null
 },
 "bensinstasjon": {
@@ -4575,7 +4575,7 @@
 "label": "gård",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "tractor"
 },
 "camping": {
 "id": "camping",
@@ -4694,7 +4694,7 @@
 "label": "t-bane",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "underground_train"
 },
 "sykkel": {
 "id": "sykkel",
@@ -4749,7 +4749,7 @@
 "id": "skip",
 "label": "skip",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "bat",
 "mulberry": null
 },
 "drosje": {
@@ -4805,7 +4805,7 @@
 "id": "holdeplass",
 "label": "holdeplass",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "buss",
 "mulberry": null
 },
 "vei": {
@@ -5044,7 +5044,7 @@
 "label": "telefon",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "telephone_handset"
 },
 "e-post": {
 "id": "e-post",
@@ -5163,7 +5163,7 @@
 "label": "terning",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "dice_,_to"
 },
 "lego": {
 "id": "lego",
@@ -5260,7 +5260,7 @@
 "id": "konsert",
 "label": "konsert",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "musikk",
 "mulberry": null
 },
 "tegne": {
@@ -5414,7 +5414,7 @@
 "id": "film",
 "label": "film",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "tv",
 "mulberry": null
 },
 "nettbrett": {
@@ -5436,13 +5436,13 @@
 "label": "videospill",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "computer_game"
 },
 "musikkspiller": {
 "id": "musikkspiller",
 "label": "musikkspiller",
 "cls": "noun",
-"dagsplan": null,
+"dagsplan": "musikk",
 "mulberry": null
 },
 "bilder": {
@@ -5583,7 +5583,7 @@
 "label": "høne",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "chicken"
 },
 "and": {
 "id": "and",
@@ -5639,7 +5639,7 @@
 "label": "elg",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "deer"
 },
 "hjort": {
 "id": "hjort",
@@ -5835,7 +5835,7 @@
 "label": "orm",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "snake"
 },
 "marihone": {
 "id": "marihone",
@@ -5877,7 +5877,7 @@
 "label": "sky",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "cloudy"
 },
 "take": {
 "id": "take",
@@ -5898,7 +5898,7 @@
 "label": "lyn",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "thunder_storm"
 },
 "regnbue": {
 "id": "regnbue",
@@ -5912,7 +5912,7 @@
 "label": "storm",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "thunder_storm"
 },
 "himmel": {
 "id": "himmel",
@@ -6010,7 +6010,7 @@
 "label": "sand",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "sand_pit"
 },
 "jord": {
 "id": "jord",
@@ -6045,7 +6045,7 @@
 "label": "frø",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "seeds"
 },
 "i-dag": {
 "id": "i-dag",
@@ -6353,14 +6353,14 @@
 "label": "måned",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "calendar_month"
 },
 "ar": {
 "id": "ar",
 "label": "år",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "calendar"
 },
 "null": {
 "id": "null",
@@ -6668,7 +6668,7 @@
 "label": "jul",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "Christmas"
 },
 "juletre": {
 "id": "juletre",
@@ -6689,14 +6689,14 @@
 "label": "pepperkaker",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "biscuits"
 },
 "paske": {
 "id": "paske",
 "label": "påske",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "Easter_egg"
 },
 "paskeegg": {
 "id": "paskeegg",
@@ -6710,14 +6710,14 @@
 "label": "syttende mai",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "flag_Norway"
 },
 "flagg": {
 "id": "flagg",
 "label": "flagg",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "flag_Norway"
 },
 "nyttar": {
 "id": "nyttar",
@@ -6738,14 +6738,14 @@
 "label": "bryllup",
 "cls": "noun",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "married"
 },
 "feire": {
 "id": "feire",
 "label": "feire",
 "cls": "verb",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "celebrate_1_,_to"
 },
 "gratulere": {
 "id": "gratulere",
@@ -6836,14 +6836,14 @@
 "label": "lite",
 "cls": "adv",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "little"
 },
 "mange": {
 "id": "mange",
 "label": "mange",
 "cls": "adv",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "how_many"
 },
 "full": {
 "id": "full",
@@ -6906,7 +6906,7 @@
 "label": "ung",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "young"
 },
 "ren": {
 "id": "ren",
@@ -6920,7 +6920,7 @@
 "label": "skitten",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "dirty"
 },
 "vat": {
 "id": "vat",
@@ -6983,7 +6983,7 @@
 "label": "gøy",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "funny_laugh"
 },
 "hoyt": {
 "id": "hoyt",
@@ -7011,21 +7011,21 @@
 "label": "mørk",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "night"
 },
 "rask": {
 "id": "rask",
 "label": "rask",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "fast_2"
 },
 "sakte": {
 "id": "sakte",
 "label": "sakte",
 "cls": "adj",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "snail"
 },
 "lukt": {
 "id": "lukt",
@@ -7060,7 +7060,7 @@
 "label": "inn",
 "cls": "adv",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "in"
 },
 "ut": {
 "id": "ut",
@@ -7088,7 +7088,7 @@
 "label": "foran",
 "cls": "prep",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "in_front"
 },
 "bak": {
 "id": "bak",
@@ -7116,7 +7116,7 @@
 "label": "oppå",
 "cls": "prep",
 "dagsplan": null,
-"mulberry": null
+"mulberry": "above"
 },
 "naer": {
 "id": "naer",
@@ -7659,7 +7659,7 @@
 "dumt"
 ],
 "dagsplan": null,
-"mulberry": "funny_laugh"
+"mulberry": "mistake_no_wrong"
 },
 {
 "id": "samtale-sporsmal",
@@ -8157,7 +8157,7 @@
 "nokkel"
 ],
 "dagsplan": null,
-"mulberry": "chair"
+"mulberry": "single_bed"
 },
 {
 "id": "hjem-kjokken",

@@ -1,5 +1,7 @@
 # Deling med QR-tilgang og kryptert sikkerhetskopi
 
+*Det burde være gratis å snakke.*
+
 ## Kort fortalt
 - Arbeidskopien av oppsettet (tavle, dagsplaner, egne kort og bilder, tegnliste, innstillinger) ligger på **brukerens egen iPad**.
 - **Kryptert sikkerhetskopi står på som standard.** Oppsettet krypteres på iPaden og legges på serveren som uleselig chiffertekst.
@@ -57,3 +59,7 @@ Inntil serveren er satt opp, viser appen «Ikke tilgjengelig ennå» og fortsett
 - Hvis sikkerhetskopien slås av, kan hjelpere ikke jobbe med oppsettet.
 - På iPhone/iPad er Safari og en app lagt til på Hjem-skjermen to separate lagre. En hjelper som kobler til i Safari og senere legger appen til Hjem-skjermen, må koble til på nytt med ny kode.
 - Mister brukerens iPad både data og nøkkel (f.eks. «Slett alt»), kan ikke serveren gjenopprette noe – det er nettopp fordi den ikke har nøkkelen. Bruk også .prateboks-filen (Sikkerhetskopi) innimellom.
+
+---
+
+*Det burde være gratis å snakke.*

@@ -3,7 +3,7 @@ import { get, put, addSnapshot } from './store.js';
 import { DEFAULT_TOUCH } from './touch-guard.js';
 import { dutyPage, DUTY_ID } from './vocab.js';
 
-export const APP_VERSION = '0.3.5';
+export const APP_VERSION = '0.3.7';
 
 export const state = {
   profile: null,

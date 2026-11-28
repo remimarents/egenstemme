@@ -148,6 +148,22 @@ export function upgradeBoard(old) {
   return fresh;
 }
 
+// Ord som tidligere stod uten symbol, men nå har fått et: fyll inn symbolet i eksisterende tavler.
+// Rører ikke plassering, egne symboler eller egne valg (bare «auto»-ruter uten symbol i dag).
+export function refreshAutoSymbols(board) {
+  let changed = 0;
+  for (const p of Object.values(board?.pages || {})) {
+    for (const c of p.cells || []) {
+      if (!c || c.symbol?.src !== 'auto' || c.symbol.dagsplan || c.symbol.mulberry || !c.vocabId) continue;
+      const w = vocab?.words?.[c.vocabId];
+      if (!w || (!w.dagsplan && !w.mulberry)) continue;
+      c.symbol = autoSym(w);
+      changed++;
+    }
+  }
+  return changed;
+}
+
 // «Hvem er på jobb i dag?» – bygges ut fra Personale-kortene som er huket av for dagens dato.
 export const todayISO = () => new Date().toLocaleDateString('sv-SE');
 export function dutyPeople(board) {

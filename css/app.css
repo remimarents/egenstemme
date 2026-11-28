@@ -299,6 +299,15 @@ input[type="range"] { width: 100%; height: 36px; }
   .panel { width: calc(100vw - 16px); }
 }
 
+/* Nivå 3 på iPhone stående: 8 kolonner. Smalere mellomrom gir bredere ruter og større ord. Plasseringen er uendret. */
+@media (max-width: 700px) and (orientation: portrait) {
+  #grid[data-cols="8"] { padding: 4px; --gap: 3px; }
+  @supports (container-type: size) {
+    #grid[data-cols="8"] .cell:not(.empty) .label { font-size: clamp(9px, 24.2cqw, 11px); letter-spacing: -.02em; padding-left: 1px; padding-right: 1px; }
+    #grid[data-cols="8"] .cell.folder:not(.empty) .label { font-size: clamp(9px, 21.5cqw, 10px); }
+  }
+}
+
 /* Liggende telefon (lav skjerm): én samlet linje øverst, tavla får resten */
 @media (max-height: 520px) and (orientation: landscape) {
   #app { --bar-h: 40px; --nav-h: 40px; --gap: 6px; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto minmax(0, 1fr); grid-template-areas: "strip nav" "edit edit" "work work"; }
@@ -347,3 +356,8 @@ input[type="range"] { width: 100%; height: 36px; }
   #app { --bar-h: 88px; --nav-h: 54px; }
   .nbtn { padding: 0 16px; font-size: 17px; }
 }
+
+/* Slagord i voksenmeny og veiviser (aldri på talebrettet) */
+.menu-slogan, .wiz-slogan { margin: 14px 0 4px; text-align: center; font-style: italic; font-weight: 700; color: var(--navy); }
+.menu-slogan { font-size: 17px; }
+.wiz-slogan { font-size: 20px; }

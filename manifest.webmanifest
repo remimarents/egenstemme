@@ -1,7 +1,7 @@
 {
   "name": "PrateBoks",
   "short_name": "PrateBoks",
-  "description": "Enkelt norsk talebrett for iPad. Alt oppsett lagres lokalt på enheten.",
+  "description": "Det burde være gratis å snakke. Gratis norsk talemaskin for iPad. Alt oppsett lagres lokalt på enheten.",
   "lang": "nb",
   "start_url": "./",
   "scope": "./",

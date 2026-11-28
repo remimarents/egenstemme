@@ -1,5 +1,7 @@
 # PrateBoks (pb) – v0.3 prototype
 
+> **Det burde være gratis å snakke.**
+
 Et enkelt norsk talebrett (ASK) for iPad, laget etter `prateboks-spec/PRATEBOKS-SPEC.md` v0.2.
 Ren statisk PWA: vanilla JS (ES-moduler), ingen byggesteg. **Arbeidskopien av tm-oppsettet ligger i IndexedDB på iPaden.** Den eneste server-lagringen er den krypterte sikkerhetskopien (serveren ser bare chiffertekst, se under).
 
@@ -89,3 +91,7 @@ Brukerens iPad har arbeidskopien. **Kryptert sikkerhetskopi står på som standa
 - Klient: `js/sync.js` (synk), `js/share-crypto.js` (kryptering), `js/share.js` (skjermer), `js/config.js` (API-adresse)
 - Inntil serveren er satt opp, viser appen «Ikke tilgjengelig ennå» og lagrer alt på iPaden som før.
 - Tredjepart: `vendor/qrcode` (qrcode-generator, MIT), `vendor/jsqr` (jsQR, Apache-2.0).
+
+---
+
+*Det burde være gratis å snakke.*

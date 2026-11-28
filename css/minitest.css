@@ -225,3 +225,12 @@ a.mini-mail:hover { filter: brightness(1.05); }
   .mini-list { max-height: min(32vh, 260px); padding-right: 12px; }
   a.mini-mail { width: 100%; }
 }
+
+.mini-slogan {
+  margin: 18px 0 0 !important;
+  font-size: 1.05rem !important;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--navy, #16324f) !important;
+  text-align: center;
+}

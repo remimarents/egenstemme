@@ -2,6 +2,7 @@
 import { h, closePanel } from './ui.js';
 import { speakBest, stopAll } from './speech.js';
 import { attachMinitest } from './minitest.js';
+import { SLOGAN } from './config.js';
 
 export const HEADLINE = 'Dette er brukerens stemme.';
 
@@ -12,8 +13,7 @@ function speakHeadline() {
 }
 
 function point(title, ...paras) {
-  const isVision = title.startsWith('Det burde være gratis');
-  return h('section', { class: isVision ? 'landing-point is-vision' : 'landing-point' },
+  return h('section', { class: 'landing-point' },
     h('h2', {}, title),
     ...paras.map((t) => h('p', {}, t)));
 }
@@ -28,6 +28,7 @@ export function landingBody() {
         'Dette er', h('br'), 'brukerens stemme.'),
       h('p', { class: 'landing-lead' }, 'PrateBoks er et gratis talemaskinsystem for iPad. Det er 100 prosent brukerfokusert.'),
       h('p', { class: 'landing-lead' }, 'Dette er ikke et verktøy for miljøterapeuter og lærere. Dette er brukerens egen kommunikasjon.'),
+      h('p', { class: 'landing-slogan' }, SLOGAN),
     ),
     h('div', { class: 'landing-points' },
       point('Hjelperne blir invitert inn',
@@ -35,8 +36,8 @@ export function landingBody() {
       point('Forbi den gamle leverandørmodellen',
         'Vi er et langt steg forbi den gammeldagse leverandørmodellen. Designet ser ut som det er flyttet 20 år frem i tid.',
         'Vi har fjernet behovet for unødvendige kurs, omfattende installasjoner av proprietær programvare, og dyre lisenser hver eneste måned. For en brukergruppe som ofte har lite penger, skal det ikke koste å kunne snakke.'),
-      point('Det burde være gratis å snakke',
-        'Og det burde være så enkelt at man lærer språket naturlig, ved å bruke det selv.'),
+      point('Så enkelt at man lærer språket ved å bruke det',
+        'Man skal ikke trenge kurs for å snakke. Språket læres naturlig, ved å bruke det selv, hver dag.'),
     ),
   );
 }
@@ -75,6 +76,7 @@ function unlockScreen(onUnlock) {
         h('span', { class: 'landing-unlock-main' }, 'Slå på lyden'),
         h('span', { class: 'landing-unlock-hint' }, 'Sjekk at iPaden ikke står på lydløs, og trykk her.'),
       ),
+      h('p', { class: 'landing-unlock-slogan' }, SLOGAN),
     ),
   );
   document.body.append(root);
