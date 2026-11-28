@@ -86,6 +86,7 @@ function mountLanding({ primaryLabel, onPrimary }) {
   const root = h('div', { class: 'landing', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'landing-title' },
     h('div', { class: 'landing-scroll' }, landingBody()),
     h('div', { class: 'landing-foot' },
+      h('a', { class: 'landing-rapport', href: 'rapport/prateboks-rapport.pdf', target: '_blank', rel: 'noopener' }, 'Last ned rapporten (PDF, gratis)'),
       h('button', { class: 'btn primary big landing-cta', type: 'button', onclick: done }, primaryLabel),
     ),
   );
