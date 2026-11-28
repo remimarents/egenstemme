@@ -6,7 +6,7 @@
 export const SHARE_API = '';
 
 // Deling med QR-kode og kryptert sikkerhetskopi er skjult i testversjonen. Sett til true for å slå på.
-export const SHARING_ENABLED = false;
+export const SHARING_ENABLED = true;
 
 export function shareApiBase() {
   try { const o = localStorage.getItem('pb-share-api'); if (o) return o; } catch { /* */ }
