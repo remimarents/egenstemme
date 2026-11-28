@@ -1,0 +1,49 @@
+// PrateBoks service worker: appskall + symbolfiler i cache (virker uten nett). Ingen tm-data passerer her.
+importScripts('precache-symbols.js'); // self.PB_SYMBOLS: Dagsplan-symboler + Mulberry-symboler i ordlisten
+const VERSION = 'pb-v0.1.1';
+const SHELL = `${VERSION}-shell`;
+const SYMBOLS = 'pb-symbols-v1';
+const ASSETS = [
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'precache-symbols.js',
+  'js/app.js', 'js/adult.js', 'js/backup.js', 'js/board-view.js', 'js/editor.js', 'js/lock.js', 'js/recorder.js',
+  'js/signs.js', 'js/speech.js', 'js/state.js', 'js/store.js', 'js/symbols.js', 'js/touch-guard.js', 'js/ui.js', 'js/vocab.js',
+  'data/vocab-nb.json', 'data/dagsplan-symbols.json', 'data/mulberry-nb.json', 'data/mulberry/NorwegianSymbolNames.csv',
+  'img/tegn/vil.jpg', 'img/tegn/ferdig.jpg', 'img/tegn/mer.jpg', 'img/tegn/hjelp.jpg',
+  'icons/icon-192.png', 'icons/icon-512.png',
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil((async () => {
+    await (await caches.open(SHELL)).addAll(ASSETS);
+    const sym = await caches.open(SYMBOLS);
+    // Symboler hentes enkeltvis; én feil skal ikke stoppe installasjonen
+    await Promise.allSettled((self.PB_SYMBOLS || []).map(async (u) => { if (!(await sym.match(u))) await sym.add(u); }));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== SHELL && k !== SYMBOLS).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET') return;
+  const url = new URL(e.request.url);
+  if (url.origin !== location.origin) return;
+  const isSymbol = url.pathname.includes('/vendor/mulberry/') || url.pathname.includes('/symbols/dagsplan/');
+  if (isSymbol) {
+    // Cache-first; Mulberry-symboler som velges i redigering legges til ved første visning
+    e.respondWith(caches.open(SYMBOLS).then(async (c) => {
+      const hit = await c.match(e.request);
+      if (hit) return hit;
+      const res = await fetch(e.request);
+      if (res.ok) c.put(e.request, res.clone());
+      return res;
+    }));
+    return;
+  }
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((hit) => hit || fetch(e.request).then((res) => {
+    if (res.ok) caches.open(SHELL).then((c) => c.put(e.request, res.clone()));
+    return res;
+  }).catch(() => caches.match('index.html'))));
+});

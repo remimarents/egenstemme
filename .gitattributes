@@ -1,0 +1,3 @@
+data/mulberry/NorwegianSymbolNames.csv text eol=crlf
+vendor/mulberry/** linguist-vendored
+symbols/dagsplan/** linguist-vendored

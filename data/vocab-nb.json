@@ -1,0 +1,1318 @@
+{
+ "version": 2,
+ "words": {
+  "ja": {
+   "id": "ja",
+   "label": "ja",
+   "cls": "social",
+   "en": "yes",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "nei": {
+   "id": "nei",
+   "label": "nei",
+   "cls": "social",
+   "en": "no",
+   "dagsplan": null,
+   "mulberry": "mistake_no_wrong"
+  },
+  "hjelp": {
+   "id": "hjelp",
+   "label": "hjelp",
+   "cls": "neg",
+   "en": "help",
+   "dagsplan": "hjelper",
+   "mulberry": "help_,_to"
+  },
+  "stopp": {
+   "id": "stopp",
+   "label": "stopp",
+   "cls": "neg",
+   "en": "stop",
+   "dagsplan": "stopper",
+   "mulberry": null
+  },
+  "jeg": {
+   "id": "jeg",
+   "label": "jeg",
+   "cls": "pron",
+   "en": "I",
+   "dagsplan": "jeg",
+   "mulberry": "I"
+  },
+  "du": {
+   "id": "du",
+   "label": "du",
+   "cls": "pron",
+   "en": "you",
+   "dagsplan": "du",
+   "mulberry": null
+  },
+  "vi": {
+   "id": "vi",
+   "label": "vi",
+   "cls": "pron",
+   "en": "we",
+   "dagsplan": "vi",
+   "mulberry": null
+  },
+  "det": {
+   "id": "det",
+   "label": "det",
+   "cls": "pron",
+   "en": "it",
+   "dagsplan": "det",
+   "mulberry": null
+  },
+  "noen": {
+   "id": "noen",
+   "label": "noen",
+   "cls": "pron",
+   "en": "somebody",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "han": {
+   "id": "han",
+   "label": "han",
+   "cls": "pron",
+   "en": "he",
+   "dagsplan": "han",
+   "mulberry": null
+  },
+  "hun": {
+   "id": "hun",
+   "label": "hun",
+   "cls": "pron",
+   "en": "she",
+   "dagsplan": "hun",
+   "mulberry": null
+  },
+  "de": {
+   "id": "de",
+   "label": "de",
+   "cls": "pron",
+   "en": "they",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "vil": {
+   "id": "vil",
+   "label": "vil",
+   "cls": "verb",
+   "en": "want",
+   "dagsplan": "vil",
+   "mulberry": "want_,_to"
+  },
+  "kan": {
+   "id": "kan",
+   "label": "kan",
+   "cls": "verb",
+   "en": "can",
+   "dagsplan": "kan",
+   "mulberry": null
+  },
+  "liker": {
+   "id": "liker",
+   "label": "liker",
+   "cls": "verb",
+   "en": "like",
+   "dagsplan": "liker",
+   "mulberry": null
+  },
+  "har": {
+   "id": "har",
+   "label": "har",
+   "cls": "verb",
+   "en": "have",
+   "dagsplan": "har",
+   "mulberry": null
+  },
+  "er": {
+   "id": "er",
+   "label": "er",
+   "cls": "verb",
+   "en": "be",
+   "dagsplan": "er",
+   "mulberry": null
+  },
+  "trenger": {
+   "id": "trenger",
+   "label": "trenger",
+   "cls": "verb",
+   "en": "need",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "ga": {
+   "id": "ga",
+   "label": "gå",
+   "cls": "verb",
+   "en": "go",
+   "dagsplan": "gar",
+   "mulberry": "go_,_to"
+  },
+  "spise": {
+   "id": "spise",
+   "label": "spise",
+   "cls": "verb",
+   "en": "eat",
+   "dagsplan": "spise",
+   "mulberry": "eat_,_to"
+  },
+  "drikke": {
+   "id": "drikke",
+   "label": "drikke",
+   "cls": "verb",
+   "en": "drink",
+   "dagsplan": "drikke",
+   "mulberry": "drink_,_to"
+  },
+  "se": {
+   "id": "se",
+   "label": "se",
+   "cls": "verb",
+   "en": "look",
+   "dagsplan": "ser",
+   "mulberry": "look_,_to"
+  },
+  "leke": {
+   "id": "leke",
+   "label": "leke",
+   "cls": "verb",
+   "en": "play",
+   "dagsplan": "lek",
+   "mulberry": "play_,_to"
+  },
+  "ta": {
+   "id": "ta",
+   "label": "ta",
+   "cls": "verb",
+   "en": "take",
+   "dagsplan": "ta",
+   "mulberry": "take_,_to"
+  },
+  "gi": {
+   "id": "gi",
+   "label": "gi",
+   "cls": "verb",
+   "en": "give",
+   "dagsplan": null,
+   "mulberry": "give_,_to"
+  },
+  "komme": {
+   "id": "komme",
+   "label": "komme",
+   "cls": "verb",
+   "en": "come",
+   "dagsplan": null,
+   "mulberry": "come_,_to"
+  },
+  "sove": {
+   "id": "sove",
+   "label": "sove",
+   "cls": "verb",
+   "en": "sleep",
+   "dagsplan": "sove",
+   "mulberry": "sleep_male_,_to"
+  },
+  "vente": {
+   "id": "vente",
+   "label": "vente",
+   "cls": "verb",
+   "en": "wait",
+   "dagsplan": "vente",
+   "mulberry": "wait_,_to"
+  },
+  "gjore": {
+   "id": "gjore",
+   "label": "gjøre",
+   "cls": "verb",
+   "en": "do",
+   "dagsplan": "gjor",
+   "mulberry": "make_,_to"
+  },
+  "fa": {
+   "id": "fa",
+   "label": "få",
+   "cls": "verb",
+   "en": "get",
+   "dagsplan": null,
+   "mulberry": "get_,_to"
+  },
+  "ikke": {
+   "id": "ikke",
+   "label": "ikke",
+   "cls": "neg",
+   "en": "not",
+   "dagsplan": "ikke",
+   "mulberry": null
+  },
+  "mer": {
+   "id": "mer",
+   "label": "mer",
+   "cls": "adj",
+   "en": "more",
+   "dagsplan": "mer",
+   "mulberry": "more"
+  },
+  "ferdig": {
+   "id": "ferdig",
+   "label": "ferdig",
+   "cls": "adj",
+   "en": "finished",
+   "dagsplan": "ferdig",
+   "mulberry": "finish"
+  },
+  "bra": {
+   "id": "bra",
+   "label": "bra",
+   "cls": "adj",
+   "en": "good",
+   "dagsplan": null,
+   "mulberry": "good"
+  },
+  "vondt": {
+   "id": "vondt",
+   "label": "vondt",
+   "cls": "adj",
+   "en": "pain",
+   "dagsplan": null,
+   "mulberry": "headache"
+  },
+  "stor": {
+   "id": "stor",
+   "label": "stor",
+   "cls": "adj",
+   "en": "big",
+   "dagsplan": null,
+   "mulberry": "large"
+  },
+  "liten": {
+   "id": "liten",
+   "label": "liten",
+   "cls": "adj",
+   "en": "small",
+   "dagsplan": null,
+   "mulberry": "little"
+  },
+  "glad": {
+   "id": "glad",
+   "label": "glad",
+   "cls": "adj",
+   "en": "happy",
+   "dagsplan": "glad",
+   "mulberry": "happy_man"
+  },
+  "trist": {
+   "id": "trist",
+   "label": "trist",
+   "cls": "adj",
+   "en": "sad",
+   "dagsplan": "trist",
+   "mulberry": "sad_man"
+  },
+  "hva": {
+   "id": "hva",
+   "label": "hva",
+   "cls": "q",
+   "en": "what",
+   "dagsplan": "hva",
+   "mulberry": "what"
+  },
+  "hvor": {
+   "id": "hvor",
+   "label": "hvor",
+   "cls": "q",
+   "en": "where",
+   "dagsplan": "hvor",
+   "mulberry": "where"
+  },
+  "hvem": {
+   "id": "hvem",
+   "label": "hvem",
+   "cls": "q",
+   "en": "who",
+   "dagsplan": "hvem",
+   "mulberry": "who"
+  },
+  "hvorfor": {
+   "id": "hvorfor",
+   "label": "hvorfor",
+   "cls": "q",
+   "en": "why",
+   "dagsplan": "hvorfor",
+   "mulberry": "why"
+  },
+  "nar": {
+   "id": "nar",
+   "label": "når",
+   "cls": "q",
+   "en": "when",
+   "dagsplan": "nar",
+   "mulberry": "when"
+  },
+  "hei": {
+   "id": "hei",
+   "label": "hei",
+   "cls": "social",
+   "en": "hello",
+   "dagsplan": null,
+   "mulberry": "hello"
+  },
+  "na": {
+   "id": "na",
+   "label": "nå",
+   "cls": "adv",
+   "en": "now",
+   "dagsplan": null,
+   "mulberry": "now"
+  },
+  "etterpa": {
+   "id": "etterpa",
+   "label": "etterpå",
+   "cls": "adv",
+   "en": "later",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "igjen": {
+   "id": "igjen",
+   "label": "igjen",
+   "cls": "adv",
+   "en": "again",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "pa": {
+   "id": "pa",
+   "label": "på",
+   "cls": "prep",
+   "en": "on",
+   "dagsplan": null,
+   "mulberry": "on"
+  },
+  "i": {
+   "id": "i",
+   "label": "i",
+   "cls": "prep",
+   "en": "in",
+   "dagsplan": null,
+   "mulberry": "in"
+  },
+  "med": {
+   "id": "med",
+   "label": "med",
+   "cls": "prep",
+   "en": "with",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "brod": {
+   "id": "brod",
+   "label": "brød",
+   "cls": "noun",
+   "en": "bread",
+   "dagsplan": "brod",
+   "mulberry": "bread"
+  },
+  "ost": {
+   "id": "ost",
+   "label": "ost",
+   "cls": "noun",
+   "en": "cheese",
+   "dagsplan": "ost",
+   "mulberry": "cheese"
+  },
+  "egg": {
+   "id": "egg",
+   "label": "egg",
+   "cls": "noun",
+   "en": "egg",
+   "dagsplan": "egg",
+   "mulberry": "egg"
+  },
+  "frukt": {
+   "id": "frukt",
+   "label": "frukt",
+   "cls": "noun",
+   "en": "fruit",
+   "dagsplan": "frukt",
+   "mulberry": "fruit"
+  },
+  "eple": {
+   "id": "eple",
+   "label": "eple",
+   "cls": "noun",
+   "en": "apple",
+   "dagsplan": "eple",
+   "mulberry": "apple"
+  },
+  "banan": {
+   "id": "banan",
+   "label": "banan",
+   "cls": "noun",
+   "en": "banana",
+   "dagsplan": "banan",
+   "mulberry": "banana"
+  },
+  "yoghurt": {
+   "id": "yoghurt",
+   "label": "yoghurt",
+   "cls": "noun",
+   "en": "yogurt",
+   "dagsplan": "yoghurt",
+   "mulberry": "yogurt"
+  },
+  "frokost": {
+   "id": "frokost",
+   "label": "frokost",
+   "cls": "noun",
+   "en": "breakfast",
+   "dagsplan": "frokost",
+   "mulberry": "breakfast_1"
+  },
+  "middag": {
+   "id": "middag",
+   "label": "middag",
+   "cls": "noun",
+   "en": "dinner",
+   "dagsplan": "middag",
+   "mulberry": "dinner"
+  },
+  "pizza": {
+   "id": "pizza",
+   "label": "pizza",
+   "cls": "noun",
+   "en": "pizza",
+   "dagsplan": null,
+   "mulberry": "pizza"
+  },
+  "polse": {
+   "id": "polse",
+   "label": "pølse",
+   "cls": "noun",
+   "en": "sausage",
+   "dagsplan": "polse",
+   "mulberry": "sausages"
+  },
+  "suppe": {
+   "id": "suppe",
+   "label": "suppe",
+   "cls": "noun",
+   "en": "soup",
+   "dagsplan": "suppe",
+   "mulberry": "soup"
+  },
+  "is": {
+   "id": "is",
+   "label": "is",
+   "cls": "noun",
+   "en": "ice cream",
+   "dagsplan": null,
+   "mulberry": "ice_cream"
+  },
+  "kjeks": {
+   "id": "kjeks",
+   "label": "kjeks",
+   "cls": "noun",
+   "en": "biscuit",
+   "dagsplan": null,
+   "mulberry": "biscuits"
+  },
+  "sjokolade": {
+   "id": "sjokolade",
+   "label": "sjokolade",
+   "cls": "noun",
+   "en": "chocolate",
+   "dagsplan": null,
+   "mulberry": "chocolate"
+  },
+  "gulrot": {
+   "id": "gulrot",
+   "label": "gulrot",
+   "cls": "noun",
+   "en": "carrot",
+   "dagsplan": null,
+   "mulberry": "carrot"
+  },
+  "vann": {
+   "id": "vann",
+   "label": "vann",
+   "cls": "noun",
+   "en": "water",
+   "dagsplan": "vann",
+   "mulberry": "water"
+  },
+  "melk": {
+   "id": "melk",
+   "label": "melk",
+   "cls": "noun",
+   "en": "milk",
+   "dagsplan": "melk",
+   "mulberry": "milk"
+  },
+  "juice": {
+   "id": "juice",
+   "label": "juice",
+   "cls": "noun",
+   "en": "juice",
+   "dagsplan": "juice",
+   "mulberry": "orange_juice"
+  },
+  "kaffe": {
+   "id": "kaffe",
+   "label": "kaffe",
+   "cls": "noun",
+   "en": "coffee",
+   "dagsplan": null,
+   "mulberry": "coffee"
+  },
+  "te": {
+   "id": "te",
+   "label": "te",
+   "cls": "noun",
+   "en": "tea",
+   "dagsplan": null,
+   "mulberry": "tea"
+  },
+  "kakao": {
+   "id": "kakao",
+   "label": "kakao",
+   "cls": "noun",
+   "en": "hot chocolate",
+   "dagsplan": null,
+   "mulberry": "hot_chocolate"
+  },
+  "brus": {
+   "id": "brus",
+   "label": "brus",
+   "cls": "noun",
+   "en": "soda",
+   "dagsplan": null,
+   "mulberry": "lemonade"
+  },
+  "saft": {
+   "id": "saft",
+   "label": "saft",
+   "cls": "noun",
+   "en": "cordial",
+   "dagsplan": "saft",
+   "mulberry": "orange_squash"
+  },
+  "kopp": {
+   "id": "kopp",
+   "label": "kopp",
+   "cls": "noun",
+   "en": "cup",
+   "dagsplan": null,
+   "mulberry": "cup_non_spill"
+  },
+  "glass": {
+   "id": "glass",
+   "label": "glass",
+   "cls": "noun",
+   "en": "glass",
+   "dagsplan": null,
+   "mulberry": "glass_,_drinking"
+  },
+  "sugeror": {
+   "id": "sugeror",
+   "label": "sugerør",
+   "cls": "noun",
+   "en": "drinking straw",
+   "dagsplan": null,
+   "mulberry": "straw"
+  },
+  "varm": {
+   "id": "varm",
+   "label": "varm",
+   "cls": "adj",
+   "en": "hot",
+   "dagsplan": null,
+   "mulberry": "hot"
+  },
+  "kald": {
+   "id": "kald",
+   "label": "kald",
+   "cls": "adj",
+   "en": "cold",
+   "dagsplan": null,
+   "mulberry": "drink_cold"
+  },
+  "sint": {
+   "id": "sint",
+   "label": "sint",
+   "cls": "adj",
+   "en": "angry",
+   "dagsplan": "sint",
+   "mulberry": "angry_man"
+  },
+  "redd": {
+   "id": "redd",
+   "label": "redd",
+   "cls": "adj",
+   "en": "afraid",
+   "dagsplan": "redd",
+   "mulberry": "afraid_man"
+  },
+  "sliten": {
+   "id": "sliten",
+   "label": "sliten",
+   "cls": "adj",
+   "en": "tired",
+   "dagsplan": "sliten",
+   "mulberry": null
+  },
+  "sulten": {
+   "id": "sulten",
+   "label": "sulten",
+   "cls": "adj",
+   "en": "hungry",
+   "dagsplan": "sulten",
+   "mulberry": "hungry"
+  },
+  "torst": {
+   "id": "torst",
+   "label": "tørst",
+   "cls": "adj",
+   "en": "thirsty",
+   "dagsplan": "torst",
+   "mulberry": "thirsty"
+  },
+  "syk": {
+   "id": "syk",
+   "label": "syk",
+   "cls": "adj",
+   "en": "sick",
+   "dagsplan": null,
+   "mulberry": "vomit_,_to"
+  },
+  "rolig": {
+   "id": "rolig",
+   "label": "rolig",
+   "cls": "adj",
+   "en": "calm",
+   "dagsplan": "rolig",
+   "mulberry": "relax_,_to"
+  },
+  "nervos": {
+   "id": "nervos",
+   "label": "nervøs",
+   "cls": "adj",
+   "en": "nervous",
+   "dagsplan": null,
+   "mulberry": "worried_man"
+  },
+  "overrasket": {
+   "id": "overrasket",
+   "label": "overrasket",
+   "cls": "adj",
+   "en": "surprised",
+   "dagsplan": null,
+   "mulberry": "surprised_man"
+  },
+  "lei-meg": {
+   "id": "lei-meg",
+   "label": "lei meg",
+   "cls": "adj",
+   "en": "sorry",
+   "dagsplan": null,
+   "mulberry": "sad_lady"
+  },
+  "kjeder-meg": {
+   "id": "kjeder-meg",
+   "label": "kjeder meg",
+   "cls": "adj",
+   "en": "bored",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "hode": {
+   "id": "hode",
+   "label": "hode",
+   "cls": "noun",
+   "en": "head",
+   "dagsplan": null,
+   "mulberry": "head"
+  },
+  "mage": {
+   "id": "mage",
+   "label": "mage",
+   "cls": "noun",
+   "en": "stomach",
+   "dagsplan": null,
+   "mulberry": "stomach"
+  },
+  "tann": {
+   "id": "tann",
+   "label": "tann",
+   "cls": "noun",
+   "en": "tooth",
+   "dagsplan": null,
+   "mulberry": "tooth"
+  },
+  "ore": {
+   "id": "ore",
+   "label": "øre",
+   "cls": "noun",
+   "en": "ear",
+   "dagsplan": null,
+   "mulberry": "ear"
+  },
+  "hals": {
+   "id": "hals",
+   "label": "hals",
+   "cls": "noun",
+   "en": "throat",
+   "dagsplan": null,
+   "mulberry": "throat"
+  },
+  "rygg": {
+   "id": "rygg",
+   "label": "rygg",
+   "cls": "noun",
+   "en": "back",
+   "dagsplan": null,
+   "mulberry": "back"
+  },
+  "arm": {
+   "id": "arm",
+   "label": "arm",
+   "cls": "noun",
+   "en": "arm",
+   "dagsplan": null,
+   "mulberry": "arm"
+  },
+  "bein": {
+   "id": "bein",
+   "label": "bein",
+   "cls": "noun",
+   "en": "leg",
+   "dagsplan": null,
+   "mulberry": "leg"
+  },
+  "fot": {
+   "id": "fot",
+   "label": "fot",
+   "cls": "noun",
+   "en": "foot",
+   "dagsplan": null,
+   "mulberry": "foot"
+  },
+  "hand": {
+   "id": "hand",
+   "label": "hånd",
+   "cls": "noun",
+   "en": "hand",
+   "dagsplan": null,
+   "mulberry": "right_hand"
+  },
+  "toalett": {
+   "id": "toalett",
+   "label": "toalett",
+   "cls": "noun",
+   "en": "toilet",
+   "dagsplan": "toalett",
+   "mulberry": "toilet"
+  },
+  "dusj": {
+   "id": "dusj",
+   "label": "dusj",
+   "cls": "noun",
+   "en": "shower",
+   "dagsplan": "dusj",
+   "mulberry": "shower"
+  },
+  "medisin": {
+   "id": "medisin",
+   "label": "medisin",
+   "cls": "noun",
+   "en": "medicine",
+   "dagsplan": "medisin",
+   "mulberry": "medicine"
+  },
+  "lege": {
+   "id": "lege",
+   "label": "lege",
+   "cls": "noun",
+   "en": "doctor",
+   "dagsplan": "lege",
+   "mulberry": "doctor_1a"
+  },
+  "kvalm": {
+   "id": "kvalm",
+   "label": "kvalm",
+   "cls": "adj",
+   "en": "nauseous",
+   "dagsplan": null,
+   "mulberry": "vomit_2_,_to"
+  },
+  "svimmel": {
+   "id": "svimmel",
+   "label": "svimmel",
+   "cls": "adj",
+   "en": "dizzy",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "mamma": {
+   "id": "mamma",
+   "label": "mamma",
+   "cls": "noun",
+   "en": "mother",
+   "dagsplan": "mamma",
+   "mulberry": "mum_parent"
+  },
+  "pappa": {
+   "id": "pappa",
+   "label": "pappa",
+   "cls": "noun",
+   "en": "father",
+   "dagsplan": "pappa",
+   "mulberry": "dad_parent"
+  },
+  "venn": {
+   "id": "venn",
+   "label": "venn",
+   "cls": "noun",
+   "en": "friend",
+   "dagsplan": "venn",
+   "mulberry": null
+  },
+  "personale": {
+   "id": "personale",
+   "label": "personale",
+   "cls": "noun",
+   "en": "caregiver",
+   "dagsplan": "hjelper",
+   "mulberry": "nurse_1a"
+  },
+  "hjem": {
+   "id": "hjem",
+   "label": "hjem",
+   "cls": "noun",
+   "en": "home",
+   "dagsplan": "hjem",
+   "mulberry": null
+  },
+  "rommet-mitt": {
+   "id": "rommet-mitt",
+   "label": "rommet mitt",
+   "cls": "noun",
+   "en": "bedroom",
+   "dagsplan": null,
+   "mulberry": "single_bed"
+  },
+  "kjokken": {
+   "id": "kjokken",
+   "label": "kjøkken",
+   "cls": "noun",
+   "en": "kitchen",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  "stue": {
+   "id": "stue",
+   "label": "stue",
+   "cls": "noun",
+   "en": "living room",
+   "dagsplan": "scene-stue",
+   "mulberry": null
+  },
+  "ute": {
+   "id": "ute",
+   "label": "ute",
+   "cls": "adv",
+   "en": "outside",
+   "dagsplan": "ute",
+   "mulberry": "outside"
+  },
+  "butikk": {
+   "id": "butikk",
+   "label": "butikk",
+   "cls": "noun",
+   "en": "shop",
+   "dagsplan": "butikk",
+   "mulberry": "shop"
+  },
+  "skole": {
+   "id": "skole",
+   "label": "skole",
+   "cls": "noun",
+   "en": "school",
+   "dagsplan": "skole",
+   "mulberry": "school"
+  },
+  "jobb": {
+   "id": "jobb",
+   "label": "jobb",
+   "cls": "noun",
+   "en": "work",
+   "dagsplan": "jobb",
+   "mulberry": "work_,_to"
+  },
+  "bil": {
+   "id": "bil",
+   "label": "bil",
+   "cls": "noun",
+   "en": "car",
+   "dagsplan": "bil",
+   "mulberry": "car"
+  },
+  "buss": {
+   "id": "buss",
+   "label": "buss",
+   "cls": "noun",
+   "en": "bus",
+   "dagsplan": "buss",
+   "mulberry": "bus"
+  },
+  "tur": {
+   "id": "tur",
+   "label": "tur",
+   "cls": "noun",
+   "en": "walk",
+   "dagsplan": "tur",
+   "mulberry": "walk_,_to"
+  },
+  "ga-tur": {
+   "id": "ga-tur",
+   "label": "gå tur",
+   "cls": "verb",
+   "en": "go for a walk",
+   "dagsplan": "tur",
+   "mulberry": "walk_,_to"
+  },
+  "se-tv": {
+   "id": "se-tv",
+   "label": "se TV",
+   "cls": "verb",
+   "en": "watch TV",
+   "dagsplan": "tv",
+   "mulberry": "watch_,_to"
+  },
+  "musikk": {
+   "id": "musikk",
+   "label": "musikk",
+   "cls": "noun",
+   "en": "music",
+   "dagsplan": "musikk",
+   "mulberry": "music"
+  },
+  "bade": {
+   "id": "bade",
+   "label": "bade",
+   "cls": "verb",
+   "en": "bathe",
+   "dagsplan": "bade",
+   "mulberry": "bathe_,_to"
+  },
+  "tegne": {
+   "id": "tegne",
+   "label": "tegne",
+   "cls": "verb",
+   "en": "draw",
+   "dagsplan": "tegne",
+   "mulberry": "draw_,_to"
+  },
+  "spille": {
+   "id": "spille",
+   "label": "spille",
+   "cls": "verb",
+   "en": "play game",
+   "dagsplan": "brettspill",
+   "mulberry": "playing_cards"
+  },
+  "nettbrett": {
+   "id": "nettbrett",
+   "label": "nettbrett",
+   "cls": "noun",
+   "en": "tablet",
+   "dagsplan": "ipad",
+   "mulberry": "computer_1"
+  },
+  "ball": {
+   "id": "ball",
+   "label": "ball",
+   "cls": "noun",
+   "en": "ball",
+   "dagsplan": "ball",
+   "mulberry": "ball"
+  },
+  "bok": {
+   "id": "bok",
+   "label": "bok",
+   "cls": "noun",
+   "en": "book",
+   "dagsplan": "bok",
+   "mulberry": "read_book_,_to"
+  },
+  "sykle": {
+   "id": "sykle",
+   "label": "sykle",
+   "cls": "verb",
+   "en": "ride a bike",
+   "dagsplan": "sykle",
+   "mulberry": "cycle_,_to"
+  },
+  "svomme": {
+   "id": "svomme",
+   "label": "svømme",
+   "cls": "verb",
+   "en": "swim",
+   "dagsplan": "svomme",
+   "mulberry": "swim_,_to"
+  },
+  "handle": {
+   "id": "handle",
+   "label": "handle",
+   "cls": "verb",
+   "en": "shop",
+   "dagsplan": "butikk",
+   "mulberry": "shop_2"
+  },
+  "lage-mat": {
+   "id": "lage-mat",
+   "label": "lage mat",
+   "cls": "verb",
+   "en": "cook",
+   "dagsplan": null,
+   "mulberry": "cook_,_to"
+  },
+  "danse": {
+   "id": "danse",
+   "label": "danse",
+   "cls": "verb",
+   "en": "dance",
+   "dagsplan": "danse",
+   "mulberry": "dance_,_to"
+  },
+  "synge": {
+   "id": "synge",
+   "label": "synge",
+   "cls": "verb",
+   "en": "sing",
+   "dagsplan": "synge",
+   "mulberry": "sing_,_to"
+  },
+  "puslespill": {
+   "id": "puslespill",
+   "label": "puslespill",
+   "cls": "noun",
+   "en": "puzzle",
+   "dagsplan": "puslespill",
+   "mulberry": "jigsaw_puzzle"
+  }
+ },
+ "folders": [
+  {
+   "id": "mat",
+   "label": "Mat",
+   "cls": "folder",
+   "starter": "Jeg vil ha",
+   "items": [
+    "brod",
+    "ost",
+    "egg",
+    "frukt",
+    "eple",
+    "banan",
+    "yoghurt",
+    "frokost",
+    "middag",
+    "pizza",
+    "polse",
+    "suppe",
+    "is",
+    "kjeks",
+    "sjokolade",
+    "gulrot"
+   ],
+   "dagsplan": null,
+   "mulberry": "food"
+  },
+  {
+   "id": "drikke",
+   "label": "Drikke",
+   "cls": "folder",
+   "starter": "Jeg vil ha",
+   "items": [
+    "vann",
+    "melk",
+    "juice",
+    "kaffe",
+    "te",
+    "kakao",
+    "brus",
+    "saft",
+    "kopp",
+    "glass",
+    "sugeror",
+    "varm",
+    "kald"
+   ],
+   "dagsplan": "drikke",
+   "mulberry": "drink"
+  },
+  {
+   "id": "folelser",
+   "label": "Følelser",
+   "cls": "folder",
+   "starter": "Jeg er",
+   "items": [
+    "glad",
+    "trist",
+    "sint",
+    "redd",
+    "sliten",
+    "sulten",
+    "torst",
+    "syk",
+    "rolig",
+    "nervos",
+    "overrasket",
+    "lei-meg",
+    "kjeder-meg"
+   ],
+   "dagsplan": "folelser",
+   "mulberry": null
+  },
+  {
+   "id": "kropp",
+   "label": "Kropp og helse",
+   "cls": "folder",
+   "starter": "Jeg har vondt i",
+   "items": [
+    "hode",
+    "mage",
+    "tann",
+    "ore",
+    "hals",
+    "rygg",
+    "arm",
+    "bein",
+    "fot",
+    "hand",
+    "toalett",
+    "dusj",
+    "medisin",
+    "lege",
+    "kvalm",
+    "svimmel"
+   ],
+   "dagsplan": null,
+   "mulberry": "male_body"
+  },
+  {
+   "id": "steder",
+   "label": "Steder og folk",
+   "cls": "folder",
+   "starter": "Jeg vil til",
+   "items": [
+    "mamma",
+    "pappa",
+    "venn",
+    "personale",
+    "hjem",
+    "rommet-mitt",
+    "kjokken",
+    "stue",
+    "ute",
+    "butikk",
+    "skole",
+    "jobb",
+    "bil",
+    "buss",
+    "tur"
+   ],
+   "dagsplan": "steder",
+   "mulberry": null
+  },
+  {
+   "id": "aktiviteter",
+   "label": "Aktiviteter",
+   "cls": "folder",
+   "starter": "Jeg vil",
+   "items": [
+    "ga-tur",
+    "se-tv",
+    "musikk",
+    "bade",
+    "tegne",
+    "spille",
+    "nettbrett",
+    "ball",
+    "bok",
+    "sykle",
+    "svomme",
+    "handle",
+    "lage-mat",
+    "danse",
+    "synge",
+    "puslespill"
+   ],
+   "dagsplan": "aktiviteter",
+   "mulberry": null
+  }
+ ],
+ "phrases": [
+  {
+   "id": "f-jeg-trenger-hjelp",
+   "label": "Jeg trenger hjelp",
+   "cls": "neg",
+   "dagsplan": "hjelper",
+   "mulberry": "help_,_to"
+  },
+  {
+   "id": "f-jeg-er-ferdig",
+   "label": "Jeg er ferdig",
+   "cls": "adj",
+   "dagsplan": "ferdig",
+   "mulberry": "finish"
+  },
+  {
+   "id": "f-vent-litt",
+   "label": "Vent litt",
+   "cls": "verb",
+   "dagsplan": "vente",
+   "mulberry": "wait_,_to"
+  },
+  {
+   "id": "f-jeg-forstar-ikke",
+   "label": "Jeg forstår ikke",
+   "cls": "neg",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  {
+   "id": "f-si-det-igjen",
+   "label": "Si det igjen",
+   "cls": "adv",
+   "dagsplan": null,
+   "mulberry": null
+  },
+  {
+   "id": "f-jeg-vil-hjem",
+   "label": "Jeg vil hjem",
+   "cls": "noun",
+   "dagsplan": "hjem",
+   "mulberry": null
+  },
+  {
+   "id": "f-jeg-ma-pa-do",
+   "label": "Jeg må på do",
+   "cls": "noun",
+   "dagsplan": "toalett",
+   "mulberry": "need_toilet"
+  },
+  {
+   "id": "f-takk",
+   "label": "Takk",
+   "cls": "social",
+   "dagsplan": null,
+   "mulberry": null
+  }
+ ]
+}

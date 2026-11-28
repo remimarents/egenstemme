@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#16324f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PrateBoks">
+  <meta name="format-detection" content="telephone=no">
+  <title>PrateBoks</title>
+  <script>
+    // GitHub Pages: /prateboks uten skråstrek gjør relative stier feil
+    if (!location.pathname.endsWith('/') && !/\.[a-z0-9]+$/i.test(location.pathname)) {
+      location.replace(location.pathname + '/' + location.search + location.hash);
+    }
+  </script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body data-mode="tm">
+  <div id="app">
+    <header id="strip-bar">
+      <div class="strip-left">
+        <button id="btn-del" class="sbtn" type="button" aria-label="Slett siste"><span class="ico">⌫</span><span>Slett siste</span></button>
+        <button id="btn-clear" class="sbtn" type="button" aria-label="Tøm"><span class="ico">✕</span><span>Tøm</span></button>
+      </div>
+      <div id="strip" role="log" aria-live="polite" aria-label="Meldingsstripe"></div>
+      <button id="btn-speak" class="sbtn speak" type="button" aria-label="Tal"><span class="ico">🔊</span><span>Tal</span></button>
+    </header>
+    <nav id="nav-bar">
+      <div id="corner" aria-hidden="true"></div>
+      <button id="btn-home" class="nbtn" type="button"><span class="ico">⌂</span> Hjem</button>
+      <button id="btn-back" class="nbtn" type="button"><span class="ico">‹</span> Tilbake</button>
+      <h1 id="page-title">Hjem</h1>
+      <button id="btn-phrases" class="nbtn phrases" type="button"><span class="ico">💬</span> Fraser</button>
+    </nav>
+    <div id="edit-bar"></div>
+    <div id="workspace">
+      <main id="grid" aria-label="Ordtavle"></main>
+      <aside id="edit-panel" aria-label="Rediger knapp"></aside>
+    </div>
+  </div>
+  <script src="precache-symbols.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

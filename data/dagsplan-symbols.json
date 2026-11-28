@@ -1,0 +1,1057 @@
+[
+{
+"name": "Bil",
+"file": "bil",
+"wordClass": "noun"
+},
+{
+"name": "Bok",
+"file": "bok",
+"wordClass": "noun"
+},
+{
+"name": "Buss",
+"file": "buss",
+"wordClass": "noun"
+},
+{
+"name": "Butikk",
+"file": "butikk",
+"wordClass": "noun"
+},
+{
+"name": "Drikke",
+"file": "drikke",
+"wordClass": "verb"
+},
+{
+"name": "Dusj",
+"file": "dusj",
+"wordClass": "noun"
+},
+{
+"name": "Endring",
+"file": "endring",
+"wordClass": "noun"
+},
+{
+"name": "Ferdig",
+"file": "ferdig",
+"wordClass": "adjective"
+},
+{
+"name": "Frokost",
+"file": "frokost",
+"wordClass": "noun"
+},
+{
+"name": "Hjem",
+"file": "hjem",
+"wordClass": "noun"
+},
+{
+"name": "Hvil",
+"file": "hvil",
+"wordClass": "verb"
+},
+{
+"name": "iPad",
+"file": "ipad",
+"wordClass": "noun"
+},
+{
+"name": "Jobb",
+"file": "jobb",
+"wordClass": "noun"
+},
+{
+"name": "Lege",
+"file": "lege",
+"wordClass": "noun"
+},
+{
+"name": "Lek",
+"file": "lek",
+"wordClass": "noun"
+},
+{
+"name": "Lunsj",
+"file": "lunsj",
+"wordClass": "noun"
+},
+{
+"name": "Lage matpakke",
+"file": "matpakke",
+"wordClass": "other"
+},
+{
+"name": "Middag",
+"file": "middag",
+"wordClass": "noun"
+},
+{
+"name": "Musikk",
+"file": "musikk",
+"wordClass": "noun"
+},
+{
+"name": "Påkledning",
+"file": "pakledning",
+"wordClass": "noun"
+},
+{
+"name": "Rydde",
+"file": "rydde",
+"wordClass": "verb"
+},
+{
+"name": "Pakke sekken",
+"file": "sekk",
+"wordClass": "other"
+},
+{
+"name": "Ta på sko",
+"file": "sko",
+"wordClass": "other"
+},
+{
+"name": "Sove",
+"file": "sove",
+"wordClass": "verb"
+},
+{
+"name": "Svømming",
+"file": "svomme",
+"wordClass": "noun"
+},
+{
+"name": "Sykkel",
+"file": "sykkel",
+"wordClass": "noun"
+},
+{
+"name": "Tannpuss",
+"file": "tannpuss",
+"wordClass": "noun"
+},
+{
+"name": "Toalett",
+"file": "toalett",
+"wordClass": "noun"
+},
+{
+"name": "Gå tur",
+"file": "tur",
+"wordClass": "other"
+},
+{
+"name": "TV",
+"file": "tv",
+"wordClass": "noun"
+},
+{
+"name": "Stue",
+"file": "scene-stue",
+"wordClass": "noun"
+},
+{
+"name": "Jeg",
+"file": "jeg",
+"wordClass": "other"
+},
+{
+"name": "Du",
+"file": "du",
+"wordClass": "other"
+},
+{
+"name": "Vi",
+"file": "vi",
+"wordClass": "other"
+},
+{
+"name": "Vil",
+"file": "vil",
+"wordClass": "verb"
+},
+{
+"name": "Liker",
+"file": "liker",
+"wordClass": "verb"
+},
+{
+"name": "Hjelper",
+"file": "hjelper",
+"wordClass": "verb"
+},
+{
+"name": "Går",
+"file": "gar",
+"wordClass": "verb"
+},
+{
+"name": "Ser",
+"file": "ser",
+"wordClass": "verb"
+},
+{
+"name": "Tenker",
+"file": "tenker",
+"wordClass": "verb"
+},
+{
+"name": "Spør",
+"file": "spor",
+"wordClass": "verb"
+},
+{
+"name": "Si",
+"file": "si",
+"wordClass": "verb"
+},
+{
+"name": "Ta",
+"file": "ta",
+"wordClass": "verb"
+},
+{
+"name": "Legger",
+"file": "legger",
+"wordClass": "verb"
+},
+{
+"name": "Stopper",
+"file": "stopper",
+"wordClass": "verb"
+},
+{
+"name": "Han",
+"file": "han",
+"wordClass": "other"
+},
+{
+"name": "Hun",
+"file": "hun",
+"wordClass": "other"
+},
+{
+"name": "Mer",
+"file": "mer",
+"wordClass": "adverb"
+},
+{
+"name": "Ikke",
+"file": "ikke",
+"wordClass": "adverb"
+},
+{
+"name": "Hva",
+"file": "hva",
+"wordClass": "other"
+},
+{
+"name": "Hvem",
+"file": "hvem",
+"wordClass": "other"
+},
+{
+"name": "Hvor",
+"file": "hvor",
+"wordClass": "other"
+},
+{
+"name": "Når",
+"file": "nar",
+"wordClass": "other"
+},
+{
+"name": "Hvorfor",
+"file": "hvorfor",
+"wordClass": "other"
+},
+{
+"name": "Kan",
+"file": "kan",
+"wordClass": "verb"
+},
+{
+"name": "Gjør",
+"file": "gjor",
+"wordClass": "verb"
+},
+{
+"name": "Har",
+"file": "har",
+"wordClass": "verb"
+},
+{
+"name": "Og",
+"file": "og",
+"wordClass": "other"
+},
+{
+"name": "En",
+"file": "en",
+"wordClass": "other"
+},
+{
+"name": "Det",
+"file": "det",
+"wordClass": "other"
+},
+{
+"name": "Er",
+"file": "er",
+"wordClass": "verb"
+},
+{
+"name": "Hund",
+"file": "hund",
+"wordClass": "noun"
+},
+{
+"name": "Katt",
+"file": "katt",
+"wordClass": "noun"
+},
+{
+"name": "Kanin",
+"file": "kanin",
+"wordClass": "noun"
+},
+{
+"name": "Spise",
+"file": "spise",
+"wordClass": "verb"
+},
+{
+"name": "Lese",
+"file": "lese",
+"wordClass": "verb"
+},
+{
+"name": "Gutt",
+"file": "gutt",
+"wordClass": "noun"
+},
+{
+"name": "Jente",
+"file": "jente",
+"wordClass": "noun"
+},
+{
+"name": "Ute",
+"file": "ute",
+"wordClass": "adverb"
+},
+{
+"name": "Trær",
+"file": "traer",
+"wordClass": "noun"
+},
+{
+"name": "Sopp",
+"file": "sopp",
+"wordClass": "noun"
+},
+{
+"name": "Dyr",
+"file": "dyr",
+"wordClass": "noun"
+},
+{
+"name": "Glad",
+"file": "glad",
+"wordClass": "adjective"
+},
+{
+"name": "Sliten",
+"file": "sliten",
+"wordClass": "adjective"
+},
+{
+"name": "Rolig",
+"file": "rolig",
+"wordClass": "adjective"
+},
+{
+"name": "Se på fugler",
+"file": "se-pa-fugler",
+"wordClass": "other"
+},
+{
+"name": "Vann",
+"file": "vann",
+"wordClass": "noun"
+},
+{
+"name": "Varm jakke",
+"file": "varm-jakke",
+"wordClass": "other"
+},
+{
+"name": "Matpakke",
+"file": "matpakke-ferdig",
+"wordClass": "noun"
+},
+{
+"name": "Leke ute",
+"file": "leke-ute",
+"wordClass": "other"
+},
+{
+"name": "Ta med søppelet hjem",
+"file": "soppel-hjem",
+"wordClass": "other"
+},
+{
+"name": "La dyrene være i fred",
+"file": "dyr-i-fred",
+"wordClass": "other"
+},
+{
+"name": "Min mening",
+"file": "min-mening",
+"wordClass": "other"
+},
+{
+"name": "Det beste",
+"file": "det-beste",
+"wordClass": "other"
+},
+{
+"name": "Min anbefaling",
+"file": "min-anbefaling",
+"wordClass": "other"
+},
+{
+"name": "Det minner meg om",
+"file": "minner-meg-om",
+"wordClass": "other"
+},
+{
+"name": "Ta vare på naturen",
+"file": "ta-vare-pa-naturen",
+"wordClass": "other"
+},
+{
+"name": "Turutstyr",
+"file": "turutstyr",
+"wordClass": "noun"
+},
+{
+"name": "Følelser",
+"file": "folelser",
+"wordClass": "noun"
+},
+{
+"name": "Hvordan",
+"file": "hvordan",
+"wordClass": "other"
+},
+{
+"name": "Spørsmål",
+"file": "sporsmal",
+"wordClass": "noun"
+},
+{
+"name": "Aktiviteter",
+"file": "aktiviteter",
+"wordClass": "noun"
+},
+{
+"name": "Steder",
+"file": "steder",
+"wordClass": "noun"
+},
+{
+"name": "Sil",
+"file": "sil",
+"wordClass": "noun"
+},
+{
+"name": "Pil",
+"file": "pil",
+"wordClass": "noun"
+},
+{
+"name": "Sol",
+"file": "sol",
+"wordClass": "noun"
+},
+{
+"name": "Mil",
+"file": "mil",
+"wordClass": "noun"
+},
+{
+"name": "Sko",
+"file": "sko-par",
+"wordClass": "noun"
+},
+{
+"name": "Rose",
+"file": "rose",
+"wordClass": "noun"
+},
+{
+"name": "Våkne",
+"file": "vakne",
+"wordClass": "verb"
+},
+{
+"name": "Vaske hender",
+"file": "vaske-hender",
+"wordClass": "verb"
+},
+{
+"name": "Kamme håret",
+"file": "kamme-haret",
+"wordClass": "verb"
+},
+{
+"name": "Skole",
+"file": "skole",
+"wordClass": "noun"
+},
+{
+"name": "Barnehage",
+"file": "barnehage",
+"wordClass": "noun"
+},
+{
+"name": "Kveldsmat",
+"file": "kveldsmat",
+"wordClass": "noun"
+},
+{
+"name": "Bade",
+"file": "bade",
+"wordClass": "verb"
+},
+{
+"name": "Pyjamas",
+"file": "pyjamas",
+"wordClass": "noun"
+},
+{
+"name": "Tegne",
+"file": "tegne",
+"wordClass": "verb"
+},
+{
+"name": "Frukt",
+"file": "frukt",
+"wordClass": "noun"
+},
+{
+"name": "Stelle sengen",
+"file": "stelle-sengen",
+"wordClass": "verb"
+},
+{
+"name": "Vaske ansikt",
+"file": "vaske-ansikt",
+"wordClass": "verb"
+},
+{
+"name": "Snyte nese",
+"file": "snyte-nese",
+"wordClass": "verb"
+},
+{
+"name": "Kle på",
+"file": "kle-pa",
+"wordClass": "verb"
+},
+{
+"name": "Kle av",
+"file": "kle-av",
+"wordClass": "verb"
+},
+{
+"name": "Gå i seng",
+"file": "ga-i-seng",
+"wordClass": "verb"
+},
+{
+"name": "God natt",
+"file": "god-natt",
+"wordClass": "other"
+},
+{
+"name": "Tørke seg",
+"file": "torke-seg",
+"wordClass": "verb"
+},
+{
+"name": "Vaske hår",
+"file": "vaske-har",
+"wordClass": "verb"
+},
+{
+"name": "Såpe",
+"file": "sape",
+"wordClass": "noun"
+},
+{
+"name": "Håndkle",
+"file": "handkle",
+"wordClass": "noun"
+},
+{
+"name": "Medisin",
+"file": "medisin",
+"wordClass": "noun"
+},
+{
+"name": "Tisse",
+"file": "tisse",
+"wordClass": "verb"
+},
+{
+"name": "Bæsje",
+"file": "basje",
+"wordClass": "verb"
+},
+{
+"name": "Genser",
+"file": "genser",
+"wordClass": "noun"
+},
+{
+"name": "Bukse",
+"file": "bukse",
+"wordClass": "noun"
+},
+{
+"name": "T-skjorte",
+"file": "t-skjorte",
+"wordClass": "noun"
+},
+{
+"name": "Kjole",
+"file": "kjole",
+"wordClass": "noun"
+},
+{
+"name": "Lue",
+"file": "lue",
+"wordClass": "noun"
+},
+{
+"name": "Votter",
+"file": "votter",
+"wordClass": "noun"
+},
+{
+"name": "Skjerf",
+"file": "skjerf",
+"wordClass": "noun"
+},
+{
+"name": "Støvler",
+"file": "stovler",
+"wordClass": "noun"
+},
+{
+"name": "Strømper",
+"file": "stromper",
+"wordClass": "noun"
+},
+{
+"name": "Undertøy",
+"file": "undertoy",
+"wordClass": "noun"
+},
+{
+"name": "Regnjakke",
+"file": "regnjakke",
+"wordClass": "noun"
+},
+{
+"name": "Brød",
+"file": "brod",
+"wordClass": "noun"
+},
+{
+"name": "Ost",
+"file": "ost",
+"wordClass": "noun"
+},
+{
+"name": "Melk",
+"file": "melk",
+"wordClass": "noun"
+},
+{
+"name": "Juice",
+"file": "juice",
+"wordClass": "noun"
+},
+{
+"name": "Yoghurt",
+"file": "yoghurt",
+"wordClass": "noun"
+},
+{
+"name": "Egg",
+"file": "egg",
+"wordClass": "noun"
+},
+{
+"name": "Grønnsaker",
+"file": "gronnsaker",
+"wordClass": "noun"
+},
+{
+"name": "Fisk",
+"file": "fisk",
+"wordClass": "noun"
+},
+{
+"name": "Poteter",
+"file": "poteter",
+"wordClass": "noun"
+},
+{
+"name": "Pasta",
+"file": "pasta",
+"wordClass": "noun"
+},
+{
+"name": "Suppe",
+"file": "suppe",
+"wordClass": "noun"
+},
+{
+"name": "Eple",
+"file": "eple",
+"wordClass": "noun"
+},
+{
+"name": "Banan",
+"file": "banan",
+"wordClass": "noun"
+},
+{
+"name": "Vafler",
+"file": "vafler",
+"wordClass": "noun"
+},
+{
+"name": "Pølse",
+"file": "polse",
+"wordClass": "noun"
+},
+{
+"name": "Grøt",
+"file": "groet",
+"wordClass": "noun"
+},
+{
+"name": "Saft",
+"file": "saft",
+"wordClass": "noun"
+},
+{
+"name": "Lekser",
+"file": "lekser",
+"wordClass": "noun"
+},
+{
+"name": "Samling",
+"file": "samling",
+"wordClass": "noun"
+},
+{
+"name": "Gym",
+"file": "gym",
+"wordClass": "noun"
+},
+{
+"name": "Friminutt",
+"file": "friminutt",
+"wordClass": "noun"
+},
+{
+"name": "SFO",
+"file": "sfo",
+"wordClass": "noun"
+},
+{
+"name": "Skrive",
+"file": "skrive",
+"wordClass": "verb"
+},
+{
+"name": "Klippe",
+"file": "klippe",
+"wordClass": "verb"
+},
+{
+"name": "Puslespill",
+"file": "puslespill",
+"wordClass": "noun"
+},
+{
+"name": "Bygge",
+"file": "bygge",
+"wordClass": "verb"
+},
+{
+"name": "Synge",
+"file": "synge",
+"wordClass": "verb"
+},
+{
+"name": "Brettspill",
+"file": "brettspill",
+"wordClass": "noun"
+},
+{
+"name": "Ball",
+"file": "ball",
+"wordClass": "noun"
+},
+{
+"name": "Dokke",
+"file": "dokke",
+"wordClass": "noun"
+},
+{
+"name": "Huske",
+"file": "huske",
+"wordClass": "noun"
+},
+{
+"name": "Sklie",
+"file": "sklie",
+"wordClass": "noun"
+},
+{
+"name": "Trampoline",
+"file": "trampoline",
+"wordClass": "noun"
+},
+{
+"name": "Hoppe",
+"file": "hoppe",
+"wordClass": "verb"
+},
+{
+"name": "Danse",
+"file": "danse",
+"wordClass": "verb"
+},
+{
+"name": "Bake",
+"file": "bake",
+"wordClass": "verb"
+},
+{
+"name": "Aking",
+"file": "aking",
+"wordClass": "noun"
+},
+{
+"name": "Tannlege",
+"file": "tannlege",
+"wordClass": "noun"
+},
+{
+"name": "Svømmehall",
+"file": "svommehall",
+"wordClass": "noun"
+},
+{
+"name": "Bibliotek",
+"file": "bibliotek",
+"wordClass": "noun"
+},
+{
+"name": "Park",
+"file": "park",
+"wordClass": "noun"
+},
+{
+"name": "Apotek",
+"file": "apotek",
+"wordClass": "noun"
+},
+{
+"name": "Sykehus",
+"file": "sykehus",
+"wordClass": "noun"
+},
+{
+"name": "Lekeplass",
+"file": "lekeplass",
+"wordClass": "noun"
+},
+{
+"name": "Kafé",
+"file": "kafe",
+"wordClass": "noun"
+},
+{
+"name": "Trikk",
+"file": "trikk",
+"wordClass": "noun"
+},
+{
+"name": "Tog",
+"file": "tog",
+"wordClass": "noun"
+},
+{
+"name": "Båt",
+"file": "bat",
+"wordClass": "noun"
+},
+{
+"name": "Gå",
+"file": "ga",
+"wordClass": "verb"
+},
+{
+"name": "Vente",
+"file": "vente",
+"wordClass": "verb"
+},
+{
+"name": "Pause",
+"file": "pause",
+"wordClass": "noun"
+},
+{
+"name": "Hjelp",
+"file": "hjelp",
+"wordClass": "noun"
+},
+{
+"name": "Stille",
+"file": "stille",
+"wordClass": "adjective"
+},
+{
+"name": "Trist",
+"file": "trist",
+"wordClass": "adjective"
+},
+{
+"name": "Sint",
+"file": "sint",
+"wordClass": "adjective"
+},
+{
+"name": "Redd",
+"file": "redd",
+"wordClass": "adjective"
+},
+{
+"name": "Tørst",
+"file": "torst",
+"wordClass": "adjective"
+},
+{
+"name": "Sulten",
+"file": "sulten",
+"wordClass": "adjective"
+},
+{
+"name": "Klem",
+"file": "klem",
+"wordClass": "noun"
+},
+{
+"name": "Mamma",
+"file": "mamma",
+"wordClass": "noun"
+},
+{
+"name": "Pappa",
+"file": "pappa",
+"wordClass": "noun"
+},
+{
+"name": "Lærer",
+"file": "laerer",
+"wordClass": "noun"
+},
+{
+"name": "Venn",
+"file": "venn",
+"wordClass": "noun"
+},
+{
+"name": "Bror",
+"file": "bror",
+"wordClass": "noun"
+},
+{
+"name": "Søster",
+"file": "soster",
+"wordClass": "noun"
+},
+{
+"name": "Bestemor",
+"file": "bestemor",
+"wordClass": "noun"
+},
+{
+"name": "Bestefar",
+"file": "bestefar",
+"wordClass": "noun"
+},
+{
+"name": "Morgen",
+"file": "morgen",
+"wordClass": "noun"
+},
+{
+"name": "Kveld",
+"file": "kveld",
+"wordClass": "noun"
+},
+{
+"name": "I dag",
+"file": "i-dag",
+"wordClass": "other"
+},
+{
+"name": "I morgen",
+"file": "i-morgen",
+"wordClass": "other"
+},
+{
+"name": "Klokke",
+"file": "klokke",
+"wordClass": "noun"
+},
+{
+"name": "Fotball",
+"file": "fotball",
+"wordClass": "noun"
+},
+{
+"name": "Ski",
+"file": "ski",
+"wordClass": "noun"
+},
+{
+"name": "Sykle",
+"file": "sykle",
+"wordClass": "verb"
+},
+{
+"name": "Mynt",
+"file": "money-coin",
+"wordClass": "noun"
+},
+{
+"name": "Seddel",
+"file": "money-note",
+"wordClass": "noun"
+}
+]
