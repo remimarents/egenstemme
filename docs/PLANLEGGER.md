@@ -29,7 +29,7 @@ I Min Dagsplan lager planleggeren koden, og brukerens enhet skriver den inn. Der
 
 ## Slå det på
 Planleggerdelen og flisen **Planleggere** på iPaden vises først når deling-API-et har en adresse:
-- Legg `server/` ut på VPS-en som `https://egenstemme.no/share-api/` og sett `SHARE_API = 'https://egenstemme.no/share-api/'` i `js/config.js`.
+- `SHARE_API` i `js/config.js` er satt til `https://egenstemme.no/share-api/`. Legg `server/` ut på VPS-en på den adressen. Svarer den ikke, viser iPaden «Ikke tilgjengelig ennå» under Planleggere og lagrer alt lokalt som før.
 - Oppsett av serveren: [DELING.md](DELING.md), avsnittet «Sette opp serveren».
 
 Før det: talebrettet oppfører seg som før, og planleggerdelen viser at kobling ikke er slått på ennå. Innloggingen virker uansett.

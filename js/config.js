@@ -3,7 +3,7 @@
 // finnes adressen automatisk. Når appen kjøres fra GitHub Pages, må adressen settes her:
 //   export const SHARE_API = 'https://ferdighet.no/pb/api/';
 // Tom streng = finn automatisk på ferdighet.no; ellers «ikke tilgjengelig ennå».
-export const SHARE_API = '';
+export const SHARE_API = 'https://egenstemme.no/share-api/';
 
 // Slagordet vårt. Vises på forsiden, i voksenmenyen, i minitesten og i veiviseren – aldri på selve talebrettet.
 export const SLOGAN = 'Det burde være gratis å snakke.';
