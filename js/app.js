@@ -5,6 +5,7 @@ import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION
 import { renderGrid } from './board-view.js';
 import { attachTouchGuard } from './touch-guard.js';
 import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './speech.js';
+import { prefetchVoicePack } from './voice.js';
 import { symbolUrl } from './symbols.js';
 import { h, toast } from './ui.js';
 import { openAdultMenu, runSetupWizard, backupReminder, openPlannerView } from './adult.js';
@@ -154,6 +155,8 @@ async function boot() {
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register(new URL('../sw.js', import.meta.url), { scope: new URL('../', import.meta.url).href }).catch(() => {});
   }
+  // Last ned innleste ord i bakgrunnen, slik at stemmen virker uten nett.
+  if ((state.profile?.voicePack ?? 'remi') !== 'device') setTimeout(() => prefetchVoicePack(), 4000);
   window.__pb = { state, render, version: APP_VERSION, openAdultMenu }; // for testing
 }
 

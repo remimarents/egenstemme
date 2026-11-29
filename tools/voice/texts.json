@@ -1,0 +1,4170 @@
+[
+{
+"key": "hva",
+"text": "hva"
+},
+{
+"key": "hvor",
+"text": "hvor"
+},
+{
+"key": "hvem",
+"text": "hvem"
+},
+{
+"key": "hvorfor",
+"text": "hvorfor"
+},
+{
+"key": "når",
+"text": "når"
+},
+{
+"key": "hvordan",
+"text": "hvordan"
+},
+{
+"key": "jeg",
+"text": "jeg"
+},
+{
+"key": "du",
+"text": "du"
+},
+{
+"key": "vi",
+"text": "vi"
+},
+{
+"key": "det",
+"text": "det"
+},
+{
+"key": "noen",
+"text": "noen"
+},
+{
+"key": "han",
+"text": "han"
+},
+{
+"key": "vil",
+"text": "vil"
+},
+{
+"key": "kan",
+"text": "kan"
+},
+{
+"key": "liker",
+"text": "liker"
+},
+{
+"key": "har",
+"text": "har"
+},
+{
+"key": "er",
+"text": "er"
+},
+{
+"key": "trenger",
+"text": "trenger"
+},
+{
+"key": "gå",
+"text": "gå"
+},
+{
+"key": "spise",
+"text": "spise"
+},
+{
+"key": "drikke",
+"text": "drikke"
+},
+{
+"key": "se",
+"text": "se"
+},
+{
+"key": "leke",
+"text": "leke"
+},
+{
+"key": "komme",
+"text": "komme"
+},
+{
+"key": "ikke",
+"text": "ikke"
+},
+{
+"key": "mer",
+"text": "mer"
+},
+{
+"key": "ferdig",
+"text": "ferdig"
+},
+{
+"key": "ja",
+"text": "ja"
+},
+{
+"key": "nei",
+"text": "nei"
+},
+{
+"key": "hjelp",
+"text": "hjelp"
+},
+{
+"key": "stopp",
+"text": "stopp"
+},
+{
+"key": "bra",
+"text": "bra"
+},
+{
+"key": "dårlig",
+"text": "dårlig"
+},
+{
+"key": "stor",
+"text": "stor"
+},
+{
+"key": "liten",
+"text": "liten"
+},
+{
+"key": "vondt",
+"text": "vondt"
+},
+{
+"key": "nå",
+"text": "nå"
+},
+{
+"key": "etterpå",
+"text": "etterpå"
+},
+{
+"key": "igjen",
+"text": "igjen"
+},
+{
+"key": "på",
+"text": "på"
+},
+{
+"key": "i",
+"text": "i"
+},
+{
+"key": "med",
+"text": "med"
+},
+{
+"key": "mamma",
+"text": "mamma"
+},
+{
+"key": "pappa",
+"text": "pappa"
+},
+{
+"key": "bror",
+"text": "bror"
+},
+{
+"key": "søster",
+"text": "søster"
+},
+{
+"key": "bestemor",
+"text": "bestemor"
+},
+{
+"key": "bestefar",
+"text": "bestefar"
+},
+{
+"key": "tante",
+"text": "tante"
+},
+{
+"key": "onkel",
+"text": "onkel"
+},
+{
+"key": "søskenbarn",
+"text": "søskenbarn"
+},
+{
+"key": "foreldre",
+"text": "foreldre"
+},
+{
+"key": "barn",
+"text": "barn"
+},
+{
+"key": "baby",
+"text": "baby"
+},
+{
+"key": "sønn",
+"text": "sønn"
+},
+{
+"key": "datter",
+"text": "datter"
+},
+{
+"key": "familie",
+"text": "familie"
+},
+{
+"key": "kjæreste",
+"text": "kjæreste"
+},
+{
+"key": "mann",
+"text": "mann"
+},
+{
+"key": "kvinne",
+"text": "kvinne"
+},
+{
+"key": "gutt",
+"text": "gutt"
+},
+{
+"key": "jente",
+"text": "jente"
+},
+{
+"key": "venn",
+"text": "venn"
+},
+{
+"key": "voksen",
+"text": "voksen"
+},
+{
+"key": "eldre",
+"text": "eldre"
+},
+{
+"key": "alle",
+"text": "alle"
+},
+{
+"key": "ingen",
+"text": "ingen"
+},
+{
+"key": "personale",
+"text": "personale"
+},
+{
+"key": "sjef",
+"text": "sjef"
+},
+{
+"key": "nabo",
+"text": "nabo"
+},
+{
+"key": "gjest",
+"text": "gjest"
+},
+{
+"key": "lege",
+"text": "lege"
+},
+{
+"key": "sykepleier",
+"text": "sykepleier"
+},
+{
+"key": "tannlege",
+"text": "tannlege"
+},
+{
+"key": "lærer",
+"text": "lærer"
+},
+{
+"key": "assistent",
+"text": "assistent"
+},
+{
+"key": "ergoterapeut",
+"text": "ergoterapeut"
+},
+{
+"key": "fysioterapeut",
+"text": "fysioterapeut"
+},
+{
+"key": "politi",
+"text": "politi"
+},
+{
+"key": "brannmann",
+"text": "brannmann"
+},
+{
+"key": "sjåfør",
+"text": "sjåfør"
+},
+{
+"key": "postbud",
+"text": "postbud"
+},
+{
+"key": "kokk",
+"text": "kokk"
+},
+{
+"key": "frisør",
+"text": "frisør"
+},
+{
+"key": "bonde",
+"text": "bonde"
+},
+{
+"key": "snekker",
+"text": "snekker"
+},
+{
+"key": "bilmekaniker",
+"text": "bilmekaniker"
+},
+{
+"key": "pilot",
+"text": "pilot"
+},
+{
+"key": "musiker",
+"text": "musiker"
+},
+{
+"key": "kunstner",
+"text": "kunstner"
+},
+{
+"key": "butikkmedarbeider",
+"text": "butikkmedarbeider"
+},
+{
+"key": "renholder",
+"text": "renholder"
+},
+{
+"key": "vaktmester",
+"text": "vaktmester"
+},
+{
+"key": "glad",
+"text": "glad"
+},
+{
+"key": "trist",
+"text": "trist"
+},
+{
+"key": "sint",
+"text": "sint"
+},
+{
+"key": "redd",
+"text": "redd"
+},
+{
+"key": "sliten",
+"text": "sliten"
+},
+{
+"key": "rolig",
+"text": "rolig"
+},
+{
+"key": "nervøs",
+"text": "nervøs"
+},
+{
+"key": "overrasket",
+"text": "overrasket"
+},
+{
+"key": "lei meg",
+"text": "lei meg"
+},
+{
+"key": "kjeder meg",
+"text": "kjeder meg"
+},
+{
+"key": "forvirret",
+"text": "forvirret"
+},
+{
+"key": "flau",
+"text": "flau"
+},
+{
+"key": "stolt",
+"text": "stolt"
+},
+{
+"key": "ensom",
+"text": "ensom"
+},
+{
+"key": "forelsket",
+"text": "forelsket"
+},
+{
+"key": "spent",
+"text": "spent"
+},
+{
+"key": "fornøyd",
+"text": "fornøyd"
+},
+{
+"key": "sjalu",
+"text": "sjalu"
+},
+{
+"key": "sulten",
+"text": "sulten"
+},
+{
+"key": "tørst",
+"text": "tørst"
+},
+{
+"key": "mett",
+"text": "mett"
+},
+{
+"key": "våken",
+"text": "våken"
+},
+{
+"key": "syk",
+"text": "syk"
+},
+{
+"key": "kvalm",
+"text": "kvalm"
+},
+{
+"key": "svimmel",
+"text": "svimmel"
+},
+{
+"key": "varm",
+"text": "varm"
+},
+{
+"key": "kald",
+"text": "kald"
+},
+{
+"key": "trygg",
+"text": "trygg"
+},
+{
+"key": "klem",
+"text": "klem"
+},
+{
+"key": "hode",
+"text": "hode"
+},
+{
+"key": "ansikt",
+"text": "ansikt"
+},
+{
+"key": "øye",
+"text": "øye"
+},
+{
+"key": "øre",
+"text": "øre"
+},
+{
+"key": "nese",
+"text": "nese"
+},
+{
+"key": "munn",
+"text": "munn"
+},
+{
+"key": "tunge",
+"text": "tunge"
+},
+{
+"key": "tann",
+"text": "tann"
+},
+{
+"key": "hals",
+"text": "hals"
+},
+{
+"key": "skulder",
+"text": "skulder"
+},
+{
+"key": "arm",
+"text": "arm"
+},
+{
+"key": "albue",
+"text": "albue"
+},
+{
+"key": "hånd",
+"text": "hånd"
+},
+{
+"key": "finger",
+"text": "finger"
+},
+{
+"key": "mage",
+"text": "mage"
+},
+{
+"key": "rygg",
+"text": "rygg"
+},
+{
+"key": "bryst",
+"text": "bryst"
+},
+{
+"key": "hofte",
+"text": "hofte"
+},
+{
+"key": "bein",
+"text": "bein"
+},
+{
+"key": "kne",
+"text": "kne"
+},
+{
+"key": "fot",
+"text": "fot"
+},
+{
+"key": "tå",
+"text": "tå"
+},
+{
+"key": "hud",
+"text": "hud"
+},
+{
+"key": "hjerte",
+"text": "hjerte"
+},
+{
+"key": "lunger",
+"text": "lunger"
+},
+{
+"key": "hjerne",
+"text": "hjerne"
+},
+{
+"key": "vondt i hodet",
+"text": "vondt i hodet"
+},
+{
+"key": "vondt i magen",
+"text": "vondt i magen"
+},
+{
+"key": "vondt i tannen",
+"text": "vondt i tannen"
+},
+{
+"key": "vondt i halsen",
+"text": "vondt i halsen"
+},
+{
+"key": "vondt i ryggen",
+"text": "vondt i ryggen"
+},
+{
+"key": "feber",
+"text": "feber"
+},
+{
+"key": "hoste",
+"text": "hoste"
+},
+{
+"key": "forkjølelse",
+"text": "forkjølelse"
+},
+{
+"key": "snørr",
+"text": "snørr"
+},
+{
+"key": "oppkast",
+"text": "oppkast"
+},
+{
+"key": "diaré",
+"text": "diaré"
+},
+{
+"key": "forstoppet",
+"text": "forstoppet"
+},
+{
+"key": "utslett",
+"text": "utslett"
+},
+{
+"key": "kløe",
+"text": "kløe"
+},
+{
+"key": "blør",
+"text": "blør"
+},
+{
+"key": "sår",
+"text": "sår"
+},
+{
+"key": "blåmerke",
+"text": "blåmerke"
+},
+{
+"key": "hovent",
+"text": "hovent"
+},
+{
+"key": "allergi",
+"text": "allergi"
+},
+{
+"key": "smerte",
+"text": "smerte"
+},
+{
+"key": "medisin",
+"text": "medisin"
+},
+{
+"key": "tablett",
+"text": "tablett"
+},
+{
+"key": "plaster",
+"text": "plaster"
+},
+{
+"key": "sprøyte",
+"text": "sprøyte"
+},
+{
+"key": "termometer",
+"text": "termometer"
+},
+{
+"key": "resept",
+"text": "resept"
+},
+{
+"key": "blodprøve",
+"text": "blodprøve"
+},
+{
+"key": "blodtrykk",
+"text": "blodtrykk"
+},
+{
+"key": "røntgen",
+"text": "røntgen"
+},
+{
+"key": "sykehus",
+"text": "sykehus"
+},
+{
+"key": "apotek",
+"text": "apotek"
+},
+{
+"key": "ambulanse",
+"text": "ambulanse"
+},
+{
+"key": "legekontor",
+"text": "legekontor"
+},
+{
+"key": "briller",
+"text": "briller"
+},
+{
+"key": "høreapparat",
+"text": "høreapparat"
+},
+{
+"key": "krykker",
+"text": "krykker"
+},
+{
+"key": "rullestol",
+"text": "rullestol"
+},
+{
+"key": "hvile",
+"text": "hvile"
+},
+{
+"key": "ligge",
+"text": "ligge"
+},
+{
+"key": "ta medisin",
+"text": "ta medisin"
+},
+{
+"key": "toalett",
+"text": "toalett"
+},
+{
+"key": "tisse",
+"text": "tisse"
+},
+{
+"key": "bæsje",
+"text": "bæsje"
+},
+{
+"key": "tørke",
+"text": "tørke"
+},
+{
+"key": "dusj",
+"text": "dusj"
+},
+{
+"key": "bade",
+"text": "bade"
+},
+{
+"key": "vaske hender",
+"text": "vaske hender"
+},
+{
+"key": "pusse tenner",
+"text": "pusse tenner"
+},
+{
+"key": "kamme håret",
+"text": "kamme håret"
+},
+{
+"key": "vaske ansikt",
+"text": "vaske ansikt"
+},
+{
+"key": "vaske hår",
+"text": "vaske hår"
+},
+{
+"key": "snyte nese",
+"text": "snyte nese"
+},
+{
+"key": "klippe negler",
+"text": "klippe negler"
+},
+{
+"key": "barbere",
+"text": "barbere"
+},
+{
+"key": "smøre",
+"text": "smøre"
+},
+{
+"key": "såpe",
+"text": "såpe"
+},
+{
+"key": "sjampo",
+"text": "sjampo"
+},
+{
+"key": "tannbørste",
+"text": "tannbørste"
+},
+{
+"key": "tannkrem",
+"text": "tannkrem"
+},
+{
+"key": "håndkle",
+"text": "håndkle"
+},
+{
+"key": "toalettpapir",
+"text": "toalettpapir"
+},
+{
+"key": "bleie",
+"text": "bleie"
+},
+{
+"key": "deodorant",
+"text": "deodorant"
+},
+{
+"key": "krem",
+"text": "krem"
+},
+{
+"key": "speil",
+"text": "speil"
+},
+{
+"key": "hei",
+"text": "hei"
+},
+{
+"key": "ha det",
+"text": "ha det"
+},
+{
+"key": "god morgen",
+"text": "god morgen"
+},
+{
+"key": "god natt",
+"text": "god natt"
+},
+{
+"key": "takk",
+"text": "takk"
+},
+{
+"key": "vær så snill",
+"text": "vær så snill"
+},
+{
+"key": "unnskyld",
+"text": "unnskyld"
+},
+{
+"key": "velkommen",
+"text": "velkommen"
+},
+{
+"key": "ja takk",
+"text": "ja takk"
+},
+{
+"key": "nei takk",
+"text": "nei takk"
+},
+{
+"key": "bra gjort",
+"text": "bra gjort"
+},
+{
+"key": "gratulerer",
+"text": "gratulerer"
+},
+{
+"key": "god tur",
+"text": "god tur"
+},
+{
+"key": "vi sees",
+"text": "vi sees"
+},
+{
+"key": "ok",
+"text": "ok"
+},
+{
+"key": "jeg synes",
+"text": "jeg synes"
+},
+{
+"key": "jeg vet ikke",
+"text": "jeg vet ikke"
+},
+{
+"key": "jeg forstår ikke",
+"text": "jeg forstår ikke"
+},
+{
+"key": "kanskje",
+"text": "kanskje"
+},
+{
+"key": "riktig",
+"text": "riktig"
+},
+{
+"key": "feil",
+"text": "feil"
+},
+{
+"key": "sikkert",
+"text": "sikkert"
+},
+{
+"key": "enig",
+"text": "enig"
+},
+{
+"key": "uenig",
+"text": "uenig"
+},
+{
+"key": "jeg liker",
+"text": "jeg liker"
+},
+{
+"key": "jeg liker ikke",
+"text": "jeg liker ikke"
+},
+{
+"key": "morsomt",
+"text": "morsomt"
+},
+{
+"key": "kjedelig",
+"text": "kjedelig"
+},
+{
+"key": "flott",
+"text": "flott"
+},
+{
+"key": "dumt",
+"text": "dumt"
+},
+{
+"key": "kan jeg få",
+"text": "Kan jeg få"
+},
+{
+"key": "kan du hjelpe meg med",
+"text": "Kan du hjelpe meg med"
+},
+{
+"key": "hvor er",
+"text": "Hvor er"
+},
+{
+"key": "hva er det",
+"text": "Hva er det"
+},
+{
+"key": "når skal vi",
+"text": "Når skal vi"
+},
+{
+"key": "hvem skal",
+"text": "Hvem skal"
+},
+{
+"key": "hvorfor må jeg",
+"text": "Hvorfor må jeg"
+},
+{
+"key": "jeg vil ha",
+"text": "Jeg vil ha"
+},
+{
+"key": "jeg vil ikke",
+"text": "Jeg vil ikke"
+},
+{
+"key": "jeg vil gå til",
+"text": "Jeg vil gå til"
+},
+{
+"key": "jeg har lyst til å",
+"text": "Jeg har lyst til å"
+},
+{
+"key": "jeg trenger",
+"text": "Jeg trenger"
+},
+{
+"key": "jeg er",
+"text": "Jeg er"
+},
+{
+"key": "jeg har",
+"text": "Jeg har"
+},
+{
+"key": "vi kan",
+"text": "Vi kan"
+},
+{
+"key": "skal vi",
+"text": "Skal vi"
+},
+{
+"key": "sove",
+"text": "sove"
+},
+{
+"key": "våkne",
+"text": "våkne"
+},
+{
+"key": "stå opp",
+"text": "stå opp"
+},
+{
+"key": "sitte",
+"text": "sitte"
+},
+{
+"key": "stå",
+"text": "stå"
+},
+{
+"key": "løpe",
+"text": "løpe"
+},
+{
+"key": "hoppe",
+"text": "hoppe"
+},
+{
+"key": "vaske",
+"text": "vaske"
+},
+{
+"key": "rydde",
+"text": "rydde"
+},
+{
+"key": "kle på",
+"text": "kle på"
+},
+{
+"key": "kle av",
+"text": "kle av"
+},
+{
+"key": "lage mat",
+"text": "lage mat"
+},
+{
+"key": "handle",
+"text": "handle"
+},
+{
+"key": "bake",
+"text": "bake"
+},
+{
+"key": "vente",
+"text": "vente"
+},
+{
+"key": "slappe av",
+"text": "slappe av"
+},
+{
+"key": "gå i seng",
+"text": "gå i seng"
+},
+{
+"key": "ta på",
+"text": "ta på"
+},
+{
+"key": "ta av",
+"text": "ta av"
+},
+{
+"key": "åpne",
+"text": "åpne"
+},
+{
+"key": "lukke",
+"text": "lukke"
+},
+{
+"key": "slå på",
+"text": "slå på"
+},
+{
+"key": "slå av",
+"text": "slå av"
+},
+{
+"key": "gi",
+"text": "gi"
+},
+{
+"key": "få",
+"text": "få"
+},
+{
+"key": "gjøre",
+"text": "gjøre"
+},
+{
+"key": "lage",
+"text": "lage"
+},
+{
+"key": "bygge",
+"text": "bygge"
+},
+{
+"key": "legge",
+"text": "legge"
+},
+{
+"key": "hente",
+"text": "hente"
+},
+{
+"key": "bringe",
+"text": "bringe"
+},
+{
+"key": "kaste",
+"text": "kaste"
+},
+{
+"key": "fange",
+"text": "fange"
+},
+{
+"key": "dra",
+"text": "dra"
+},
+{
+"key": "skyve",
+"text": "skyve"
+},
+{
+"key": "bære",
+"text": "bære"
+},
+{
+"key": "løfte",
+"text": "løfte"
+},
+{
+"key": "holde",
+"text": "holde"
+},
+{
+"key": "slippe",
+"text": "slippe"
+},
+{
+"key": "finne",
+"text": "finne"
+},
+{
+"key": "miste",
+"text": "miste"
+},
+{
+"key": "bruke",
+"text": "bruke"
+},
+{
+"key": "sette",
+"text": "sette"
+},
+{
+"key": "klippe",
+"text": "klippe"
+},
+{
+"key": "lime",
+"text": "lime"
+},
+{
+"key": "feste",
+"text": "feste"
+},
+{
+"key": "fylle",
+"text": "fylle"
+},
+{
+"key": "tømme",
+"text": "tømme"
+},
+{
+"key": "si",
+"text": "si"
+},
+{
+"key": "spørre",
+"text": "spørre"
+},
+{
+"key": "svare",
+"text": "svare"
+},
+{
+"key": "tenke",
+"text": "tenke"
+},
+{
+"key": "vite",
+"text": "vite"
+},
+{
+"key": "forstå",
+"text": "forstå"
+},
+{
+"key": "huske",
+"text": "huske"
+},
+{
+"key": "glemme",
+"text": "glemme"
+},
+{
+"key": "vise",
+"text": "vise"
+},
+{
+"key": "høre",
+"text": "høre"
+},
+{
+"key": "lytte",
+"text": "lytte"
+},
+{
+"key": "lese",
+"text": "lese"
+},
+{
+"key": "skrive",
+"text": "skrive"
+},
+{
+"key": "telle",
+"text": "telle"
+},
+{
+"key": "lære",
+"text": "lære"
+},
+{
+"key": "prøve",
+"text": "prøve"
+},
+{
+"key": "velge",
+"text": "velge"
+},
+{
+"key": "bestemme",
+"text": "bestemme"
+},
+{
+"key": "ønske",
+"text": "ønske"
+},
+{
+"key": "håpe",
+"text": "håpe"
+},
+{
+"key": "snakke",
+"text": "snakke"
+},
+{
+"key": "rope",
+"text": "rope"
+},
+{
+"key": "hviske",
+"text": "hviske"
+},
+{
+"key": "smile",
+"text": "smile"
+},
+{
+"key": "le",
+"text": "le"
+},
+{
+"key": "gråte",
+"text": "gråte"
+},
+{
+"key": "kjenne",
+"text": "kjenne"
+},
+{
+"key": "lukte",
+"text": "lukte"
+},
+{
+"key": "smake",
+"text": "smake"
+},
+{
+"key": "meg",
+"text": "meg"
+},
+{
+"key": "deg",
+"text": "deg"
+},
+{
+"key": "ham",
+"text": "ham"
+},
+{
+"key": "henne",
+"text": "henne"
+},
+{
+"key": "oss",
+"text": "oss"
+},
+{
+"key": "dere",
+"text": "dere"
+},
+{
+"key": "dem",
+"text": "dem"
+},
+{
+"key": "hun",
+"text": "hun"
+},
+{
+"key": "de",
+"text": "de"
+},
+{
+"key": "min",
+"text": "min"
+},
+{
+"key": "din",
+"text": "din"
+},
+{
+"key": "hans",
+"text": "hans"
+},
+{
+"key": "hennes",
+"text": "hennes"
+},
+{
+"key": "vår",
+"text": "vår"
+},
+{
+"key": "deres",
+"text": "deres"
+},
+{
+"key": "denne",
+"text": "denne"
+},
+{
+"key": "dette",
+"text": "dette"
+},
+{
+"key": "den",
+"text": "den"
+},
+{
+"key": "hvilken",
+"text": "hvilken"
+},
+{
+"key": "hvor mange",
+"text": "hvor mange"
+},
+{
+"key": "hvor mye",
+"text": "hvor mye"
+},
+{
+"key": "hva heter",
+"text": "hva heter"
+},
+{
+"key": "hvem er det",
+"text": "hvem er det"
+},
+{
+"key": "og",
+"text": "og"
+},
+{
+"key": "eller",
+"text": "eller"
+},
+{
+"key": "men",
+"text": "men"
+},
+{
+"key": "fordi",
+"text": "fordi"
+},
+{
+"key": "hvis",
+"text": "hvis"
+},
+{
+"key": "også",
+"text": "også"
+},
+{
+"key": "bare",
+"text": "bare"
+},
+{
+"key": "veldig",
+"text": "veldig"
+},
+{
+"key": "litt",
+"text": "litt"
+},
+{
+"key": "alltid",
+"text": "alltid"
+},
+{
+"key": "aldri",
+"text": "aldri"
+},
+{
+"key": "ofte",
+"text": "ofte"
+},
+{
+"key": "noen ganger",
+"text": "noen ganger"
+},
+{
+"key": "snart",
+"text": "snart"
+},
+{
+"key": "til",
+"text": "til"
+},
+{
+"key": "fra",
+"text": "fra"
+},
+{
+"key": "av",
+"text": "av"
+},
+{
+"key": "for",
+"text": "for"
+},
+{
+"key": "om",
+"text": "om"
+},
+{
+"key": "uten",
+"text": "uten"
+},
+{
+"key": "her",
+"text": "her"
+},
+{
+"key": "der",
+"text": "der"
+},
+{
+"key": "brød",
+"text": "brød"
+},
+{
+"key": "brødskive",
+"text": "brødskive"
+},
+{
+"key": "rundstykke",
+"text": "rundstykke"
+},
+{
+"key": "knekkebrød",
+"text": "knekkebrød"
+},
+{
+"key": "smør",
+"text": "smør"
+},
+{
+"key": "ost",
+"text": "ost"
+},
+{
+"key": "egg",
+"text": "egg"
+},
+{
+"key": "skinke",
+"text": "skinke"
+},
+{
+"key": "salami",
+"text": "salami"
+},
+{
+"key": "leverpostei",
+"text": "leverpostei"
+},
+{
+"key": "syltetøy",
+"text": "syltetøy"
+},
+{
+"key": "honning",
+"text": "honning"
+},
+{
+"key": "peanøttsmør",
+"text": "peanøttsmør"
+},
+{
+"key": "nugatti",
+"text": "nugatti"
+},
+{
+"key": "müsli",
+"text": "müsli"
+},
+{
+"key": "frokostblanding",
+"text": "frokostblanding"
+},
+{
+"key": "havregrøt",
+"text": "havregrøt"
+},
+{
+"key": "yoghurt",
+"text": "yoghurt"
+},
+{
+"key": "pannekaker",
+"text": "pannekaker"
+},
+{
+"key": "vafler",
+"text": "vafler"
+},
+{
+"key": "toast",
+"text": "toast"
+},
+{
+"key": "matpakke",
+"text": "matpakke"
+},
+{
+"key": "frokost",
+"text": "frokost"
+},
+{
+"key": "lunsj",
+"text": "lunsj"
+},
+{
+"key": "kaviar",
+"text": "kaviar"
+},
+{
+"key": "middag",
+"text": "middag"
+},
+{
+"key": "kjøtt",
+"text": "kjøtt"
+},
+{
+"key": "kjøttkaker",
+"text": "kjøttkaker"
+},
+{
+"key": "pølse",
+"text": "pølse"
+},
+{
+"key": "bacon",
+"text": "bacon"
+},
+{
+"key": "kylling",
+"text": "kylling"
+},
+{
+"key": "fisk",
+"text": "fisk"
+},
+{
+"key": "fiskepinner",
+"text": "fiskepinner"
+},
+{
+"key": "laks",
+"text": "laks"
+},
+{
+"key": "reker",
+"text": "reker"
+},
+{
+"key": "pasta",
+"text": "pasta"
+},
+{
+"key": "spaghetti",
+"text": "spaghetti"
+},
+{
+"key": "lasagne",
+"text": "lasagne"
+},
+{
+"key": "ris",
+"text": "ris"
+},
+{
+"key": "poteter",
+"text": "poteter"
+},
+{
+"key": "potetmos",
+"text": "potetmos"
+},
+{
+"key": "pommes frites",
+"text": "pommes frites"
+},
+{
+"key": "saus",
+"text": "saus"
+},
+{
+"key": "suppe",
+"text": "suppe"
+},
+{
+"key": "pizza",
+"text": "pizza"
+},
+{
+"key": "hamburger",
+"text": "hamburger"
+},
+{
+"key": "taco",
+"text": "taco"
+},
+{
+"key": "nudler",
+"text": "nudler"
+},
+{
+"key": "salat",
+"text": "salat"
+},
+{
+"key": "omelett",
+"text": "omelett"
+},
+{
+"key": "gryte",
+"text": "gryte"
+},
+{
+"key": "lapskaus",
+"text": "lapskaus"
+},
+{
+"key": "baked beans",
+"text": "baked beans"
+},
+{
+"key": "frukt",
+"text": "frukt"
+},
+{
+"key": "eple",
+"text": "eple"
+},
+{
+"key": "banan",
+"text": "banan"
+},
+{
+"key": "appelsin",
+"text": "appelsin"
+},
+{
+"key": "pære",
+"text": "pære"
+},
+{
+"key": "druer",
+"text": "druer"
+},
+{
+"key": "jordbær",
+"text": "jordbær"
+},
+{
+"key": "blåbær",
+"text": "blåbær"
+},
+{
+"key": "bringebær",
+"text": "bringebær"
+},
+{
+"key": "vannmelon",
+"text": "vannmelon"
+},
+{
+"key": "melon",
+"text": "melon"
+},
+{
+"key": "fersken",
+"text": "fersken"
+},
+{
+"key": "plomme",
+"text": "plomme"
+},
+{
+"key": "ananas",
+"text": "ananas"
+},
+{
+"key": "mango",
+"text": "mango"
+},
+{
+"key": "sitron",
+"text": "sitron"
+},
+{
+"key": "kiwi",
+"text": "kiwi"
+},
+{
+"key": "kirsebær",
+"text": "kirsebær"
+},
+{
+"key": "tørkede frukter",
+"text": "tørkede frukter"
+},
+{
+"key": "nøtter",
+"text": "nøtter"
+},
+{
+"key": "mandarin",
+"text": "mandarin"
+},
+{
+"key": "avokado",
+"text": "avokado"
+},
+{
+"key": "grønnsaker",
+"text": "grønnsaker"
+},
+{
+"key": "gulrot",
+"text": "gulrot"
+},
+{
+"key": "agurk",
+"text": "agurk"
+},
+{
+"key": "tomat",
+"text": "tomat"
+},
+{
+"key": "paprika",
+"text": "paprika"
+},
+{
+"key": "salathode",
+"text": "salathode"
+},
+{
+"key": "brokkoli",
+"text": "brokkoli"
+},
+{
+"key": "blomkål",
+"text": "blomkål"
+},
+{
+"key": "løk",
+"text": "løk"
+},
+{
+"key": "mais",
+"text": "mais"
+},
+{
+"key": "erter",
+"text": "erter"
+},
+{
+"key": "bønner",
+"text": "bønner"
+},
+{
+"key": "sopp",
+"text": "sopp"
+},
+{
+"key": "kål",
+"text": "kål"
+},
+{
+"key": "potet",
+"text": "potet"
+},
+{
+"key": "squash",
+"text": "squash"
+},
+{
+"key": "reddik",
+"text": "reddik"
+},
+{
+"key": "spinat",
+"text": "spinat"
+},
+{
+"key": "selleri",
+"text": "selleri"
+},
+{
+"key": "kake",
+"text": "kake"
+},
+{
+"key": "bolle",
+"text": "bolle"
+},
+{
+"key": "kjeks",
+"text": "kjeks"
+},
+{
+"key": "sjokolade",
+"text": "sjokolade"
+},
+{
+"key": "godteri",
+"text": "godteri"
+},
+{
+"key": "potetgull",
+"text": "potetgull"
+},
+{
+"key": "popcorn",
+"text": "popcorn"
+},
+{
+"key": "is",
+"text": "is"
+},
+{
+"key": "iskrem",
+"text": "iskrem"
+},
+{
+"key": "lakris",
+"text": "lakris"
+},
+{
+"key": "sjokoladekake",
+"text": "sjokoladekake"
+},
+{
+"key": "muffins",
+"text": "muffins"
+},
+{
+"key": "smågodt",
+"text": "smågodt"
+},
+{
+"key": "tyggegummi",
+"text": "tyggegummi"
+},
+{
+"key": "dessert",
+"text": "dessert"
+},
+{
+"key": "rosiner",
+"text": "rosiner"
+},
+{
+"key": "kveldsmat",
+"text": "kveldsmat"
+},
+{
+"key": "mellommåltid",
+"text": "mellommåltid"
+},
+{
+"key": "tallerken",
+"text": "tallerken"
+},
+{
+"key": "skål",
+"text": "skål"
+},
+{
+"key": "kniv",
+"text": "kniv"
+},
+{
+"key": "gaffel",
+"text": "gaffel"
+},
+{
+"key": "skje",
+"text": "skje"
+},
+{
+"key": "bestikk",
+"text": "bestikk"
+},
+{
+"key": "serviett",
+"text": "serviett"
+},
+{
+"key": "dekke bordet",
+"text": "dekke bordet"
+},
+{
+"key": "tygge",
+"text": "tygge"
+},
+{
+"key": "svelge",
+"text": "svelge"
+},
+{
+"key": "skjære",
+"text": "skjære"
+},
+{
+"key": "nok",
+"text": "nok"
+},
+{
+"key": "god",
+"text": "god"
+},
+{
+"key": "salt",
+"text": "salt"
+},
+{
+"key": "søt",
+"text": "søt"
+},
+{
+"key": "sur",
+"text": "sur"
+},
+{
+"key": "sterk",
+"text": "sterk"
+},
+{
+"key": "vann",
+"text": "vann"
+},
+{
+"key": "melk",
+"text": "melk"
+},
+{
+"key": "juice",
+"text": "juice"
+},
+{
+"key": "eplejuice",
+"text": "eplejuice"
+},
+{
+"key": "saft",
+"text": "saft"
+},
+{
+"key": "brus",
+"text": "brus"
+},
+{
+"key": "kaffe",
+"text": "kaffe"
+},
+{
+"key": "te",
+"text": "te"
+},
+{
+"key": "smoothie",
+"text": "smoothie"
+},
+{
+"key": "milkshake",
+"text": "milkshake"
+},
+{
+"key": "kullsyre",
+"text": "kullsyre"
+},
+{
+"key": "isbiter",
+"text": "isbiter"
+},
+{
+"key": "kopp",
+"text": "kopp"
+},
+{
+"key": "glass",
+"text": "glass"
+},
+{
+"key": "flaske",
+"text": "flaske"
+},
+{
+"key": "krus",
+"text": "krus"
+},
+{
+"key": "sugerør",
+"text": "sugerør"
+},
+{
+"key": "bukse",
+"text": "bukse"
+},
+{
+"key": "genser",
+"text": "genser"
+},
+{
+"key": "t-skjorte",
+"text": "t-skjorte"
+},
+{
+"key": "skjorte",
+"text": "skjorte"
+},
+{
+"key": "kjole",
+"text": "kjole"
+},
+{
+"key": "skjørt",
+"text": "skjørt"
+},
+{
+"key": "jakke",
+"text": "jakke"
+},
+{
+"key": "regnjakke",
+"text": "regnjakke"
+},
+{
+"key": "vinterjakke",
+"text": "vinterjakke"
+},
+{
+"key": "lue",
+"text": "lue"
+},
+{
+"key": "votter",
+"text": "votter"
+},
+{
+"key": "hansker",
+"text": "hansker"
+},
+{
+"key": "skjerf",
+"text": "skjerf"
+},
+{
+"key": "sko",
+"text": "sko"
+},
+{
+"key": "støvler",
+"text": "støvler"
+},
+{
+"key": "tøfler",
+"text": "tøfler"
+},
+{
+"key": "sokker",
+"text": "sokker"
+},
+{
+"key": "strømper",
+"text": "strømper"
+},
+{
+"key": "undertøy",
+"text": "undertøy"
+},
+{
+"key": "pyjamas",
+"text": "pyjamas"
+},
+{
+"key": "badetøy",
+"text": "badetøy"
+},
+{
+"key": "belte",
+"text": "belte"
+},
+{
+"key": "caps",
+"text": "caps"
+},
+{
+"key": "veske",
+"text": "veske"
+},
+{
+"key": "sekk",
+"text": "sekk"
+},
+{
+"key": "klokke",
+"text": "klokke"
+},
+{
+"key": "smykke",
+"text": "smykke"
+},
+{
+"key": "dress",
+"text": "dress"
+},
+{
+"key": "seng",
+"text": "seng"
+},
+{
+"key": "stol",
+"text": "stol"
+},
+{
+"key": "bord",
+"text": "bord"
+},
+{
+"key": "sofa",
+"text": "sofa"
+},
+{
+"key": "skap",
+"text": "skap"
+},
+{
+"key": "hylle",
+"text": "hylle"
+},
+{
+"key": "lampe",
+"text": "lampe"
+},
+{
+"key": "teppe",
+"text": "teppe"
+},
+{
+"key": "pute",
+"text": "pute"
+},
+{
+"key": "dyne",
+"text": "dyne"
+},
+{
+"key": "laken",
+"text": "laken"
+},
+{
+"key": "gardin",
+"text": "gardin"
+},
+{
+"key": "bilde",
+"text": "bilde"
+},
+{
+"key": "dør",
+"text": "dør"
+},
+{
+"key": "vindu",
+"text": "vindu"
+},
+{
+"key": "trapp",
+"text": "trapp"
+},
+{
+"key": "heis",
+"text": "heis"
+},
+{
+"key": "lys",
+"text": "lys"
+},
+{
+"key": "radio",
+"text": "radio"
+},
+{
+"key": "fjernkontroll",
+"text": "fjernkontroll"
+},
+{
+"key": "nøkkel",
+"text": "nøkkel"
+},
+{
+"key": "kjøleskap",
+"text": "kjøleskap"
+},
+{
+"key": "fryser",
+"text": "fryser"
+},
+{
+"key": "komfyr",
+"text": "komfyr"
+},
+{
+"key": "ovn",
+"text": "ovn"
+},
+{
+"key": "mikrobølgeovn",
+"text": "mikrobølgeovn"
+},
+{
+"key": "oppvaskmaskin",
+"text": "oppvaskmaskin"
+},
+{
+"key": "vask",
+"text": "vask"
+},
+{
+"key": "kjele",
+"text": "kjele"
+},
+{
+"key": "stekepanne",
+"text": "stekepanne"
+},
+{
+"key": "vannkoker",
+"text": "vannkoker"
+},
+{
+"key": "kaffetrakter",
+"text": "kaffetrakter"
+},
+{
+"key": "brødrister",
+"text": "brødrister"
+},
+{
+"key": "boks",
+"text": "boks"
+},
+{
+"key": "søppel",
+"text": "søppel"
+},
+{
+"key": "søppelspann",
+"text": "søppelspann"
+},
+{
+"key": "oppvask",
+"text": "oppvask"
+},
+{
+"key": "badekar",
+"text": "badekar"
+},
+{
+"key": "vaskemaskin",
+"text": "vaskemaskin"
+},
+{
+"key": "tørketrommel",
+"text": "tørketrommel"
+},
+{
+"key": "vaskepulver",
+"text": "vaskepulver"
+},
+{
+"key": "støvsuger",
+"text": "støvsuger"
+},
+{
+"key": "kost",
+"text": "kost"
+},
+{
+"key": "mopp",
+"text": "mopp"
+},
+{
+"key": "spann",
+"text": "spann"
+},
+{
+"key": "klesvask",
+"text": "klesvask"
+},
+{
+"key": "skittentøy",
+"text": "skittentøy"
+},
+{
+"key": "strykejern",
+"text": "strykejern"
+},
+{
+"key": "rent",
+"text": "rent"
+},
+{
+"key": "skittent",
+"text": "skittent"
+},
+{
+"key": "støvsuge",
+"text": "støvsuge"
+},
+{
+"key": "hjem",
+"text": "hjem"
+},
+{
+"key": "rommet mitt",
+"text": "rommet mitt"
+},
+{
+"key": "stue",
+"text": "stue"
+},
+{
+"key": "kjøkken",
+"text": "kjøkken"
+},
+{
+"key": "bad",
+"text": "bad"
+},
+{
+"key": "gang",
+"text": "gang"
+},
+{
+"key": "hage",
+"text": "hage"
+},
+{
+"key": "balkong",
+"text": "balkong"
+},
+{
+"key": "kjeller",
+"text": "kjeller"
+},
+{
+"key": "garasje",
+"text": "garasje"
+},
+{
+"key": "spisestue",
+"text": "spisestue"
+},
+{
+"key": "ute",
+"text": "ute"
+},
+{
+"key": "inne",
+"text": "inne"
+},
+{
+"key": "avlastning",
+"text": "avlastning"
+},
+{
+"key": "bofellesskap",
+"text": "bofellesskap"
+},
+{
+"key": "butikk",
+"text": "butikk"
+},
+{
+"key": "kafé",
+"text": "kafé"
+},
+{
+"key": "restaurant",
+"text": "restaurant"
+},
+{
+"key": "bibliotek",
+"text": "bibliotek"
+},
+{
+"key": "kino",
+"text": "kino"
+},
+{
+"key": "svømmehall",
+"text": "svømmehall"
+},
+{
+"key": "park",
+"text": "park"
+},
+{
+"key": "lekeplass",
+"text": "lekeplass"
+},
+{
+"key": "kirke",
+"text": "kirke"
+},
+{
+"key": "bank",
+"text": "bank"
+},
+{
+"key": "postkontor",
+"text": "postkontor"
+},
+{
+"key": "busstopp",
+"text": "busstopp"
+},
+{
+"key": "stasjon",
+"text": "stasjon"
+},
+{
+"key": "flyplass",
+"text": "flyplass"
+},
+{
+"key": "museum",
+"text": "museum"
+},
+{
+"key": "teater",
+"text": "teater"
+},
+{
+"key": "torget",
+"text": "torget"
+},
+{
+"key": "hotell",
+"text": "hotell"
+},
+{
+"key": "gate",
+"text": "gate"
+},
+{
+"key": "kjøpesenter",
+"text": "kjøpesenter"
+},
+{
+"key": "bensinstasjon",
+"text": "bensinstasjon"
+},
+{
+"key": "hytte",
+"text": "hytte"
+},
+{
+"key": "telt",
+"text": "telt"
+},
+{
+"key": "strand",
+"text": "strand"
+},
+{
+"key": "fjell",
+"text": "fjell"
+},
+{
+"key": "skog",
+"text": "skog"
+},
+{
+"key": "innsjø",
+"text": "innsjø"
+},
+{
+"key": "elv",
+"text": "elv"
+},
+{
+"key": "hav",
+"text": "hav"
+},
+{
+"key": "gård",
+"text": "gård"
+},
+{
+"key": "camping",
+"text": "camping"
+},
+{
+"key": "sti",
+"text": "sti"
+},
+{
+"key": "bål",
+"text": "bål"
+},
+{
+"key": "grillplass",
+"text": "grillplass"
+},
+{
+"key": "utsikt",
+"text": "utsikt"
+},
+{
+"key": "fyrtårn",
+"text": "fyrtårn"
+},
+{
+"key": "fiske",
+"text": "fiske"
+},
+{
+"key": "reise",
+"text": "reise"
+},
+{
+"key": "koffert",
+"text": "koffert"
+},
+{
+"key": "pass",
+"text": "pass"
+},
+{
+"key": "billett",
+"text": "billett"
+},
+{
+"key": "kart",
+"text": "kart"
+},
+{
+"key": "bil",
+"text": "bil"
+},
+{
+"key": "buss",
+"text": "buss"
+},
+{
+"key": "tog",
+"text": "tog"
+},
+{
+"key": "trikk",
+"text": "trikk"
+},
+{
+"key": "t-bane",
+"text": "t-bane"
+},
+{
+"key": "sykkel",
+"text": "sykkel"
+},
+{
+"key": "moped",
+"text": "moped"
+},
+{
+"key": "motorsykkel",
+"text": "motorsykkel"
+},
+{
+"key": "fly",
+"text": "fly"
+},
+{
+"key": "helikopter",
+"text": "helikopter"
+},
+{
+"key": "båt",
+"text": "båt"
+},
+{
+"key": "ferge",
+"text": "ferge"
+},
+{
+"key": "skip",
+"text": "skip"
+},
+{
+"key": "drosje",
+"text": "drosje"
+},
+{
+"key": "lastebil",
+"text": "lastebil"
+},
+{
+"key": "traktor",
+"text": "traktor"
+},
+{
+"key": "kjøre",
+"text": "kjøre"
+},
+{
+"key": "sykle",
+"text": "sykle"
+},
+{
+"key": "sette seg",
+"text": "sette seg"
+},
+{
+"key": "sikkerhetsbelte",
+"text": "sikkerhetsbelte"
+},
+{
+"key": "holdeplass",
+"text": "holdeplass"
+},
+{
+"key": "vei",
+"text": "vei"
+},
+{
+"key": "bro",
+"text": "bro"
+},
+{
+"key": "parkering",
+"text": "parkering"
+},
+{
+"key": "skole",
+"text": "skole"
+},
+{
+"key": "barnehage",
+"text": "barnehage"
+},
+{
+"key": "klasse",
+"text": "klasse"
+},
+{
+"key": "lekser",
+"text": "lekser"
+},
+{
+"key": "pult",
+"text": "pult"
+},
+{
+"key": "penn",
+"text": "penn"
+},
+{
+"key": "blyant",
+"text": "blyant"
+},
+{
+"key": "viskelær",
+"text": "viskelær"
+},
+{
+"key": "saks",
+"text": "saks"
+},
+{
+"key": "lim",
+"text": "lim"
+},
+{
+"key": "tavle",
+"text": "tavle"
+},
+{
+"key": "bok",
+"text": "bok"
+},
+{
+"key": "skrivebok",
+"text": "skrivebok"
+},
+{
+"key": "matte",
+"text": "matte"
+},
+{
+"key": "gym",
+"text": "gym"
+},
+{
+"key": "musikktime",
+"text": "musikktime"
+},
+{
+"key": "friminutt",
+"text": "friminutt"
+},
+{
+"key": "samling",
+"text": "samling"
+},
+{
+"key": "sfo",
+"text": "sfo"
+},
+{
+"key": "jobb",
+"text": "jobb"
+},
+{
+"key": "kontor",
+"text": "kontor"
+},
+{
+"key": "møte",
+"text": "møte"
+},
+{
+"key": "pause",
+"text": "pause"
+},
+{
+"key": "kollega",
+"text": "kollega"
+},
+{
+"key": "dagsenter",
+"text": "dagsenter"
+},
+{
+"key": "verksted",
+"text": "verksted"
+},
+{
+"key": "verktøy",
+"text": "verktøy"
+},
+{
+"key": "hammer",
+"text": "hammer"
+},
+{
+"key": "skrutrekker",
+"text": "skrutrekker"
+},
+{
+"key": "datamaskin",
+"text": "datamaskin"
+},
+{
+"key": "telefon",
+"text": "telefon"
+},
+{
+"key": "e-post",
+"text": "e-post"
+},
+{
+"key": "lønn",
+"text": "lønn"
+},
+{
+"key": "arbeidsklær",
+"text": "arbeidsklær"
+},
+{
+"key": "hjelm",
+"text": "hjelm"
+},
+{
+"key": "spille",
+"text": "spille"
+},
+{
+"key": "brettspill",
+"text": "brettspill"
+},
+{
+"key": "kortspill",
+"text": "kortspill"
+},
+{
+"key": "puslespill",
+"text": "puslespill"
+},
+{
+"key": "klosser",
+"text": "klosser"
+},
+{
+"key": "bamse",
+"text": "bamse"
+},
+{
+"key": "leker",
+"text": "leker"
+},
+{
+"key": "ball",
+"text": "ball"
+},
+{
+"key": "bobler",
+"text": "bobler"
+},
+{
+"key": "trampoline",
+"text": "trampoline"
+},
+{
+"key": "sklie",
+"text": "sklie"
+},
+{
+"key": "gjemsel",
+"text": "gjemsel"
+},
+{
+"key": "terning",
+"text": "terning"
+},
+{
+"key": "lego",
+"text": "lego"
+},
+{
+"key": "leire",
+"text": "leire"
+},
+{
+"key": "se på fugler",
+"text": "se på fugler"
+},
+{
+"key": "hagearbeid",
+"text": "hagearbeid"
+},
+{
+"key": "besøke",
+"text": "besøke"
+},
+{
+"key": "pakke sekken",
+"text": "pakke sekken"
+},
+{
+"key": "musikk",
+"text": "musikk"
+},
+{
+"key": "synge",
+"text": "synge"
+},
+{
+"key": "danse",
+"text": "danse"
+},
+{
+"key": "trommer",
+"text": "trommer"
+},
+{
+"key": "gitar",
+"text": "gitar"
+},
+{
+"key": "piano",
+"text": "piano"
+},
+{
+"key": "fele",
+"text": "fele"
+},
+{
+"key": "konsert",
+"text": "konsert"
+},
+{
+"key": "tegne",
+"text": "tegne"
+},
+{
+"key": "male",
+"text": "male"
+},
+{
+"key": "farge",
+"text": "farge"
+},
+{
+"key": "perle",
+"text": "perle"
+},
+{
+"key": "strikke",
+"text": "strikke"
+},
+{
+"key": "gå tur",
+"text": "gå tur"
+},
+{
+"key": "svømme",
+"text": "svømme"
+},
+{
+"key": "jogge",
+"text": "jogge"
+},
+{
+"key": "trene",
+"text": "trene"
+},
+{
+"key": "fotball",
+"text": "fotball"
+},
+{
+"key": "ski",
+"text": "ski"
+},
+{
+"key": "skøyter",
+"text": "skøyter"
+},
+{
+"key": "aking",
+"text": "aking"
+},
+{
+"key": "klatre",
+"text": "klatre"
+},
+{
+"key": "ri",
+"text": "ri"
+},
+{
+"key": "bowling",
+"text": "bowling"
+},
+{
+"key": "basketball",
+"text": "basketball"
+},
+{
+"key": "tennis",
+"text": "tennis"
+},
+{
+"key": "yoga",
+"text": "yoga"
+},
+{
+"key": "turutstyr",
+"text": "turutstyr"
+},
+{
+"key": "tv",
+"text": "tv"
+},
+{
+"key": "film",
+"text": "film"
+},
+{
+"key": "nettbrett",
+"text": "nettbrett"
+},
+{
+"key": "mobil",
+"text": "mobil"
+},
+{
+"key": "videospill",
+"text": "videospill"
+},
+{
+"key": "musikkspiller",
+"text": "musikkspiller"
+},
+{
+"key": "bilder",
+"text": "bilder"
+},
+{
+"key": "ta bilde",
+"text": "ta bilde"
+},
+{
+"key": "ringe",
+"text": "ringe"
+},
+{
+"key": "sende melding",
+"text": "sende melding"
+},
+{
+"key": "hodetelefoner",
+"text": "hodetelefoner"
+},
+{
+"key": "lade",
+"text": "lade"
+},
+{
+"key": "skru opp",
+"text": "skru opp"
+},
+{
+"key": "skru ned",
+"text": "skru ned"
+},
+{
+"key": "internett",
+"text": "internett"
+},
+{
+"key": "hund",
+"text": "hund"
+},
+{
+"key": "katt",
+"text": "katt"
+},
+{
+"key": "kanin",
+"text": "kanin"
+},
+{
+"key": "hamster",
+"text": "hamster"
+},
+{
+"key": "marsvin",
+"text": "marsvin"
+},
+{
+"key": "hest",
+"text": "hest"
+},
+{
+"key": "ku",
+"text": "ku"
+},
+{
+"key": "gris",
+"text": "gris"
+},
+{
+"key": "sau",
+"text": "sau"
+},
+{
+"key": "geit",
+"text": "geit"
+},
+{
+"key": "høne",
+"text": "høne"
+},
+{
+"key": "and",
+"text": "and"
+},
+{
+"key": "esel",
+"text": "esel"
+},
+{
+"key": "fugl",
+"text": "fugl"
+},
+{
+"key": "dyr",
+"text": "dyr"
+},
+{
+"key": "ulv",
+"text": "ulv"
+},
+{
+"key": "bjørn",
+"text": "bjørn"
+},
+{
+"key": "rev",
+"text": "rev"
+},
+{
+"key": "elg",
+"text": "elg"
+},
+{
+"key": "hjort",
+"text": "hjort"
+},
+{
+"key": "ekorn",
+"text": "ekorn"
+},
+{
+"key": "mus",
+"text": "mus"
+},
+{
+"key": "hare",
+"text": "hare"
+},
+{
+"key": "ugle",
+"text": "ugle"
+},
+{
+"key": "ørn",
+"text": "ørn"
+},
+{
+"key": "sel",
+"text": "sel"
+},
+{
+"key": "hval",
+"text": "hval"
+},
+{
+"key": "delfin",
+"text": "delfin"
+},
+{
+"key": "hai",
+"text": "hai"
+},
+{
+"key": "elefant",
+"text": "elefant"
+},
+{
+"key": "løve",
+"text": "løve"
+},
+{
+"key": "tiger",
+"text": "tiger"
+},
+{
+"key": "sjiraff",
+"text": "sjiraff"
+},
+{
+"key": "ape",
+"text": "ape"
+},
+{
+"key": "sebra",
+"text": "sebra"
+},
+{
+"key": "krokodille",
+"text": "krokodille"
+},
+{
+"key": "isbjørn",
+"text": "isbjørn"
+},
+{
+"key": "pingvin",
+"text": "pingvin"
+},
+{
+"key": "bie",
+"text": "bie"
+},
+{
+"key": "sommerfugl",
+"text": "sommerfugl"
+},
+{
+"key": "maur",
+"text": "maur"
+},
+{
+"key": "edderkopp",
+"text": "edderkopp"
+},
+{
+"key": "mygg",
+"text": "mygg"
+},
+{
+"key": "veps",
+"text": "veps"
+},
+{
+"key": "flue",
+"text": "flue"
+},
+{
+"key": "snegle",
+"text": "snegle"
+},
+{
+"key": "orm",
+"text": "orm"
+},
+{
+"key": "marihøne",
+"text": "marihøne"
+},
+{
+"key": "sol",
+"text": "sol"
+},
+{
+"key": "regn",
+"text": "regn"
+},
+{
+"key": "snø",
+"text": "snø"
+},
+{
+"key": "vind",
+"text": "vind"
+},
+{
+"key": "sky",
+"text": "sky"
+},
+{
+"key": "tåke",
+"text": "tåke"
+},
+{
+"key": "torden",
+"text": "torden"
+},
+{
+"key": "lyn",
+"text": "lyn"
+},
+{
+"key": "regnbue",
+"text": "regnbue"
+},
+{
+"key": "storm",
+"text": "storm"
+},
+{
+"key": "himmel",
+"text": "himmel"
+},
+{
+"key": "måne",
+"text": "måne"
+},
+{
+"key": "stjerne",
+"text": "stjerne"
+},
+{
+"key": "glatt",
+"text": "glatt"
+},
+{
+"key": "varmt",
+"text": "varmt"
+},
+{
+"key": "kaldt",
+"text": "kaldt"
+},
+{
+"key": "trær",
+"text": "trær"
+},
+{
+"key": "blomst",
+"text": "blomst"
+},
+{
+"key": "rose",
+"text": "rose"
+},
+{
+"key": "gress",
+"text": "gress"
+},
+{
+"key": "blad",
+"text": "blad"
+},
+{
+"key": "busk",
+"text": "busk"
+},
+{
+"key": "stein",
+"text": "stein"
+},
+{
+"key": "sand",
+"text": "sand"
+},
+{
+"key": "jord",
+"text": "jord"
+},
+{
+"key": "bær",
+"text": "bær"
+},
+{
+"key": "kongle",
+"text": "kongle"
+},
+{
+"key": "plante",
+"text": "plante"
+},
+{
+"key": "frø",
+"text": "frø"
+},
+{
+"key": "i dag",
+"text": "i dag"
+},
+{
+"key": "i morgen",
+"text": "i morgen"
+},
+{
+"key": "i går",
+"text": "i går"
+},
+{
+"key": "morgen",
+"text": "morgen"
+},
+{
+"key": "formiddag",
+"text": "formiddag"
+},
+{
+"key": "ettermiddag",
+"text": "ettermiddag"
+},
+{
+"key": "kveld",
+"text": "kveld"
+},
+{
+"key": "natt",
+"text": "natt"
+},
+{
+"key": "dag",
+"text": "dag"
+},
+{
+"key": "uke",
+"text": "uke"
+},
+{
+"key": "helg",
+"text": "helg"
+},
+{
+"key": "mandag",
+"text": "mandag"
+},
+{
+"key": "tirsdag",
+"text": "tirsdag"
+},
+{
+"key": "onsdag",
+"text": "onsdag"
+},
+{
+"key": "torsdag",
+"text": "torsdag"
+},
+{
+"key": "fredag",
+"text": "fredag"
+},
+{
+"key": "lørdag",
+"text": "lørdag"
+},
+{
+"key": "søndag",
+"text": "søndag"
+},
+{
+"key": "neste uke",
+"text": "neste uke"
+},
+{
+"key": "forrige uke",
+"text": "forrige uke"
+},
+{
+"key": "time",
+"text": "time"
+},
+{
+"key": "minutt",
+"text": "minutt"
+},
+{
+"key": "sekund",
+"text": "sekund"
+},
+{
+"key": "tidlig",
+"text": "tidlig"
+},
+{
+"key": "sent",
+"text": "sent"
+},
+{
+"key": "etter",
+"text": "etter"
+},
+{
+"key": "kalender",
+"text": "kalender"
+},
+{
+"key": "fødselsdag",
+"text": "fødselsdag"
+},
+{
+"key": "sommer",
+"text": "sommer"
+},
+{
+"key": "høst",
+"text": "høst"
+},
+{
+"key": "vinter",
+"text": "vinter"
+},
+{
+"key": "januar",
+"text": "januar"
+},
+{
+"key": "februar",
+"text": "februar"
+},
+{
+"key": "mars",
+"text": "mars"
+},
+{
+"key": "april",
+"text": "april"
+},
+{
+"key": "mai",
+"text": "mai"
+},
+{
+"key": "juni",
+"text": "juni"
+},
+{
+"key": "juli",
+"text": "juli"
+},
+{
+"key": "august",
+"text": "august"
+},
+{
+"key": "september",
+"text": "september"
+},
+{
+"key": "oktober",
+"text": "oktober"
+},
+{
+"key": "november",
+"text": "november"
+},
+{
+"key": "desember",
+"text": "desember"
+},
+{
+"key": "måned",
+"text": "måned"
+},
+{
+"key": "år",
+"text": "år"
+},
+{
+"key": "null",
+"text": "null"
+},
+{
+"key": "en",
+"text": "en"
+},
+{
+"key": "to",
+"text": "to"
+},
+{
+"key": "tre",
+"text": "tre"
+},
+{
+"key": "fire",
+"text": "fire"
+},
+{
+"key": "fem",
+"text": "fem"
+},
+{
+"key": "seks",
+"text": "seks"
+},
+{
+"key": "sju",
+"text": "sju"
+},
+{
+"key": "åtte",
+"text": "åtte"
+},
+{
+"key": "ni",
+"text": "ni"
+},
+{
+"key": "ti",
+"text": "ti"
+},
+{
+"key": "elleve",
+"text": "elleve"
+},
+{
+"key": "tolv",
+"text": "tolv"
+},
+{
+"key": "tjue",
+"text": "tjue"
+},
+{
+"key": "femti",
+"text": "femti"
+},
+{
+"key": "hundre",
+"text": "hundre"
+},
+{
+"key": "halv",
+"text": "halv"
+},
+{
+"key": "rød",
+"text": "rød"
+},
+{
+"key": "blå",
+"text": "blå"
+},
+{
+"key": "gul",
+"text": "gul"
+},
+{
+"key": "grønn",
+"text": "grønn"
+},
+{
+"key": "svart",
+"text": "svart"
+},
+{
+"key": "hvit",
+"text": "hvit"
+},
+{
+"key": "brun",
+"text": "brun"
+},
+{
+"key": "rosa",
+"text": "rosa"
+},
+{
+"key": "lilla",
+"text": "lilla"
+},
+{
+"key": "oransje",
+"text": "oransje"
+},
+{
+"key": "grå",
+"text": "grå"
+},
+{
+"key": "gull",
+"text": "gull"
+},
+{
+"key": "sølv",
+"text": "sølv"
+},
+{
+"key": "lyseblå",
+"text": "lyseblå"
+},
+{
+"key": "mørkeblå",
+"text": "mørkeblå"
+},
+{
+"key": "sirkel",
+"text": "sirkel"
+},
+{
+"key": "firkant",
+"text": "firkant"
+},
+{
+"key": "trekant",
+"text": "trekant"
+},
+{
+"key": "rektangel",
+"text": "rektangel"
+},
+{
+"key": "oval",
+"text": "oval"
+},
+{
+"key": "strek",
+"text": "strek"
+},
+{
+"key": "bursdag",
+"text": "bursdag"
+},
+{
+"key": "gave",
+"text": "gave"
+},
+{
+"key": "ballong",
+"text": "ballong"
+},
+{
+"key": "fest",
+"text": "fest"
+},
+{
+"key": "invitasjon",
+"text": "invitasjon"
+},
+{
+"key": "jul",
+"text": "jul"
+},
+{
+"key": "juletre",
+"text": "juletre"
+},
+{
+"key": "julenisse",
+"text": "julenisse"
+},
+{
+"key": "pepperkaker",
+"text": "pepperkaker"
+},
+{
+"key": "påske",
+"text": "påske"
+},
+{
+"key": "påskeegg",
+"text": "påskeegg"
+},
+{
+"key": "syttende mai",
+"text": "syttende mai"
+},
+{
+"key": "flagg",
+"text": "flagg"
+},
+{
+"key": "nyttår",
+"text": "nyttår"
+},
+{
+"key": "fyrverkeri",
+"text": "fyrverkeri"
+},
+{
+"key": "bryllup",
+"text": "bryllup"
+},
+{
+"key": "feire",
+"text": "feire"
+},
+{
+"key": "gratulere",
+"text": "gratulere"
+},
+{
+"key": "lang",
+"text": "lang"
+},
+{
+"key": "kort",
+"text": "kort"
+},
+{
+"key": "høy",
+"text": "høy"
+},
+{
+"key": "lav",
+"text": "lav"
+},
+{
+"key": "tung",
+"text": "tung"
+},
+{
+"key": "lett",
+"text": "lett"
+},
+{
+"key": "bred",
+"text": "bred"
+},
+{
+"key": "smal",
+"text": "smal"
+},
+{
+"key": "tykk",
+"text": "tykk"
+},
+{
+"key": "tynn",
+"text": "tynn"
+},
+{
+"key": "mye",
+"text": "mye"
+},
+{
+"key": "lite",
+"text": "lite"
+},
+{
+"key": "mange",
+"text": "mange"
+},
+{
+"key": "full",
+"text": "full"
+},
+{
+"key": "tom",
+"text": "tom"
+},
+{
+"key": "flere",
+"text": "flere"
+},
+{
+"key": "fin",
+"text": "fin"
+},
+{
+"key": "pen",
+"text": "pen"
+},
+{
+"key": "stygg",
+"text": "stygg"
+},
+{
+"key": "ny",
+"text": "ny"
+},
+{
+"key": "gammel",
+"text": "gammel"
+},
+{
+"key": "ung",
+"text": "ung"
+},
+{
+"key": "ren",
+"text": "ren"
+},
+{
+"key": "skitten",
+"text": "skitten"
+},
+{
+"key": "våt",
+"text": "våt"
+},
+{
+"key": "tørr",
+"text": "tørr"
+},
+{
+"key": "hard",
+"text": "hard"
+},
+{
+"key": "myk",
+"text": "myk"
+},
+{
+"key": "vanskelig",
+"text": "vanskelig"
+},
+{
+"key": "farlig",
+"text": "farlig"
+},
+{
+"key": "viktig",
+"text": "viktig"
+},
+{
+"key": "rar",
+"text": "rar"
+},
+{
+"key": "gøy",
+"text": "gøy"
+},
+{
+"key": "høyt",
+"text": "høyt"
+},
+{
+"key": "stille",
+"text": "stille"
+},
+{
+"key": "bråk",
+"text": "bråk"
+},
+{
+"key": "mørk",
+"text": "mørk"
+},
+{
+"key": "rask",
+"text": "rask"
+},
+{
+"key": "sakte",
+"text": "sakte"
+},
+{
+"key": "lukt",
+"text": "lukt"
+},
+{
+"key": "ru",
+"text": "ru"
+},
+{
+"key": "opp",
+"text": "opp"
+},
+{
+"key": "ned",
+"text": "ned"
+},
+{
+"key": "inn",
+"text": "inn"
+},
+{
+"key": "ut",
+"text": "ut"
+},
+{
+"key": "over",
+"text": "over"
+},
+{
+"key": "under",
+"text": "under"
+},
+{
+"key": "foran",
+"text": "foran"
+},
+{
+"key": "bak",
+"text": "bak"
+},
+{
+"key": "ved siden av",
+"text": "ved siden av"
+},
+{
+"key": "mellom",
+"text": "mellom"
+},
+{
+"key": "oppå",
+"text": "oppå"
+},
+{
+"key": "nær",
+"text": "nær"
+},
+{
+"key": "borte",
+"text": "borte"
+},
+{
+"key": "frem",
+"text": "frem"
+},
+{
+"key": "tilbake",
+"text": "tilbake"
+},
+{
+"key": "venstre",
+"text": "venstre"
+},
+{
+"key": "høyre",
+"text": "høyre"
+},
+{
+"key": "rundt",
+"text": "rundt"
+},
+{
+"key": "jeg trenger hjelp",
+"text": "Jeg trenger hjelp"
+},
+{
+"key": "jeg er ferdig",
+"text": "Jeg er ferdig"
+},
+{
+"key": "vent litt",
+"text": "Vent litt"
+},
+{
+"key": "si det igjen",
+"text": "Si det igjen"
+},
+{
+"key": "jeg vil hjem",
+"text": "Jeg vil hjem"
+},
+{
+"key": "jeg må på do",
+"text": "Jeg må på do"
+},
+{
+"key": "jeg har vondt",
+"text": "Jeg har vondt"
+},
+{
+"key": "jeg vil ha mer",
+"text": "Jeg vil ha mer"
+},
+{
+"key": "jeg er sulten",
+"text": "Jeg er sulten"
+},
+{
+"key": "jeg er tørst",
+"text": "Jeg er tørst"
+},
+{
+"key": "jeg vil snakke med",
+"text": "Jeg vil snakke med"
+},
+{
+"key": "jeg har vondt i",
+"text": "Jeg har vondt i"
+},
+{
+"key": "jeg vil ha på",
+"text": "Jeg vil ha på"
+},
+{
+"key": "jeg vil til",
+"text": "Jeg vil til"
+},
+{
+"key": "jeg vil med",
+"text": "Jeg vil med"
+},
+{
+"key": "jeg skal på",
+"text": "Jeg skal på"
+},
+{
+"key": "jeg vil",
+"text": "Jeg vil"
+},
+{
+"key": "jeg ser",
+"text": "Jeg ser"
+},
+{
+"key": "jeg gleder meg til",
+"text": "Jeg gleder meg til"
+},
+{
+"key": "det er",
+"text": "Det er"
+},
+{
+"key": "hjelp! kan noen komme",
+"text": "Hjelp! Kan noen komme?"
+}
+]

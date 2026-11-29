@@ -158,10 +158,10 @@ const coverHtml = `<!doctype html><html lang="nb"><head><meta charset="utf-8">${
 .bar{display:flex;height:7mm}.bar i{flex:1}
 .top{flex:1;background:var(--navy);color:#fff;padding:20mm 15mm 16mm;display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:9pt;font-size:12pt;font-weight:600}
-.brand img{width:22pt;height:22pt;border-radius:5pt}
+.brand img{width:34pt;height:34pt;border-radius:8pt}
 h1{font-family:'Fraunces',serif;font-weight:700;font-size:27pt;line-height:1.2;margin:52mm 0 12pt;max-width:160mm;text-wrap:balance}
 .sub{font-size:11pt;opacity:.92}
-.tag{margin-top:auto;font-family:'Fraunces',serif;font-style:italic;font-size:18pt}
+.tag{margin:auto 0 0}.tag blockquote{margin:0;font-family:'Fraunces',serif;font-style:italic;font-size:20pt;line-height:1.3}.tag figcaption{margin-top:8pt;font-size:11pt;letter-spacing:.02em;opacity:.85}.tag figcaption::before{content:'– '}
 .bottom{background:#fbfaf7;padding:11mm 15mm 13mm;display:flex;gap:14pt;align-items:center}
 .bottom .qr{width:70pt;height:70pt}
 .bottom b{display:block;font-size:10.5pt;margin-bottom:3pt}
@@ -170,7 +170,7 @@ h1{font-family:'Fraunces',serif;font-weight:700;font-size:27pt;line-height:1.2;m
 </style></head><body><div class="cover"><div class="bar">${ACCENTS.slice(0, 2).concat(['#2e9d4f', '#f08a24', '#2f7fd8']).map((c) => `<i style="background:${c}"></i>`).join('')}</div>
 <div class="top"><div class="brand"><img src="${icon}" alt="">EgenStemme</div>
 <h1>Sammenligning av de etablerte talemaskinproduktene i Norge – og hvordan det nye produktet EgenStemme.no løser det – gratis</h1><div class="sub">Gratis rapport · november 2026</div>
-<div class="tag">Det burde være gratis å snakke.</div></div>
+<figure class="tag"><blockquote>«Det burde være gratis å snakke.»</blockquote><figcaption>Remi Marents</figcaption></figure></div>
 <div class="bottom"><div class="qr">${qrSvg(APP_URL, '#14202e', '#fbfaf7')}</div><div><b>Prøv EgenStemme når som helst</b><span>Skann koden, eller åpne</span><br><a href="${APP_URL}">${APP_URL}</a></div></div></div></body></html>`;
 
 const hdr = `<div style="width:100%;font-family:'Source Sans 3',Helvetica,sans-serif;font-size:7.6pt;color:#5b6878;padding:0 18mm;display:flex;justify-content:space-between;margin-top:7mm"><span style="font-weight:600;letter-spacing:.12em">EGENSTEMME</span><span>Sammenligning av talemaskiner i Norge</span></div>`;

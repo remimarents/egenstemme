@@ -15,9 +15,11 @@ import { openSignList } from './signs.js';
 import { openDutyList } from './cards.js';
 import { showWelcome, openAboutEgenStemme } from './landing.js';
 import { openAccess } from './share.js';
-import { SHARING_ENABLED, SLOGAN } from './config.js';
+import { SHARING_ENABLED } from './config.js';
+import { sloganEl, startSloganRotation } from './brand.js';
 import { isHelper } from './sync.js';
 import { openAccount, currentAccount } from './account.js';
+import { voicePackStatus, prefetchVoicePack, loadVoicePack } from './voice.js';
 
 // Planleggervisning direkte (?planlegger): uten kode hvis ingen kode er satt, ellers kodespørsmål
 export function openPlannerView() {
@@ -42,6 +44,7 @@ export async function openAdultMenu() {
 function daysSince(iso) { return iso ? (Date.now() - new Date(iso).getTime()) / 86400000 : Infinity; }
 
 function showMenu() {
+  startSloganRotation();
   const tile = (icon, title, desc, fn) => h('button', { class: 'tile', onclick: fn }, h('span', { class: 'tile-icon' }, icon), h('strong', {}, title), h('small', {}, desc));
   const needBackup = daysSince(state.profile.lastBackupAt) > 30;
   const body = h('div', {},
@@ -59,10 +62,10 @@ function showMenu() {
       tile('👤', 'Konto', 'Logg inn med kontoen fra Min Dagsplan', openAccount),
       tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
       tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutEgenStemme),
-      tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
+      tile('🖼️', 'Om stemme og symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
     ),
-    h('p', { class: 'menu-slogan' }, SLOGAN),
+    sloganEl('p', 'menu-slogan'),
     h('p', { class: 'muted center' }, `EgenStemme ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
   openPanel('Voksenmeny', body);
   // Admin-flis bare for administratoren (sjekkes mot serveren, virker ikke uten nett).
@@ -134,7 +137,7 @@ export function runSetupWizard() {
           h('li', {}, 'Legg EgenStemme til på Hjem-skjermen (Del-knappen i Safari → «Legg til på Hjem-skjerm»). Da beholdes dataene, og appen virker uten nett.'),
           h('li', {}, 'Slå på Guidet tilgang (Innstillinger → Tilgjengelighet) så tm ikke går ut av appen ved et uhell.'),
           h('li', {}, 'Ta en kryptert sikkerhetskopi fra voksenmenyen når oppsettet er klart.')),
-        h('p', { class: 'wiz-slogan' }, SLOGAN),
+        sloganEl('p', 'wiz-slogan'),
         nav(null, async () => {
           p.setupDone = true;
           state.profile = p;
@@ -194,9 +197,21 @@ function openSettings() {
   const symStatus = h('span', {}, '…');
   offlineSymbolStatus().then((r) => { symStatus.textContent = r ? `${r.cached} av ${r.total} symbolfiler ligger klare uten nett.` : 'Ukjent (service worker ikke aktiv ennå).'; });
 
+  const packStatus = h('p', { class: 'muted' }, '…');
+  const paintPack = () => voicePackStatus().then((r) => {
+    packStatus.textContent = (p.voicePack ?? 'remi') === 'device'
+      ? 'Alle ord sies med iPad-stemmen under.'
+      : r ? `${r.cached} av ${r.total} innleste ord og fraser ligger klare uten nett. Egne kort og ord som ikke er innlest, sies med iPad-stemmen under.` : 'Innleste ord brukes når iPaden er på nett.';
+  });
+  const packBox = h('div', { hidden: true },
+    h('h4', {}, 'Ord og fraser på tavla'),
+    seg([['remi', 'EgenStemme-stemmen (Remi)'], ['device', 'iPad-stemmen']], () => p.voicePack ?? 'remi', (v) => { p.voicePack = v; setSpeechProfile(p); paintPack(); if (v !== 'device') prefetchVoicePack().then(paintPack); }),
+    packStatus);
+  loadVoicePack().then((m) => { if (m) { packBox.hidden = false; paintPack(); } });
   const body = h('div', { class: 'settings' },
     sec('Tale',
-      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Stemme'), voiceSel),
+      packBox,
+      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'iPad-stemme'), voiceSel),
       h('p', { class: 'muted' }, 'Tips: Last ned Nora eller Henrik under Tilgjengelighet → Opplest innhold (eller Les og snakk) → Stemmer, og åpne appen helt på nytt etterpå. Siri-stemmer og enkelte Premium-varianter vises ikke i Safari – det er en begrensning hos Apple.'),
       range('Hastighet', 0.5, 1.5, 0.05, () => p.rate, (v) => { p.rate = v; }, (v) => `${Math.round(v * 100)} %`),
       h('button', { class: 'btn', onclick: () => speakSegments([{ text: 'Jeg vil ha mer drikke.' }]) }, '▶ Test'),
@@ -348,6 +363,11 @@ async function openVersions() {
 // ---------------- Om symboler ----------------
 function openAbout() {
   const body = h('div', { class: 'about' },
+    h('section', { class: 'set-sec', 'data-voice-credit': '', hidden: true }, h('h3', {}, 'Stemmen'),
+      h('p', {}, 'Innleste ord og fraser er laget med Fish Audio S2 Pro, med en klon av Remi Marents sin stemme (laget med hans samtykke). Built with Fish Audio.'),
+      h('p', { class: 'muted' }, 'This model is licensed under the Fish Audio Research License, Copyright © 39 AI, INC. All Rights Reserved. ',
+        h('a', { href: 'voice/FISH-AUDIO-LICENSE.md', target: '_blank', rel: 'noopener' }, 'Les lisensen'), '.'),
+      h('p', { class: 'muted' }, 'Ord som ikke er innlest, og egne kort, sies med stemmen som er valgt på iPaden.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Dagsplan-symboler'),
       h('img', { class: 'about-logo', src: dagsplanUrl('spise'), alt: '' }),
       h('p', {}, 'Symbolene fra Dagsplan (ferdighet.no/dagsplan) er egne illustrasjoner laget for Dagsplan, og brukes i EgenStemme med samme navn på norsk.')),
@@ -362,7 +382,8 @@ function openAbout() {
       h('p', {}, 'Knappen «Åpne i Tegnordbok» lenker til Statpeds Tegnordbok (tegnordbok.no / minetegn.no). Statped tillater lenking, men ikke innbygging eller kopiering. EgenStemme lagrer derfor ingen video eller tegninger fra Statped – bare ordet og statusen i tegnlisten.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Egne foto'),
       h('p', {}, 'Foto du legger inn selv (Mine kort, og egne symboler), også bilder av personale, lagres bare på denne iPaden og i den krypterte sikkerhetskopien. Ingenting sendes til noen server. Be om lov før du tar bilde av en person, og slett kortet når personen slutter – da fjernes bildet også.')));
-  openPanel('Om symboler', body);
+  openPanel('Om stemme og symboler', body);
+  loadVoicePack().then((m) => { const sec = body.querySelector('[data-voice-credit]'); if (m && sec) sec.hidden = false; });
 }
 
 // ---------------- Hjelp ----------------

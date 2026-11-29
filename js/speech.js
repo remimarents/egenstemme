@@ -1,4 +1,5 @@
-// Tale: (1) innspilt lyd → (2) uttalekorrigert tekst → (3) knappens tekst. Web Speech nb-NO.
+// Tale: (1) innspilt lyd → (2) ferdig innlest stemme (voice/) → (3) uttalekorrigert tekst → (4) knappens tekst med Web Speech nb-NO.
+import { clipFor, loadVoicePack } from './voice.js';
 import { get } from './store.js';
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
@@ -239,6 +240,23 @@ function speakText(text) {
   });
 }
 
+/** Ferdig innlest stemme er på, med mindre stemmen er satt til iPad-stemmen. */
+function usePack() { return (profileRef?.voicePack ?? 'remi') !== 'device'; }
+loadVoicePack('remi');
+
+function playClip(url) {
+  return new Promise((resolve) => {
+    const a = new Audio(url);
+    currentAudio = a;
+    a.playbackRate = profileRef?.rate || 1;
+    let ok = false;
+    a.onplaying = () => { ok = true; };
+    a.onended = () => resolve(true);
+    a.onerror = () => resolve(ok);
+    a.play().catch(() => resolve(false));
+  }).finally(() => { currentAudio = null; });
+}
+
 async function playRecording(id) {
   const rec = await get('media', id);
   if (!rec?.blob) return false;
@@ -260,8 +278,11 @@ export function speakSegments(segments, { interrupt = true } = {}) {
   // Slå sammen tekst uten opptak til én ytring for naturlig flyt
   const merged = [];
   for (const s of segments) {
-    if (s.recordingId) merged.push({ ...s });
-    else if (merged.length && !merged[merged.length - 1].recordingId) merged[merged.length - 1].text += ' ' + s.text;
+    // Ferdig innlest lyd brukes bare når uttaleordlisten ikke endrer teksten.
+    const clip = !s.recordingId && usePack() && applyPronunciation(s.text) === String(s.text) ? clipFor(s.text) : null;
+    const last = merged[merged.length - 1];
+    if (s.recordingId || clip) merged.push({ ...s, clip });
+    else if (last && !last.recordingId && !last.clip) last.text += ' ' + s.text;
     else merged.push({ text: s.text });
   }
   queue.push(...merged);
@@ -273,6 +294,7 @@ async function run() {
   while (queue.length) {
     const s = queue.shift();
     if (s.recordingId && (await playRecording(s.recordingId))) continue;
+    if (s.clip && (await playClip(s.clip))) continue;
     await speakText(s.text);
   }
   playing = false;
