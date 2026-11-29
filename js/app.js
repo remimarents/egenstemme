@@ -12,6 +12,7 @@ import { openAdultMenu, runSetupWizard, backupReminder } from './adult.js';
 import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap } from './editor.js';
 import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
+import { formsFor, openForms } from './forms.js';
 
 const $ = (s) => document.querySelector(s);
 const gridEl = () => $('#grid');
@@ -30,6 +31,18 @@ function renderStrip() {
     strip.scrollLeft = strip.scrollWidth;
   }
   $('#strip-bar').classList.toggle('speak-only', state.profile.tapMode === 'snakk');
+  $('#btn-forms').disabled = !formsFor(state.strip[state.strip.length - 1]?.cell);
+}
+
+// «Ordform»: bytt siste ord i stripen til en annen form (spiser → spiste)
+function changeLastForm() {
+  const last = state.strip[state.strip.length - 1];
+  if (!last) return;
+  openForms(last.cell, (text) => {
+    last.cell = { ...last.cell, label: text, spoken: text, recordingId: undefined };
+    renderStrip();
+    if (state.profile.tapMode !== 'stripe') speakCell(last.cell);
+  });
 }
 
 function speakStrip() {
@@ -56,6 +69,7 @@ function renderNav() {
   $('#btn-back').disabled = !inFolder;
   $('#btn-home').classList.toggle('current', !inFolder);
   $('#btn-phrases').classList.toggle('current', page.id === 'fraser');
+  $('#btn-cards').classList.toggle('current', state.pageStack[1] === 'minekort');
 }
 
 // ---------- Aktivering i tm-modus ----------
@@ -133,8 +147,10 @@ async function boot() {
   $('#btn-speak').addEventListener('click', speakStrip);
   $('#btn-del').addEventListener('click', () => { state.strip.pop(); renderStrip(); });
   $('#btn-clear').addEventListener('click', () => { state.strip = []; stopAll(); renderStrip(); });
+  $('#btn-forms').addEventListener('click', changeLastForm);
   $('#btn-home').addEventListener('click', goHome);
   $('#btn-back').addEventListener('click', goBack);
+  $('#btn-cards').addEventListener('click', () => { if (currentPage().id === 'minekort') goHome(); else { state.pageStack = ['home', 'minekort']; render(); } });
   $('#btn-phrases').addEventListener('click', () => { if (currentPage().id === 'fraser') goHome(); else { state.pageStack = ['home', 'fraser']; render(); } });
   $('#strip').addEventListener('click', speakStrip);
   attachCorner();

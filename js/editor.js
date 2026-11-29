@@ -1,7 +1,7 @@
 // Redigeringsmodus (voksen, bak kode): endre tekst, symbol, foto, lyd, skjul, flytt.
 import { state, saveBoard, currentPage, render, snapshot } from './state.js';
 import { renderGrid } from './board-view.js';
-import { WORD_CLASSES, getVocab, SIGN_SYMBOLS, isCardPage, CARD_DEFAULT_CLS, findOnBoard, todayISO } from './vocab.js';
+import { WORD_CLASSES, getVocab, SIGN_SYMBOLS, isCardPage, CARD_DEFAULT_CLS, findOnBoard, todayISO, MY_PHRASES } from './vocab.js';
 import { openCardDialog } from './cards.js';
 import { h, toast, confirmDialog, openPanel, closePanel } from './ui.js';
 import { searchSymbols, urlFor, downscaleImage, downscaleSquare, symbolUrl, resolveSymbol, SOURCES, englishName } from './symbols.js';
@@ -93,6 +93,58 @@ async function addCard(page, idx) {
   toast(`«${r.name}» er lagt til.`);
 }
 
+// «Legg til»: snarveier til det personalet oftest vil legge inn selv.
+function goTo(stack) { state.pageStack = stack; ed.selected = null; ed.moveMode = false; }
+async function addCardOn(pageId) {
+  const page = state.board.pages[pageId];
+  if (!page) return toast('Fant ikke siden.');
+  goTo(['home', 'minekort', pageId]); render();
+  await addCard(page, null);
+}
+function addOwnOn(pageId, stack) {
+  const page = state.board.pages[pageId];
+  if (!page) return toast('Fant ikke siden.');
+  const idx = page.cells.indexOf(null);
+  goTo(stack);
+  if (idx < 0) { render(); return toast('Siden er full. Slett eller bytt ut en knapp først.'); }
+  handleEditTap(idx);
+  toast('Skriv teksten i feltet til høyre.');
+}
+function addHere() {
+  const page = currentPage();
+  if (page.dynamic || isCardPage(page)) return isCardPage(page) ? addCard(page, null) : toast('Velg en annen side.');
+  const idx = page.cells.indexOf(null);
+  if (idx < 0) return toast('Denne siden er full. Gå til en side med tomme ruter (+), eller bruk «Mine kort».');
+  handleEditTap(idx);
+}
+function addSection() {
+  const b = (ico, text, fn) => h('button', { class: 'add-btn', type: 'button', onclick: fn }, h('span', { class: 'add-ico' }, ico), h('span', {}, text));
+  return h('section', { class: 'add-sec' },
+    h('h3', {}, 'Legg til'),
+    h('div', { class: 'add-grid' },
+      b('🧑‍⚕️', 'Personale med bilde', () => addCardOn('mk-personale')),
+      b('👪', 'Familie med bilde', () => addCardOn('mk-familie')),
+      b('🧑‍🤝‍🧑', 'Venn med bilde', () => addCardOn('mk-venner')),
+      b('⭐', 'Favoritt eller ting med bilde', () => addCardOn('mk-ting')),
+      b('💬', 'Egen frase', () => addOwnOn(MY_PHRASES, ['home', 'minekort', MY_PHRASES])),
+      b('🔤', 'Eget ord på denne siden', addHere)),
+    h('p', { class: 'muted' }, 'Bilder lagres bare på denne iPaden og i den krypterte sikkerhetskopien.'),
+    myCardsNav());
+}
+// Mine kort som tekstliste i panelet: rett til Familie, Personale osv. uten å lete i rutenettet.
+function myCardsNav() {
+  const cat = getVocab()?.catById?.minekort;
+  if (!cat) return null;
+  const cur = currentPage().id;
+  const count = (id) => (state.board.pages[id]?.cells || []).filter(Boolean).length;
+  return h('div', { class: 'mk-nav' },
+    h('h3', {}, 'Mine kort'),
+    ...cat.subs.filter((sub) => state.board.pages[sub.id]).map((sub) => h('button', {
+      type: 'button', class: `mk-link${cur === sub.id ? ' current' : ''}`,
+      onclick: () => { goTo(['home', 'minekort', sub.id]); render(); },
+    }, h('span', {}, sub.label), h('span', { class: 'muted' }, String(count(sub.id))))));
+}
+
 // Finn et ord på tavla (viser hvor det ligger) og hopp dit.
 function openFind() {
   const out = h('div', { class: 'find-results' });
@@ -126,7 +178,8 @@ export function handleEditTap(idx) {
   }
   if (!page.cells[idx]) {
     pushUndo();
-    page.cells[idx] = { id: uid('c'), label: 'Nytt ord', cls: 'noun', symbol: { src: 'none' }, action: { type: 'word' }, hidden: false, isNew: true };
+    const phrase = page.kind === 'phrases';
+    page.cells[idx] = { id: uid('c'), label: phrase ? 'Ny frase' : 'Nytt ord', cls: phrase ? 'social' : 'noun', symbol: { src: 'none' }, action: { type: phrase ? 'phrase' : 'word' }, hidden: false, isNew: true };
     saveBoard();
   }
   ed.selected = idx;
@@ -143,8 +196,9 @@ function renderPanel() {
   const cell = ed.selected != null ? page.cells[ed.selected] : null;
   if (!cell) {
     panel.replaceChildren(h('div', { class: 'ep-empty' },
+      addSection(),
       h('h3', {}, page.name),
-      h('p', {}, ed.moveMode ? 'Flyttemodus er på.' : 'Velg en knapp i rutenettet.'),
+      h('p', {}, ed.moveMode ? 'Flyttemodus er på.' : 'Trykk på en knapp i rutenettet for å endre den.'),
       h('p', { class: 'muted' }, isCardPage(page) ? 'Trykk + eller «＋ Nytt kort» for å legge inn bilde og navn.' : 'Tomme ruter viser +. Skjulte knapper beholder plassen sin og vises ikke for tm.')));
     return;
   }

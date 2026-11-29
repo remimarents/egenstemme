@@ -20,11 +20,13 @@ Planleggere har en egen side, `planlegger/`, med innlogging fra Min Dagsplan. Se
 - **Oppsettveiviser** første gang: nivå 1/2/3, visningsnavn (valgfritt, kun lokalt), stemme + test, 4-sifret voksenkode (ingen hovedkode), tips om Hjem-skjerm og Guidet tilgang.
 - **Tm-modus**: kjerneord på faste plasser med Fitzgerald-farger (kant/fyll/av). Nivå 1 = 4×3 (12), nivå 2 = 6×6 (36), nivå 3 = 8×6 (48). Ord på nivå 2 står på samme rad/kolonne på nivå 3 (testet automatisk).
 - **Meldingsstripe** øverst: «Slett siste», «Tøm», stor «Tal». Valg: si ordet + legg i stripen / bare si / bare stripe.
-- **Ordforråd v3: ca. 1 000 ord i 20 kategorier** (se «Kategoristruktur» under), med setningsstarter på hver ordside, brødsmulesti i navigasjonen og automatisk tilbake til Hjem etter valgt ord (kan slås av).
+- **Ordforråd v4: ca. 2 770 ord i 20 kategorier** (se «Kategoristruktur» under), med setningsstarter på hver ordside, brødsmulesti i navigasjonen og automatisk tilbake til Hjem etter valgt ord (kan slås av).
 - **Mine kort**: egen hovedkategori med Familie, Venner, **Personale**, Favorittaktiviteter, Steder jeg liker og Favoritter og ting. Personalet legger inn **bilde + navn** per kort («＋ Nytt kort» i redigering). Bilder beskjæres til firkant, lagres bare i IndexedDB på iPaden og følger med i den krypterte `.egenstemme`-filen. Slettes et kort, slettes bildet også.
 - **Hvem er på jobb i dag?**: personalkort kan hukes av som «på jobb i dag» (voksenmeny → «Hvem er på jobb i dag?», eller i redigering). Brukeren ser da store bilder + navn under Mine kort → Personale. Valget gjelder bare dagens dato og nullstilles av seg selv.
 - **Finn ord** (redigering): søker i hele tavla og viser hvor ordet ligger (f.eks. «Hjem › Folk › Yrker og hjelpere»), og hopper dit.
-- **Hurtigfraser** (egen knapp) inkl. «Ring etter hjelp!» med valgfri varsellyd.
+- **Hurtigfraser** (egen knapp) inkl. «Ring etter hjelp!» med valgfri varsellyd, og **225 ferdige fraser i 14 situasjonsmapper** (Morgen, Måltid, Do og stell, Kropp og helse, Følelser, Hjelp og beskjeder, Prate sammen, Lek og fritid, Skole og jobb, Ute og på tur, Butikk og kafé, Kveld og natt, Folk jeg kjenner, Planer og tid).
+- **Legg til** (i Rediger tavla, høyre panel): snarveier til personale, familie, venner og favoritter med bilde, «Egen frase» (Mine kort → Mine fraser) og «Eget ord på denne siden».
+- **Ordformer**: «Ordform»-knappen i meldingsstripen bøyer siste ord (spise → spiser/spiste/spist, bil → bilen/biler/bilene, stor → stort/store/større/størst). Ca. 5 200 former, hentet fra Norsk ordbank og lest inn med samme stemme.
 - **Berøringsvern**: holdetid (0–2000 ms, med fremdriftsstrek), aktiver ved slipp, pause etter valg (ignorer gjentatte trykk), ignorer flere fingre, markering (kontur/fyll/invertert/av), klikklyd, testflate. Ingen sveip/zoom/kontekstmeny.
 - **Tale**: Web Speech nb-NO, stemmevalg, hastighet, uttaleordliste («sies som»). Prioritet: eget opptak → uttale → tekst.
 - **Voksenmeny**: hold 2 s i det tomme feltet til venstre for Hjem-knappen + kode. 5 feil → 30 s pause.
@@ -49,8 +51,13 @@ Ord fra ordlisten har `symbol.src = 'auto'` med både Dagsplan- og Mulberry-valg
 - `data/mulberry-nb.json` er appens oppslagsfil (filnavn → `{id, nb:[ord], kategori}`), generert fra CSV-en/kurateringen av `prateboks-app-notes/tools/build_symbols.py`.
 - Når en ansatt velger et Mulberry-symbol i redigering, lagres knappeteksten som lokalt norsk navn; Innstillinger → Symboler → «Eksporter NorwegianSymbolNames.csv» fletter disse inn i fila. Slik kan oversettelsen vokse og senere sendes til Mulberry-prosjektet.
 
+## Ordforråd v4 (utvidelse)
+- `tools/vocab/utvid.py` bygger `data/vocab-nb.json` (v4) fra `data/vocab-nb.v3.json`: nye sider og ord fra `tools/vocab/utvidelse_ord.py`, situasjonsfraser fra `tools/vocab/utvidelse_fraser.py` og ordformer fra Norsk ordbank (bokmål, Språkbanken, CC BY 4.0; lastes ned separat, se `tools/vocab/ordbank.py`). Rettinger av enkeltformer står i `FORMER_RETT` i `utvid.py`.
+- Eksisterende tavler (v3) flettes ved start (`mergeV4` i `js/vocab.js`): nye sider og mapper kommer inn, nye ord legges på ledige plasser, og ingenting brukeren har laget eller flyttet, endres. Hjem-siden er uendret. Følelser, Klær, Drikke, Transport og Fest har fått undersider; den gamle siden blir første underside.
+- Lyd: `tools/voice/collect.py` → `generate.py` (kan kjøres i flere prosesser med `--shard k/n`) → `finalize.py` (slår sammen delfiler). Ord og fraser lages før ordformene.
+
 ## Kategoristruktur (v3)
-- **Hjem**: kolonner venstre→høyre følger Statpeds Peikeprate: spørreord | pronomen | hjelpeverb | handlingsverb | **substantiv (mapper)** | adjektiv/adverb/svar (ikke, mer, ferdig, ja, nei, hjelp) | beskrivelser (stopp, bra, dårlig, stor, liten, vondt) | tid og småord. Mapper på Hjem: Mat, Drikke, Følelser, Kropp og helse, Mine kort, Alle kategorier.
+- **Hjem**: kolonner venstre→høyre følger Statpeds Peikeprate: spørreord | pronomen | hjelpeverb | handlingsverb | **substantiv (mapper)** | adjektiv/adverb/svar (ikke, mer, ferdig, ja, nei, hjelp) | beskrivelser (stopp, bra, dårlig, stor, liten, vondt) | tid og småord. Mapper på Hjem: Mat, Drikke, Følelser, Kropp og helse, Folk, Alle kategorier. Mine kort har egen knapp ved siden av Fraser (v4).
 - **Alle kategorier** (fast 6×5-side, samme sted hver gang): Mine kort, Folk, Følelser, Kropp og helse, Samtale, Flere ord, Mat, Drikke, Klær, Ting hjemme, Steder, Transport, Skole og arbeid, Aktiviteter, Dyr, Natur og vær, Tid, Tall og farger, Fest og høytid, Beskrivelser.
 - Kategorier med undersider (Mat → Middag …) viser undermapper; alle ordsider er 6×5 med **setningsstarter øverst til venstre** (f.eks. «Jeg vil ha …»). Ord står i fast, forfatterstyrt rekkefølge (kroppsdeler hode→fot, tall 0→20 osv.) og flyttes aldri av appen.
 - Hvert ord finnes ett sted (ett sted å lete).
@@ -68,7 +75,7 @@ Eldre test (v0.1):
 - Brukere som følger planleggerkontoen på tvers av enheter (se docs/PLANLEGGER.md).
 - «Flett» ved import (bare «Erstatt alt» nå); påminnelse om sikkerhetskopi vises bare i voksenmenyen.
 - Ordlisten og plasseringene må valideres av logoped/Statped. Om lag en tredjedel av ordene (konkrete substantiv som kjøkken, telt, innsjø, men også abstrakte ord som igjen, takk) finnes verken i Dagsplan eller Mulberry 3.6.1 og vises som tekst. Se `ord-uten-symbol.json`; kandidater for nye Dagsplan-symboler, norsk Mulberry-arbeid eller eget bilde.
-- v2-punkter: ordformer, ordsøk med sti, vokabularfilter, modellmodus/tellere, tastatur/prediksjon, Dagsplan-kobling, «Mine tegn»-PDF, tegn-merke på knapper, egne tegn-foto/-video.
+- v2-punkter: ordsøk med sti, vokabularfilter, modellmodus/tellere, tastatur/prediksjon, Dagsplan-kobling, «Mine tegn»-PDF, tegn-merke på knapper, egne tegn-foto/-video.
 - Trykkflate-utvidelse, «koble flere trykk», egen flytteadvarsel på tvers av sider og opprydding av ubrukte foto/opptak i IndexedDB.
 - ARASAAC er tatt ut av v1 (kan legges til igjen som valgfri kilde).
 

@@ -11,6 +11,17 @@ ROOT = Path(__file__).resolve().parents[2]
 voice = sys.argv[1] if len(sys.argv) > 1 else 'remi'
 d = ROOT / 'voice' / voice
 index = json.loads((d / 'index.json').read_text(encoding='utf-8'))
+# Delfiler fra generate.py --shard: slå sammen indeks og kvalitetslogg
+qc_path = ROOT / f'tools/voice/qc-{voice}.json'
+qc = json.loads(qc_path.read_text(encoding='utf-8')) if qc_path.exists() else {}
+for part in sorted(d.glob('index.part-*.json')):
+    index.update(json.loads(part.read_text(encoding='utf-8')))
+    part.unlink()
+for part in sorted(ROOT.glob(f'tools/voice/qc-{voice}.part-*.json')):
+    qc.update(json.loads(part.read_text(encoding='utf-8')))
+    part.unlink()
+if qc:
+    qc_path.write_text(json.dumps(qc, ensure_ascii=False, indent=1), encoding='utf-8')
 out = {}
 for key, name in sorted(index.items()):
     src = d / name

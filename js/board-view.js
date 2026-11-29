@@ -15,7 +15,7 @@ export function renderGrid(container, page, profile, { edit = false, selectedIdx
   container.dataset.highlight = profile.touch.highlight;
   container.classList.toggle('editing', edit);
   container.dataset.kind = page.kind || '';
-  if (!edit && (page.kind === 'cards' || page.kind === 'duty') && !page.cells.some((c) => c && !c.hidden)) {
+  if (!edit && (page.kind === 'cards' || page.kind === 'duty' || page.emptyText) && !page.cells.some((c) => c && !c.hidden)) {
     container.style.setProperty('--cols', 1); container.style.setProperty('--rows', 1);
     container.replaceChildren(h('div', { class: 'empty-note big' }, page.emptyText || 'Ingen kort ennå.'));
     return;
