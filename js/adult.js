@@ -17,6 +17,7 @@ import { showWelcome, openAboutEgenStemme } from './landing.js';
 import { openAccess } from './share.js';
 import { SHARING_ENABLED, SLOGAN } from './config.js';
 import { isHelper } from './sync.js';
+import { openAccount, currentAccount } from './account.js';
 
 // Planleggervisning direkte (?planlegger): uten kode hvis ingen kode er satt, ellers kodespørsmål
 export function openPlannerView() {
@@ -55,6 +56,7 @@ function showMenu() {
       tile('💾', 'Sikkerhetskopi', 'Kryptert .egenstemme-fil', openBackup),
       SHARING_ENABLED && tile('🔗', 'Tilgang', 'Gi hjelpere tilgang · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
+      tile('👤', 'Konto', 'Logg inn med kontoen fra Min Dagsplan', openAccount),
       tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
       tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutEgenStemme),
       tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
@@ -63,6 +65,11 @@ function showMenu() {
     h('p', { class: 'menu-slogan' }, SLOGAN),
     h('p', { class: 'muted center' }, `EgenStemme ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
   openPanel('Voksenmeny', body);
+  // Admin-flis bare for administratoren (sjekkes mot serveren, virker ikke uten nett).
+  currentAccount().then((me) => {
+    if (!me?.isAdmin || !body.isConnected) return;
+    body.querySelector('.tiles')?.append(tile('🛡️', 'Admin: kontoer', 'Opprett, endre og slett kontoer', () => { location.href = '/konto/admin.html'; }));
+  });
 }
 
 // ---------------- Oppsettveiviser ----------------

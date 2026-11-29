@@ -361,3 +361,8 @@ input[type="range"] { width: 100%; height: 36px; }
 .menu-slogan, .wiz-slogan { margin: 14px 0 4px; text-align: center; font-style: italic; font-weight: 700; color: var(--navy); }
 .menu-slogan { font-size: 17px; }
 .wiz-slogan { font-size: 20px; }
+
+/* Konto */
+.account-form label { display: block; font-weight: 600; margin: 12px 0 4px; }
+.account-form .btn { margin-top: 14px; }
+.account .row { gap: 10px; margin: 14px 0; }

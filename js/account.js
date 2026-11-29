@@ -1,0 +1,74 @@
+// Konto i voksenmenyen. Samme kontoer som Min Dagsplan; API-et ligger på /api/ på egenstemme.no.
+// Tavla og alt brukeren har laget lagres fortsatt bare på iPaden. Kontoen brukes til innlogging og administrasjon.
+import { h, openPanel, toast } from './ui.js';
+
+export async function api(path, data) {
+  let res;
+  try {
+    res = await fetch('/api/' + path, {
+      method: data === undefined ? 'GET' : 'POST',
+      headers: data === undefined ? {} : { 'Content-Type': 'application/json', 'X-Dagsplan': '1' },
+      body: data === undefined ? undefined : JSON.stringify(data),
+      credentials: 'same-origin',
+      cache: 'no-store',
+    });
+  } catch {
+    throw Object.assign(new Error('Ingen forbindelse. Prøv igjen når iPaden er på nett.'), { status: 0 });
+  }
+  let body = {};
+  try { body = await res.json(); } catch { /* tomt svar */ }
+  if (!res.ok) throw Object.assign(new Error(body.error || 'Kunne ikke fullføre.'), { status: res.status });
+  return body;
+}
+
+/** Innlogget konto, eller null. Kaster ikke ved manglende nett. */
+export async function currentAccount() {
+  try { return await api('me'); } catch { return null; }
+}
+
+export async function openAccount() {
+  const body = h('div', { class: 'account' }, h('p', { class: 'muted' }, 'Henter konto …'));
+  openPanel('Konto', body);
+  let me = null;
+  try { me = await api('me'); } catch (err) {
+    if (err.status !== 401) { body.replaceChildren(h('p', { class: 'banner warn' }, err.message)); return; }
+  }
+  if (me) showSignedIn(body, me); else showLogin(body);
+}
+
+function showSignedIn(body, me) {
+  body.replaceChildren(
+    h('p', {}, 'Innlogget som ', h('strong', {}, me.name || me.username), ` (${me.username}).`),
+    me.email ? h('p', { class: 'muted' }, `E-post for glemt passord: ${me.email}`) : h('p', { class: 'muted' }, 'Kontoen har ingen e-postadresse. Legg den inn under Min konto i Min Dagsplan, eller be administratoren gjøre det.'),
+    h('div', { class: 'row wrap' },
+      me.isAdmin ? h('a', { class: 'btn primary', href: '/konto/admin.html' }, 'Admin: kontoer') : null,
+      h('button', { class: 'btn', onclick: async () => {
+        try { await api('logout', {}); toast('Logget ut.'); showLogin(body); } catch (err) { toast(err.message); }
+      } }, 'Logg ut')),
+    h('p', { class: 'muted' }, 'Tavla, egne kort, bilder og opptak lagres fortsatt bare på denne iPaden.'));
+}
+
+function showLogin(body) {
+  const user = h('input', { class: 'input', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', maxlength: '64', 'aria-label': 'Brukernavn' });
+  const pass = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', maxlength: '256', 'aria-label': 'Passord' });
+  const status = h('p', { class: 'muted', role: 'status' });
+  const submit = h('button', { class: 'btn primary', type: 'submit' }, 'Logg inn');
+  const form = h('form', { class: 'account-form', onsubmit: async (e) => {
+    e.preventDefault();
+    submit.disabled = true; status.textContent = '';
+    try {
+      await api('login', { username: user.value, password: pass.value });
+      pass.value = '';
+      showSignedIn(body, await api('me'));
+    } catch (err) {
+      status.textContent = err.message;
+    } finally { submit.disabled = false; }
+  } },
+    h('label', {}, 'Brukernavn', user),
+    h('label', {}, 'Passord', pass),
+    submit, status);
+  body.replaceChildren(
+    h('p', {}, 'Logg inn med kontoen fra Min Dagsplan.'),
+    form,
+    h('p', {}, h('a', { href: '/konto/glemt-passord.html' }, 'Glemt passord?')));
+}
