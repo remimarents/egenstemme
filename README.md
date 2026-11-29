@@ -57,7 +57,7 @@ Ord fra ordlisten har `symbol.src = 'auto'` med både Dagsplan- og Mulberry-valg
 - Lyd: `tools/voice/collect.py` → `generate.py` (kan kjøres i flere prosesser med `--shard k/n`) → `finalize.py` (slår sammen delfiler). Ord og fraser lages før ordformene.
 
 ## Kategoristruktur (v3)
-- **Hjem**: kolonner venstre→høyre følger Statpeds Peikeprate: spørreord | pronomen | hjelpeverb | handlingsverb | **substantiv (mapper)** | adjektiv/adverb/svar (ikke, mer, ferdig, ja, nei, hjelp) | beskrivelser (stopp, bra, dårlig, stor, liten, vondt) | tid og småord. Mapper på Hjem: Mat, Drikke, Følelser, Kropp og helse, Mine kort, Alle kategorier.
+- **Hjem**: kolonner venstre→høyre følger Statpeds Peikeprate: spørreord | pronomen | hjelpeverb | handlingsverb | **substantiv (mapper)** | adjektiv/adverb/svar (ikke, mer, ferdig, ja, nei, hjelp) | beskrivelser (stopp, bra, dårlig, stor, liten, vondt) | tid og småord. Mapper på Hjem: Mat, Drikke, Følelser, Kropp og helse, Folk, Alle kategorier. Mine kort har egen knapp ved siden av Fraser (v4).
 - **Alle kategorier** (fast 6×5-side, samme sted hver gang): Mine kort, Folk, Følelser, Kropp og helse, Samtale, Flere ord, Mat, Drikke, Klær, Ting hjemme, Steder, Transport, Skole og arbeid, Aktiviteter, Dyr, Natur og vær, Tid, Tall og farger, Fest og høytid, Beskrivelser.
 - Kategorier med undersider (Mat → Middag …) viser undermapper; alle ordsider er 6×5 med **setningsstarter øverst til venstre** (f.eks. «Jeg vil ha …»). Ord står i fast, forfatterstyrt rekkefølge (kroppsdeler hode→fot, tall 0→20 osv.) og flyttes aldri av appen.
 - Hvert ord finnes ett sted (ett sted å lete).

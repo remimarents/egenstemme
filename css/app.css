@@ -41,7 +41,7 @@ img { -webkit-user-drag: none; }
 #strip-bar.speak-only #strip { opacity: .55; }
 
 /* ---------- Navigasjon ---------- */
-#nav-bar { display: grid; grid-template-columns: 64px auto auto 1fr auto; align-items: center; gap: var(--gap); padding: 8px 8px 0; height: calc(var(--nav-h) + 8px); min-width: 0; }
+#nav-bar { display: grid; grid-template-columns: 64px auto auto 1fr auto auto; align-items: center; gap: var(--gap); padding: 8px 8px 0; height: calc(var(--nav-h) + 8px); min-width: 0; }
 #corner { height: var(--nav-h); border-radius: 12px; position: relative; touch-action: none; }
 #corner.arming { background: radial-gradient(circle, rgba(31,111,235,.18), transparent 70%); }
 .nbtn { border: 0; height: var(--nav-h); padding: 0 22px; border-radius: 14px; background: var(--surface); font-size: 19px; font-weight: 600; box-shadow: 0 0 0 1px var(--line) inset; display: inline-flex; align-items: center; gap: 8px; }
@@ -306,7 +306,7 @@ input[type="range"] { width: 100%; height: 36px; }
   .chip { min-width: 52px; padding: 2px 5px; }
   .chip span { font-size: 12px; }
   .strip-hint { font-size: 14px; padding-left: 2px; line-height: 1.2; white-space: normal; }
-  #nav-bar { grid-template-columns: 44px 46px 46px minmax(0, 1fr) 46px; padding: 6px 6px 0; gap: 6px; }
+  #nav-bar { grid-template-columns: 44px 46px 46px minmax(0, 1fr) 46px 46px; padding: 6px 6px 0; gap: 6px; }
   .nbtn { padding: 0; justify-content: center; border-radius: 14px; }
   .nbtn .ico { font-size: 22px; }
   #page-title { font-size: 17px; }

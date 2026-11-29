@@ -69,6 +69,7 @@ function renderNav() {
   $('#btn-back').disabled = !inFolder;
   $('#btn-home').classList.toggle('current', !inFolder);
   $('#btn-phrases').classList.toggle('current', page.id === 'fraser');
+  $('#btn-cards').classList.toggle('current', state.pageStack[1] === 'minekort');
 }
 
 // ---------- Aktivering i tm-modus ----------
@@ -153,6 +154,7 @@ async function boot() {
   $('#btn-forms').addEventListener('click', changeLastForm);
   $('#btn-home').addEventListener('click', goHome);
   $('#btn-back').addEventListener('click', goBack);
+  $('#btn-cards').addEventListener('click', () => { if (currentPage().id === 'minekort') goHome(); else { state.pageStack = ['home', 'minekort']; render(); } });
   $('#btn-phrases').addEventListener('click', () => { if (currentPage().id === 'fraser') goHome(); else { state.pageStack = ['home', 'fraser']; render(); } });
   $('#strip').addEventListener('click', speakStrip);
   attachCorner();

@@ -199,6 +199,8 @@ def main():
         else:
             w.pop('forms', None)
 
+    # Mine kort har egen knapp ved Fraser; plassen på Hjem går til Folk
+    d['master'] = [['@folk' if x == '@minekort' else x for x in row] for row in d['master']]
     d['version'] = 4
     OUT.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     n_phr = sum(len(g['phrases']) for g in groups)

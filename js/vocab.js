@@ -34,7 +34,7 @@ export const WORD_CLASSES = {
 //   Alle kategorier = fast side 6×5 med hovedkategoriene i fast rekkefølge (Mine kort først).
 //   Kategorier med undermapper: kategoriside (mapper) → underside (setningsstarter + ord, 6×5).
 //   Data (ord, kategorier, symboler): data/vocab-nb.json, generert av tools/build_vocab3.py og utvidet av tools/vocab/utvid.py (v4).
-//   v4: Hurtigfraser er 6×5 med situasjonsmapper (Morgen, Måltid …). Ord kan ha «forms» (ordformer, se js/forms.js).
+//   v4: Mine kort har egen knapp ved Fraser (plassen på Hjem er Folk). Hurtigfraser er 6×5 med situasjonsmapper (Morgen, Måltid …). Ord kan ha «forms» (ordformer, se js/forms.js).
 // ---------------------------------------------------------------------------
 export const BOARD_VERSION = 4;
 export const LEVELS = {
@@ -175,7 +175,12 @@ export function mergeV4(old) {
   for (const [id, fp] of Object.entries(fresh.pages)) {
     const p = pages[id];
     if (!p) { pages[id] = fp; continue; }
-    if (id === 'home' || p.kind === 'cards') continue;
+    if (id === 'home') {
+      // Mine kort har fått egen knapp i navigasjonen: mappen på Hjem byttes mot den nye standardruten
+      p.cells = p.cells.map((c, i) => (c?.action?.type === 'folder' && c.action.target === 'minekort' ? fp.cells[i] ?? c : c));
+      continue;
+    }
+    if (p.kind === 'cards') continue;
     if (id === 'fraser') {
       const have = targets(p);
       const kept = p.cells.filter(Boolean);
