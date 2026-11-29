@@ -1,0 +1,8338 @@
+{
+ "hva": {
+  "text": "hva",
+  "heard": "va",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "hvor": {
+  "text": "hvor",
+  "heard": "Hvor?",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "hvem": {
+  "text": "hvem",
+  "heard": "Vem?",
+  "ratio": 0.86,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "hvorfor": {
+  "text": "hvorfor",
+  "heard": "hvorfor?",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "når": {
+  "text": "når",
+  "heard": "når",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "hvordan": {
+  "text": "hvordan",
+  "heard": "Hvordan?",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "jeg": {
+  "text": "jeg",
+  "heard": "Yay!",
+  "ratio": 0.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "du": {
+  "text": "du",
+  "heard": "du.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "vi": {
+  "text": "vi",
+  "heard": "V.",
+  "ratio": 0.67,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": true
+ },
+ "det": {
+  "text": "det",
+  "heard": "det",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "noen": {
+  "text": "noen",
+  "heard": "Nån.",
+  "ratio": 0.57,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": false
+ },
+ "han": {
+  "text": "han",
+  "heard": "Han.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "vil": {
+  "text": "vil",
+  "heard": "vil",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "kan": {
+  "text": "kan",
+  "heard": "kan.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "liker": {
+  "text": "liker",
+  "heard": "Liker.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "har": {
+  "text": "har",
+  "heard": "Hard?",
+  "ratio": 0.86,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "er": {
+  "text": "er",
+  "heard": "Er.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "trenger": {
+  "text": "trenger",
+  "heard": "Srener.",
+  "ratio": 0.77,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "gå": {
+  "text": "gå",
+  "heard": "Gå.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "spise": {
+  "text": "spise",
+  "heard": "spisse",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "drikke": {
+  "text": "drikke",
+  "heard": "dricke.",
+  "ratio": 0.83,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "se": {
+  "text": "se",
+  "heard": "Se.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "leke": {
+  "text": "leke",
+  "heard": "Leke.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "komme": {
+  "text": "komme",
+  "heard": "Homme.",
+  "ratio": 0.8,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "ikke": {
+  "text": "ikke",
+  "heard": "Ikke.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "mer": {
+  "text": "mer",
+  "heard": "Mer.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "ferdig": {
+  "text": "ferdig",
+  "heard": "ferdig.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "ja": {
+  "text": "ja",
+  "heard": "Ja.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "nei": {
+  "text": "nei",
+  "heard": "Nei.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 2,
+  "ok": true
+ },
+ "hjelp": {
+  "text": "hjelp",
+  "heard": "Hjelp.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "stopp": {
+  "text": "stopp",
+  "heard": "Stopp.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "bra": {
+  "text": "bra",
+  "heard": "Bra!",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "dårlig": {
+  "text": "dårlig",
+  "heard": "dårlig.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "stor": {
+  "text": "stor",
+  "heard": "Stor.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "liten": {
+  "text": "liten",
+  "heard": "Liten.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "vondt": {
+  "text": "vondt",
+  "heard": "vondt.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "nå": {
+  "text": "nå",
+  "heard": "Nå.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "etterpå": {
+  "text": "etterpå",
+  "heard": "etterpå.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "igjen": {
+  "text": "igjen",
+  "heard": "Ien.",
+  "ratio": 0.75,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "på": {
+  "text": "på",
+  "heard": "Hvor.",
+  "ratio": 0.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": false
+ },
+ "i": {
+  "text": "i",
+  "heard": "E",
+  "ratio": 0.0,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": false
+ },
+ "med": {
+  "text": "med",
+  "heard": "Meh.",
+  "ratio": 0.67,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "mamma": {
+  "text": "mamma",
+  "heard": "Mamma.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "pappa": {
+  "text": "pappa",
+  "heard": "Happa.",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "bror": {
+  "text": "bror",
+  "heard": "Bror.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "søster": {
+  "text": "søster",
+  "heard": "Søster",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 2,
+  "ok": true
+ },
+ "bestemor": {
+  "text": "bestemor",
+  "heard": "bestemur",
+  "ratio": 0.88,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "bestefar": {
+  "text": "bestefar",
+  "heard": "Beste far.",
+  "ratio": 0.94,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "tante": {
+  "text": "tante",
+  "heard": "Tante.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "onkel": {
+  "text": "onkel",
+  "heard": "Onkel.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "søskenbarn": {
+  "text": "søskenbarn",
+  "heard": "Sifken barn.",
+  "ratio": 0.76,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "foreldre": {
+  "text": "foreldre",
+  "heard": "Foreldre.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "barn": {
+  "text": "barn",
+  "heard": "barn",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "baby": {
+  "text": "baby",
+  "heard": "Baby.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "sønn": {
+  "text": "sønn",
+  "heard": "Sen.",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "datter": {
+  "text": "datter",
+  "heard": "Datter.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "familie": {
+  "text": "familie",
+  "heard": "familje.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "kjæreste": {
+  "text": "kjæreste",
+  "heard": "Kjæreste.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "mann": {
+  "text": "mann",
+  "heard": "Mann.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": true
+ },
+ "kvinne": {
+  "text": "kvinne",
+  "heard": "kvinne.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "gutt": {
+  "text": "gutt",
+  "heard": "Gutt.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "jente": {
+  "text": "jente",
+  "heard": "Jente.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "venn": {
+  "text": "venn",
+  "heard": "Men",
+  "ratio": 0.57,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": false
+ },
+ "voksen": {
+  "text": "voksen",
+  "heard": "voksen.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "eldre": {
+  "text": "eldre",
+  "heard": "eldre.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "alle": {
+  "text": "alle",
+  "heard": "Alle.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "ingen": {
+  "text": "ingen",
+  "heard": "Ingen.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "personale": {
+  "text": "personale",
+  "heard": "personale.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "sjef": {
+  "text": "sjef",
+  "heard": "Sess.",
+  "ratio": 0.5,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": false
+ },
+ "nabo": {
+  "text": "nabo",
+  "heard": "Nabo.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "gjest": {
+  "text": "gjest",
+  "heard": "jest.",
+  "ratio": 0.89,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "lege": {
+  "text": "lege",
+  "heard": "Læge.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "sykepleier": {
+  "text": "sykepleier",
+  "heard": "Kikepleier.",
+  "ratio": 0.8,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "tannlege": {
+  "text": "tannlege",
+  "heard": "Tannlege.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "lærer": {
+  "text": "lærer",
+  "heard": "Lærer.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "assistent": {
+  "text": "assistent",
+  "heard": "Assistent.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "ergoterapeut": {
+  "text": "ergoterapeut",
+  "heard": "ergoterapeut.",
+  "ratio": 1.0,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "fysioterapeut": {
+  "text": "fysioterapeut",
+  "heard": "fysioterapeut.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "politi": {
+  "text": "politi",
+  "heard": "politi",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "brannmann": {
+  "text": "brannmann",
+  "heard": "Brahman.",
+  "ratio": 0.75,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "sjåfør": {
+  "text": "sjåfør",
+  "heard": "såfer",
+  "ratio": 0.73,
+  "dur": 0.93,
+  "tries": 3,
+  "ok": true
+ },
+ "postbud": {
+  "text": "postbud",
+  "heard": "postbud,",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 2,
+  "ok": true
+ },
+ "kokk": {
+  "text": "kokk",
+  "heard": "kock.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "frisør": {
+  "text": "frisør",
+  "heard": "frisør,",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "bonde": {
+  "text": "bonde",
+  "heard": "bonde.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "snekker": {
+  "text": "snekker",
+  "heard": "Snakker.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "bilmekaniker": {
+  "text": "bilmekaniker",
+  "heard": "Bilme kanegi.",
+  "ratio": 0.75,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "pilot": {
+  "text": "pilot",
+  "heard": "Pilot.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "musiker": {
+  "text": "musiker",
+  "heard": "Musiker.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "kunstner": {
+  "text": "kunstner",
+  "heard": "kunstner.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "butikkmedarbeider": {
+  "text": "butikkmedarbeider",
+  "heard": "Bøtik medarbeider.",
+  "ratio": 0.88,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "renholder": {
+  "text": "renholder",
+  "heard": "Grennholder.",
+  "ratio": 0.9,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "vaktmester": {
+  "text": "vaktmester",
+  "heard": "Vaktmester.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "glad": {
+  "text": "glad",
+  "heard": "Eller da",
+  "ratio": 0.33,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": false
+ },
+ "trist": {
+  "text": "trist",
+  "heard": "Trist.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "sint": {
+  "text": "sint",
+  "heard": "Sint.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "redd": {
+  "text": "redd",
+  "heard": "Redd.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": true
+ },
+ "sliten": {
+  "text": "sliten",
+  "heard": "sliten.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "rolig": {
+  "text": "rolig",
+  "heard": "Rulig.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "nervøs": {
+  "text": "nervøs",
+  "heard": "Nerves.",
+  "ratio": 0.83,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "overrasket": {
+  "text": "overrasket",
+  "heard": "Overrasket.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "lei meg": {
+  "text": "lei meg",
+  "heard": "Læg meg.",
+  "ratio": 0.71,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "kjeder meg": {
+  "text": "kjeder meg",
+  "heard": "Kjeder meg.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "forvirret": {
+  "text": "forvirret",
+  "heard": "Forvirret.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "flau": {
+  "text": "flau",
+  "heard": "Flau?",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "stolt": {
+  "text": "stolt",
+  "heard": "stolt",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "ensom": {
+  "text": "ensom",
+  "heard": "en som.",
+  "ratio": 0.91,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "forelsket": {
+  "text": "forelsket",
+  "heard": "Forelsket.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "spent": {
+  "text": "spent",
+  "heard": "spent",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "fornøyd": {
+  "text": "fornøyd",
+  "heard": "fornøyd.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sjalu": {
+  "text": "sjalu",
+  "heard": "Salut!",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "sulten": {
+  "text": "sulten",
+  "heard": "Sulten.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "tørst": {
+  "text": "tørst",
+  "heard": "Tøst.",
+  "ratio": 0.89,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "mett": {
+  "text": "mett",
+  "heard": "Mett.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "våken": {
+  "text": "våken",
+  "heard": "vaken.",
+  "ratio": 0.8,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "syk": {
+  "text": "syk",
+  "heard": "syk",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "kvalm": {
+  "text": "kvalm",
+  "heard": "Hvald om!",
+  "ratio": 0.62,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "svimmel": {
+  "text": "svimmel",
+  "heard": "Svimmel.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "varm": {
+  "text": "varm",
+  "heard": "varim",
+  "ratio": 0.89,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "kald": {
+  "text": "kald",
+  "heard": "Falt.",
+  "ratio": 0.5,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "trygg": {
+  "text": "trygg",
+  "heard": "Trygg.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "klem": {
+  "text": "klem",
+  "heard": "lem.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "hode": {
+  "text": "hode",
+  "heard": "Hode.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "ansikt": {
+  "text": "ansikt",
+  "heard": "ansikt",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "øye": {
+  "text": "øye",
+  "heard": "Øyye.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "øre": {
+  "text": "øre",
+  "heard": "øre.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "nese": {
+  "text": "nese",
+  "heard": "Næse.",
+  "ratio": 0.75,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "munn": {
+  "text": "munn",
+  "heard": "Nyn.",
+  "ratio": 0.57,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": false
+ },
+ "tunge": {
+  "text": "tunge",
+  "heard": "Søgne.",
+  "ratio": 0.4,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": false
+ },
+ "tann": {
+  "text": "tann",
+  "heard": "van",
+  "ratio": 0.57,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": false
+ },
+ "hals": {
+  "text": "hals",
+  "heard": "Hals.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "skulder": {
+  "text": "skulder",
+  "heard": "Skilder.",
+  "ratio": 0.86,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "arm": {
+  "text": "arm",
+  "heard": "Arbom.",
+  "ratio": 0.75,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "albue": {
+  "text": "albue",
+  "heard": "Al bøye.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "hånd": {
+  "text": "hånd",
+  "heard": "Hon.",
+  "ratio": 0.57,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "finger": {
+  "text": "finger",
+  "heard": "Finger.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "mage": {
+  "text": "mage",
+  "heard": "Mage.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "rygg": {
+  "text": "rygg",
+  "heard": "Rigg.",
+  "ratio": 0.75,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": true
+ },
+ "bryst": {
+  "text": "bryst",
+  "heard": "Brist.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "hofte": {
+  "text": "hofte",
+  "heard": "Hofte.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "bein": {
+  "text": "bein",
+  "heard": "Bain.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "kne": {
+  "text": "kne",
+  "heard": "Nei.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "fot": {
+  "text": "fot",
+  "heard": "fort.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "tå": {
+  "text": "tå",
+  "heard": "Så.",
+  "ratio": 0.5,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": false
+ },
+ "hud": {
+  "text": "hud",
+  "heard": "ut.",
+  "ratio": 0.4,
+  "dur": 0.46,
+  "tries": 3,
+  "ok": false
+ },
+ "hjerte": {
+  "text": "hjerte",
+  "heard": "Hjærte.",
+  "ratio": 0.83,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "lunger": {
+  "text": "lunger",
+  "heard": "Lønner.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": true
+ },
+ "hjerne": {
+  "text": "hjerne",
+  "heard": "Yerne.",
+  "ratio": 0.73,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "vondt i hodet": {
+  "text": "vondt i hodet",
+  "heard": "Vondt i hodet.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "vondt i magen": {
+  "text": "vondt i magen",
+  "heard": "Vondt i magen.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "vondt i tannen": {
+  "text": "vondt i tannen",
+  "heard": "Vondt i tannen.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "vondt i halsen": {
+  "text": "vondt i halsen",
+  "heard": "Wund i halsen.",
+  "ratio": 0.81,
+  "dur": 1.49,
+  "tries": 1,
+  "ok": true
+ },
+ "vondt i ryggen": {
+  "text": "vondt i ryggen",
+  "heard": "Vondt i ryggen.",
+  "ratio": 1.0,
+  "dur": 1.35,
+  "tries": 2,
+  "ok": true
+ },
+ "feber": {
+  "text": "feber",
+  "heard": "Fæber.",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "hoste": {
+  "text": "hoste",
+  "heard": "Huste.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "forkjølelse": {
+  "text": "forkjølelse",
+  "heard": "forhjørelse.",
+  "ratio": 0.82,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "snørr": {
+  "text": "snørr",
+  "heard": "Snøy.",
+  "ratio": 0.67,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "oppkast": {
+  "text": "oppkast",
+  "heard": "Oppkast.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "diaré": {
+  "text": "diaré",
+  "heard": "Diare.",
+  "ratio": 0.8,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "forstoppet": {
+  "text": "forstoppet",
+  "heard": "forstoppet.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "utslett": {
+  "text": "utslett",
+  "heard": "utsett.",
+  "ratio": 0.92,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "kløe": {
+  "text": "kløe",
+  "heard": "Flør.",
+  "ratio": 0.5,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": false
+ },
+ "blør": {
+  "text": "blør",
+  "heard": "blør.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "sår": {
+  "text": "sår",
+  "heard": "Sår.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "blåmerke": {
+  "text": "blåmerke",
+  "heard": "Blå merke.",
+  "ratio": 0.94,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "hovent": {
+  "text": "hovent",
+  "heard": "Hovend.",
+  "ratio": 0.83,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "allergi": {
+  "text": "allergi",
+  "heard": "allergi,",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "smerte": {
+  "text": "smerte",
+  "heard": "smerte",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "medisin": {
+  "text": "medisin",
+  "heard": "Medicin.",
+  "ratio": 0.86,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "tablett": {
+  "text": "tablett",
+  "heard": "Tablett.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "plaster": {
+  "text": "plaster",
+  "heard": "flaster.",
+  "ratio": 0.86,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sprøyte": {
+  "text": "sprøyte",
+  "heard": "Sprøyte.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "termometer": {
+  "text": "termometer",
+  "heard": "termometer.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "resept": {
+  "text": "resept",
+  "heard": "Except",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "blodprøve": {
+  "text": "blodprøve",
+  "heard": "Blodprøve.",
+  "ratio": 1.0,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "blodtrykk": {
+  "text": "blodtrykk",
+  "heard": "Blodtrykk.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "røntgen": {
+  "text": "røntgen",
+  "heard": "Røntgen.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "sykehus": {
+  "text": "sykehus",
+  "heard": "Sykehus.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "apotek": {
+  "text": "apotek",
+  "heard": "Apotek.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "ambulanse": {
+  "text": "ambulanse",
+  "heard": "Ambulanse.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "legekontor": {
+  "text": "legekontor",
+  "heard": "Legekontor.",
+  "ratio": 1.0,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "briller": {
+  "text": "briller",
+  "heard": "briller,",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "høreapparat": {
+  "text": "høreapparat",
+  "heard": "Høre apparat.",
+  "ratio": 0.96,
+  "dur": 1.21,
+  "tries": 1,
+  "ok": true
+ },
+ "krykker": {
+  "text": "krykker",
+  "heard": "Hrykker.",
+  "ratio": 0.86,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "rullestol": {
+  "text": "rullestol",
+  "heard": "rullestol,",
+  "ratio": 1.0,
+  "dur": 1.21,
+  "tries": 3,
+  "ok": true
+ },
+ "hvile": {
+  "text": "hvile",
+  "heard": "Hvile.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "ligge": {
+  "text": "ligge",
+  "heard": "Ligge.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "ta medisin": {
+  "text": "ta medisin",
+  "heard": "Ta medisinn.",
+  "ratio": 0.95,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "toalett": {
+  "text": "toalett",
+  "heard": "Toalett.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "tisse": {
+  "text": "tisse",
+  "heard": "sisse",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bæsje": {
+  "text": "bæsje",
+  "heard": "Besje.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "tørke": {
+  "text": "tørke",
+  "heard": "Törke",
+  "ratio": 0.8,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "dusj": {
+  "text": "dusj",
+  "heard": "Døsh.",
+  "ratio": 0.5,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "bade": {
+  "text": "bade",
+  "heard": "bade.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "vaske hender": {
+  "text": "vaske hender",
+  "heard": "Vaske hender.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "pusse tenner": {
+  "text": "pusse tenner",
+  "heard": "Husse tenner.",
+  "ratio": 0.92,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "kamme håret": {
+  "text": "kamme håret",
+  "heard": "kamme håret.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "vaske ansikt": {
+  "text": "vaske ansikt",
+  "heard": "vaske ansikt",
+  "ratio": 1.0,
+  "dur": 1.39,
+  "tries": 1,
+  "ok": true
+ },
+ "vaske hår": {
+  "text": "vaske hår",
+  "heard": "vaske hår,",
+  "ratio": 1.0,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "snyte nese": {
+  "text": "snyte nese",
+  "heard": "Snyte næse.",
+  "ratio": 0.9,
+  "dur": 1.35,
+  "tries": 1,
+  "ok": true
+ },
+ "klippe negler": {
+  "text": "klippe negler",
+  "heard": "Klippe negler.",
+  "ratio": 1.0,
+  "dur": 1.3,
+  "tries": 3,
+  "ok": true
+ },
+ "barbere": {
+  "text": "barbere",
+  "heard": "Barbera.",
+  "ratio": 0.86,
+  "dur": 0.88,
+  "tries": 3,
+  "ok": true
+ },
+ "smøre": {
+  "text": "smøre",
+  "heard": "smøre",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "såpe": {
+  "text": "såpe",
+  "heard": "såpe.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sjampo": {
+  "text": "sjampo",
+  "heard": "Shampoo.",
+  "ratio": 0.77,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "tannbørste": {
+  "text": "tannbørste",
+  "heard": "Tannbørste.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 2,
+  "ok": true
+ },
+ "tannkrem": {
+  "text": "tannkrem",
+  "heard": "Tannkrem.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "håndkle": {
+  "text": "håndkle",
+  "heard": "Håndsle.",
+  "ratio": 0.86,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "toalettpapir": {
+  "text": "toalettpapir",
+  "heard": "To av lett papir.",
+  "ratio": 0.86,
+  "dur": 1.95,
+  "tries": 1,
+  "ok": true
+ },
+ "bleie": {
+  "text": "bleie",
+  "heard": "bløye.",
+  "ratio": 0.6,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "deodorant": {
+  "text": "deodorant",
+  "heard": "Deodorant.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "krem": {
+  "text": "krem",
+  "heard": "Krem.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "speil": {
+  "text": "speil",
+  "heard": "Speil.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 3,
+  "ok": true
+ },
+ "hei": {
+  "text": "hei",
+  "heard": "Hei!",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "ha det": {
+  "text": "ha det",
+  "heard": "Ha det!",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "god morgen": {
+  "text": "god morgen",
+  "heard": "God morgen.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "god natt": {
+  "text": "god natt",
+  "heard": "God natt.",
+  "ratio": 1.0,
+  "dur": 1.49,
+  "tries": 1,
+  "ok": true
+ },
+ "takk": {
+  "text": "takk",
+  "heard": "Takk.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "vær så snill": {
+  "text": "vær så snill",
+  "heard": "Vær så snill.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "unnskyld": {
+  "text": "unnskyld",
+  "heard": "innfylt.",
+  "ratio": 0.53,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": false
+ },
+ "velkommen": {
+  "text": "velkommen",
+  "heard": "Velkommen!",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "ja takk": {
+  "text": "ja takk",
+  "heard": "Ja, takk.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "nei takk": {
+  "text": "nei takk",
+  "heard": "Nei, takk.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "bra gjort": {
+  "text": "bra gjort",
+  "heard": "Bra gjort!",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "gratulerer": {
+  "text": "gratulerer",
+  "heard": "Gratulerer.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "god tur": {
+  "text": "god tur",
+  "heard": "God tur!",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "vi sees": {
+  "text": "vi sees",
+  "heard": "Vi ses.",
+  "ratio": 0.92,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "ok": {
+  "text": "ok",
+  "heard": "ok",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg synes": {
+  "text": "jeg synes",
+  "heard": "Jeg synes.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vet ikke": {
+  "text": "jeg vet ikke",
+  "heard": "Ja vet ikke.",
+  "ratio": 0.87,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": true
+ },
+ "jeg forstår ikke": {
+  "text": "jeg forstår ikke",
+  "heard": "Jeg forstår ikke.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "kanskje": {
+  "text": "kanskje",
+  "heard": "kanskje.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "riktig": {
+  "text": "riktig",
+  "heard": "Riktig.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "feil": {
+  "text": "feil",
+  "heard": "Fael.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "sikkert": {
+  "text": "sikkert",
+  "heard": "Sikker.",
+  "ratio": 0.92,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "enig": {
+  "text": "enig",
+  "heard": "Enig.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "uenig": {
+  "text": "uenig",
+  "heard": "Unig.",
+  "ratio": 0.89,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "jeg liker": {
+  "text": "jeg liker",
+  "heard": "Jeg liker.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg liker ikke": {
+  "text": "jeg liker ikke",
+  "heard": "Jeg liker ikke.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "morsomt": {
+  "text": "morsomt",
+  "heard": "Morsomt.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "kjedelig": {
+  "text": "kjedelig",
+  "heard": "Sjædli.",
+  "ratio": 0.57,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": false
+ },
+ "flott": {
+  "text": "flott",
+  "heard": "Flott.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "dumt": {
+  "text": "dumt",
+  "heard": "Dumt.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "kan jeg få": {
+  "text": "Kan jeg få",
+  "heard": "kan jeg få.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "kan du hjelpe meg med": {
+  "text": "Kan du hjelpe meg med",
+  "heard": "Skal du hjelpe meg med.",
+  "ratio": 0.93,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "hvor er": {
+  "text": "Hvor er",
+  "heard": "vurer.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "hva er det": {
+  "text": "Hva er det",
+  "heard": "Hva er det?",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "når skal vi": {
+  "text": "Når skal vi",
+  "heard": "Når skal vi?",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 2,
+  "ok": true
+ },
+ "hvem skal": {
+  "text": "Hvem skal",
+  "heard": "Hvem skal?",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "hvorfor må jeg": {
+  "text": "Hvorfor må jeg",
+  "heard": "hvorfor må jeg.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "jeg vil ha": {
+  "text": "Jeg vil ha",
+  "heard": "Jeg vil ha.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil ikke": {
+  "text": "Jeg vil ikke",
+  "heard": "Jeg vil ikke.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil gå til": {
+  "text": "Jeg vil gå til",
+  "heard": "Jeg vil gå til.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg har lyst til å": {
+  "text": "Jeg har lyst til å",
+  "heard": "Jeg har lyst til å...",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg trenger": {
+  "text": "Jeg trenger",
+  "heard": "Jeg trenger.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg er": {
+  "text": "Jeg er",
+  "heard": "Jeg er",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg har": {
+  "text": "Jeg har",
+  "heard": "Jeg har.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "vi kan": {
+  "text": "Vi kan",
+  "heard": "Vi kan.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "skal vi": {
+  "text": "Skal vi",
+  "heard": "Skal vi?",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "sove": {
+  "text": "sove",
+  "heard": "Sove.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "våkne": {
+  "text": "våkne",
+  "heard": "Våkne.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "stå opp": {
+  "text": "stå opp",
+  "heard": "Stå opp.",
+  "ratio": 1.0,
+  "dur": 1.35,
+  "tries": 1,
+  "ok": true
+ },
+ "sitte": {
+  "text": "sitte",
+  "heard": "Sitte.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "stå": {
+  "text": "stå",
+  "heard": "Stå.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "løpe": {
+  "text": "løpe",
+  "heard": "Løpe.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "hoppe": {
+  "text": "hoppe",
+  "heard": "Hoppe.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "vaske": {
+  "text": "vaske",
+  "heard": "Vaske.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "rydde": {
+  "text": "rydde",
+  "heard": "Rydde.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "kle på": {
+  "text": "kle på",
+  "heard": "Hlepå.",
+  "ratio": 0.73,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "kle av": {
+  "text": "kle av",
+  "heard": "klær av.",
+  "ratio": 0.77,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "lage mat": {
+  "text": "lage mat",
+  "heard": "lagmat,",
+  "ratio": 0.86,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "handle": {
+  "text": "handle",
+  "heard": "Hanle.",
+  "ratio": 0.91,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "bake": {
+  "text": "bake",
+  "heard": "bake",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "vente": {
+  "text": "vente",
+  "heard": "Vente.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "slappe av": {
+  "text": "slappe av",
+  "heard": "slappe av.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "gå i seng": {
+  "text": "gå i seng",
+  "heard": "Gå i sanh.",
+  "ratio": 0.78,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "ta på": {
+  "text": "ta på",
+  "heard": "Tau for.",
+  "ratio": 0.5,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": false
+ },
+ "ta av": {
+  "text": "ta av",
+  "heard": "Ta av.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "åpne": {
+  "text": "åpne",
+  "heard": "åpne",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "lukke": {
+  "text": "lukke",
+  "heard": "Lykke!",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "slå på": {
+  "text": "slå på",
+  "heard": "Slå på.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 2,
+  "ok": true
+ },
+ "slå av": {
+  "text": "slå av",
+  "heard": "Flå av.",
+  "ratio": 0.83,
+  "dur": 1.16,
+  "tries": 3,
+  "ok": true
+ },
+ "gi": {
+  "text": "gi",
+  "heard": "I",
+  "ratio": 0.67,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "få": {
+  "text": "få",
+  "heard": "for.",
+  "ratio": 0.4,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": false
+ },
+ "gjøre": {
+  "text": "gjøre",
+  "heard": "gjøre.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "lage": {
+  "text": "lage",
+  "heard": "lag.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "bygge": {
+  "text": "bygge",
+  "heard": "Bigger.",
+  "ratio": 0.73,
+  "dur": 0.74,
+  "tries": 3,
+  "ok": true
+ },
+ "legge": {
+  "text": "legge",
+  "heard": "Leggje.",
+  "ratio": 0.91,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "hente": {
+  "text": "hente",
+  "heard": "Hente.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bringe": {
+  "text": "bringe",
+  "heard": "brinne.",
+  "ratio": 0.83,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "kaste": {
+  "text": "kaste",
+  "heard": "Koste.",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "fange": {
+  "text": "fange",
+  "heard": "oppfannet.",
+  "ratio": 0.57,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": false
+ },
+ "dra": {
+  "text": "dra",
+  "heard": "dra",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "skyve": {
+  "text": "skyve",
+  "heard": "Siva.",
+  "ratio": 0.44,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": false
+ },
+ "bære": {
+  "text": "bære",
+  "heard": "Bara.",
+  "ratio": 0.5,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": false
+ },
+ "løfte": {
+  "text": "løfte",
+  "heard": "Løfte.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "holde": {
+  "text": "holde",
+  "heard": "Hol.",
+  "ratio": 0.75,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "slippe": {
+  "text": "slippe",
+  "heard": "Slippe.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "finne": {
+  "text": "finne",
+  "heard": "finne.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "miste": {
+  "text": "miste",
+  "heard": "Viste?",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "bruke": {
+  "text": "bruke",
+  "heard": "Bruke.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "sette": {
+  "text": "sette",
+  "heard": "Sette.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "klippe": {
+  "text": "klippe",
+  "heard": "Klippe!",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "lime": {
+  "text": "lime",
+  "heard": "Limme.",
+  "ratio": 0.89,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "feste": {
+  "text": "feste",
+  "heard": "Feste.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "fylle": {
+  "text": "fylle",
+  "heard": "Fille.",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "tømme": {
+  "text": "tømme",
+  "heard": "Kømme.",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "si": {
+  "text": "si",
+  "heard": "si.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "spørre": {
+  "text": "spørre",
+  "heard": "Sperre.",
+  "ratio": 0.83,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "svare": {
+  "text": "svare",
+  "heard": "Svaret.",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "tenke": {
+  "text": "tenke",
+  "heard": "Tänke.",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "vite": {
+  "text": "vite",
+  "heard": "vite.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "forstå": {
+  "text": "forstå",
+  "heard": "for store.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "huske": {
+  "text": "huske",
+  "heard": "huske",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "glemme": {
+  "text": "glemme",
+  "heard": "Glem.",
+  "ratio": 0.8,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "vise": {
+  "text": "vise",
+  "heard": "Vise.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "høre": {
+  "text": "høre",
+  "heard": "Høre.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "lytte": {
+  "text": "lytte",
+  "heard": "Lytt.",
+  "ratio": 0.89,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "lese": {
+  "text": "lese",
+  "heard": "Lessa.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": true
+ },
+ "skrive": {
+  "text": "skrive",
+  "heard": "Skrive.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "telle": {
+  "text": "telle",
+  "heard": "Kelle.",
+  "ratio": 0.8,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "lære": {
+  "text": "lære",
+  "heard": "lære.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "prøve": {
+  "text": "prøve",
+  "heard": "Tjøver?",
+  "ratio": 0.55,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": false
+ },
+ "velge": {
+  "text": "velge",
+  "heard": "velge.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "bestemme": {
+  "text": "bestemme",
+  "heard": "bestemme.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "ønske": {
+  "text": "ønske",
+  "heard": "ønske.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "håpe": {
+  "text": "håpe",
+  "heard": "Håper.",
+  "ratio": 0.89,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "snakke": {
+  "text": "snakke",
+  "heard": "Snakke.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "rope": {
+  "text": "rope",
+  "heard": "Rop.",
+  "ratio": 0.86,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "hviske": {
+  "text": "hviske",
+  "heard": "Viske.",
+  "ratio": 0.91,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "smile": {
+  "text": "smile",
+  "heard": "smil",
+  "ratio": 0.89,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "le": {
+  "text": "le",
+  "heard": "Lå.",
+  "ratio": 0.5,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": false
+ },
+ "gråte": {
+  "text": "gråte",
+  "heard": "Gråte.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "kjenne": {
+  "text": "kjenne",
+  "heard": "Hjenne.",
+  "ratio": 0.83,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "lukte": {
+  "text": "lukte",
+  "heard": "Lykte.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "smake": {
+  "text": "smake",
+  "heard": "smaker",
+  "ratio": 0.91,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "meg": {
+  "text": "meg",
+  "heard": "Meg.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "deg": {
+  "text": "deg",
+  "heard": "Daeg.",
+  "ratio": 0.86,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "ham": {
+  "text": "ham",
+  "heard": "Ham.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "henne": {
+  "text": "henne",
+  "heard": "Henne.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "oss": {
+  "text": "oss",
+  "heard": "Ost,",
+  "ratio": 0.67,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "dere": {
+  "text": "dere",
+  "heard": "Dere.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "dem": {
+  "text": "dem",
+  "heard": "dem",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "hun": {
+  "text": "hun",
+  "heard": "Hun.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "de": {
+  "text": "de",
+  "heard": "der",
+  "ratio": 0.8,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "min": {
+  "text": "min",
+  "heard": "min",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "din": {
+  "text": "din",
+  "heard": "din.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "hans": {
+  "text": "hans",
+  "heard": "Hans.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "hennes": {
+  "text": "hennes",
+  "heard": "Hennes.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "vår": {
+  "text": "vår",
+  "heard": "vor",
+  "ratio": 0.67,
+  "dur": 1.44,
+  "tries": 1,
+  "ok": true
+ },
+ "deres": {
+  "text": "deres",
+  "heard": "Deres.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "denne": {
+  "text": "denne",
+  "heard": "denne.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "dette": {
+  "text": "dette",
+  "heard": "Dette.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "den": {
+  "text": "den",
+  "heard": "dem.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "hvilken": {
+  "text": "hvilken",
+  "heard": "Hvilken",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "hvor mange": {
+  "text": "hvor mange",
+  "heard": "hvor mange.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "hvor mye": {
+  "text": "hvor mye",
+  "heard": "Vur mye.",
+  "ratio": 0.8,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "hva heter": {
+  "text": "hva heter",
+  "heard": "Hva heter?",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "hvem er det": {
+  "text": "hvem er det",
+  "heard": "Hvem er det?",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 2,
+  "ok": true
+ },
+ "og": {
+  "text": "og",
+  "heard": "Og",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "eller": {
+  "text": "eller",
+  "heard": "eller",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "men": {
+  "text": "men",
+  "heard": "men",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "fordi": {
+  "text": "fordi",
+  "heard": "for de",
+  "ratio": 0.73,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "hvis": {
+  "text": "hvis",
+  "heard": "Visst.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "også": {
+  "text": "også",
+  "heard": "også",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": true
+ },
+ "bare": {
+  "text": "bare",
+  "heard": "bare",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "veldig": {
+  "text": "veldig",
+  "heard": "Veldig.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "litt": {
+  "text": "litt",
+  "heard": "Litt.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "alltid": {
+  "text": "alltid",
+  "heard": "Altid.",
+  "ratio": 0.91,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "aldri": {
+  "text": "aldri",
+  "heard": "Aldri.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "ofte": {
+  "text": "ofte",
+  "heard": "Ofte.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "noen ganger": {
+  "text": "noen ganger",
+  "heard": "Noen gang jeg.",
+  "ratio": 0.83,
+  "dur": 1.02,
+  "tries": 3,
+  "ok": true
+ },
+ "snart": {
+  "text": "snart",
+  "heard": "Smart.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "til": {
+  "text": "til",
+  "heard": "til.",
+  "ratio": 1.0,
+  "dur": 0.42,
+  "tries": 1,
+  "ok": true
+ },
+ "fra": {
+  "text": "fra",
+  "heard": "fra.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": true
+ },
+ "av": {
+  "text": "av",
+  "heard": "av",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "for": {
+  "text": "for",
+  "heard": "Fore.",
+  "ratio": 0.86,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "om": {
+  "text": "om",
+  "heard": "Om.",
+  "ratio": 1.0,
+  "dur": 0.46,
+  "tries": 1,
+  "ok": true
+ },
+ "uten": {
+  "text": "uten",
+  "heard": "uten.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "her": {
+  "text": "her",
+  "heard": "her",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "der": {
+  "text": "der",
+  "heard": "Daher",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "brød": {
+  "text": "brød",
+  "heard": "Brat.",
+  "ratio": 0.5,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": false
+ },
+ "brødskive": {
+  "text": "brødskive",
+  "heard": "Brødskive.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "rundstykke": {
+  "text": "rundstykke",
+  "heard": "Rundstykke.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "knekkebrød": {
+  "text": "knekkebrød",
+  "heard": "Knäkkebrød.",
+  "ratio": 0.9,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "smør": {
+  "text": "smør",
+  "heard": "Smør.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "ost": {
+  "text": "ost",
+  "heard": "Ost.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "egg": {
+  "text": "egg",
+  "heard": "Egg.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "skinke": {
+  "text": "skinke",
+  "heard": "Synke.",
+  "ratio": 0.73,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "salami": {
+  "text": "salami",
+  "heard": "Salam.",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "leverpostei": {
+  "text": "leverpostei",
+  "heard": "lever på steg.",
+  "ratio": 0.75,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "syltetøy": {
+  "text": "syltetøy",
+  "heard": "Sylteteg.",
+  "ratio": 0.75,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "honning": {
+  "text": "honning",
+  "heard": "Honning.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "peanøttsmør": {
+  "text": "peanøttsmør",
+  "heard": "En nødt smør.",
+  "ratio": 0.7,
+  "dur": 1.07,
+  "tries": 2,
+  "ok": true
+ },
+ "nugatti": {
+  "text": "nugatti",
+  "heard": "Nygattig.",
+  "ratio": 0.8,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "müsli": {
+  "text": "müsli",
+  "heard": "musli",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "frokostblanding": {
+  "text": "frokostblanding",
+  "heard": "frokkostblanding.",
+  "ratio": 0.97,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "havregrøt": {
+  "text": "havregrøt",
+  "heard": "Havregrøt.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "yoghurt": {
+  "text": "yoghurt",
+  "heard": "jogurt,",
+  "ratio": 0.77,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "pannekaker": {
+  "text": "pannekaker",
+  "heard": "pannekaker.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "vafler": {
+  "text": "vafler",
+  "heard": "vafler.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "toast": {
+  "text": "toast",
+  "heard": "tost.",
+  "ratio": 0.89,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "matpakke": {
+  "text": "matpakke",
+  "heard": "Mått pakke.",
+  "ratio": 0.78,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "frokost": {
+  "text": "frokost",
+  "heard": "Frokkost.",
+  "ratio": 0.93,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "lunsj": {
+  "text": "lunsj",
+  "heard": "Lins.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "kaviar": {
+  "text": "kaviar",
+  "heard": "Kaviar.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "middag": {
+  "text": "middag",
+  "heard": "middag.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "kjøtt": {
+  "text": "kjøtt",
+  "heard": "Kjett.",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "kjøttkaker": {
+  "text": "kjøttkaker",
+  "heard": "Kjøttkaker.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "pølse": {
+  "text": "pølse",
+  "heard": "helse,",
+  "ratio": 0.6,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "bacon": {
+  "text": "bacon",
+  "heard": "bacon.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "kylling": {
+  "text": "kylling",
+  "heard": "kylling",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "fisk": {
+  "text": "fisk",
+  "heard": "Fisk.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "fiskepinner": {
+  "text": "fiskepinner",
+  "heard": "Fiskepinner.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "laks": {
+  "text": "laks",
+  "heard": "Laks.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "reker": {
+  "text": "reker",
+  "heard": "streker,",
+  "ratio": 0.83,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "pasta": {
+  "text": "pasta",
+  "heard": "pasta.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "spaghetti": {
+  "text": "spaghetti",
+  "heard": "Spagetti.",
+  "ratio": 0.94,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "lasagne": {
+  "text": "lasagne",
+  "heard": "Lassanje.",
+  "ratio": 0.8,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "ris": {
+  "text": "ris",
+  "heard": "Gris.",
+  "ratio": 0.86,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "poteter": {
+  "text": "poteter",
+  "heard": "poteter.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "potetmos": {
+  "text": "potetmos",
+  "heard": "fått et mos.",
+  "ratio": 0.63,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "pommes frites": {
+  "text": "pommes frites",
+  "heard": "Thomas Frites.",
+  "ratio": 0.77,
+  "dur": 1.76,
+  "tries": 1,
+  "ok": true
+ },
+ "saus": {
+  "text": "saus",
+  "heard": "SAUS",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "suppe": {
+  "text": "suppe",
+  "heard": "Super.",
+  "ratio": 0.8,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "pizza": {
+  "text": "pizza",
+  "heard": "Pizza.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "hamburger": {
+  "text": "hamburger",
+  "heard": "Hamburger.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "taco": {
+  "text": "taco",
+  "heard": "Takk.",
+  "ratio": 0.5,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": false
+ },
+ "nudler": {
+  "text": "nudler",
+  "heard": "Nytler.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "salat": {
+  "text": "salat",
+  "heard": "Salat.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "omelett": {
+  "text": "omelett",
+  "heard": "Omelett.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "gryte": {
+  "text": "gryte",
+  "heard": "gryte.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 2,
+  "ok": true
+ },
+ "lapskaus": {
+  "text": "lapskaus",
+  "heard": "Lapska oss.",
+  "ratio": 0.78,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "baked beans": {
+  "text": "baked beans",
+  "heard": "bak et beans.",
+  "ratio": 0.87,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "frukt": {
+  "text": "frukt",
+  "heard": "Frukt.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "eple": {
+  "text": "eple",
+  "heard": "Eple.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "banan": {
+  "text": "banan",
+  "heard": "banan,",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "appelsin": {
+  "text": "appelsin",
+  "heard": "Appelsinn.",
+  "ratio": 0.94,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "pære": {
+  "text": "pære",
+  "heard": "Herre.",
+  "ratio": 0.44,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": false
+ },
+ "druer": {
+  "text": "druer",
+  "heard": "gruer.",
+  "ratio": 0.8,
+  "dur": 0.74,
+  "tries": 3,
+  "ok": true
+ },
+ "jordbær": {
+  "text": "jordbær",
+  "heard": "Jordbar.",
+  "ratio": 0.86,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "blåbær": {
+  "text": "blåbær",
+  "heard": "Blåbær.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "bringebær": {
+  "text": "bringebær",
+  "heard": "bringe bare.",
+  "ratio": 0.8,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "vannmelon": {
+  "text": "vannmelon",
+  "heard": "vanmelen.",
+  "ratio": 0.82,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "melon": {
+  "text": "melon",
+  "heard": "mel.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "fersken": {
+  "text": "fersken",
+  "heard": "Hersken.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "plomme": {
+  "text": "plomme",
+  "heard": "Plomme.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "ananas": {
+  "text": "ananas",
+  "heard": "Ananas.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "mango": {
+  "text": "mango",
+  "heard": "Mångo.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sitron": {
+  "text": "sitron",
+  "heard": "sitron,",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "kiwi": {
+  "text": "kiwi",
+  "heard": "Hivy.",
+  "ratio": 0.25,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": false
+ },
+ "kirsebær": {
+  "text": "kirsebær",
+  "heard": "Kyrsber.",
+  "ratio": 0.67,
+  "dur": 1.11,
+  "tries": 3,
+  "ok": true
+ },
+ "tørkede frukter": {
+  "text": "tørkede frukter",
+  "heard": "Tørkede frukter.",
+  "ratio": 1.0,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "nøtter": {
+  "text": "nøtter",
+  "heard": "nøtter",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "mandarin": {
+  "text": "mandarin",
+  "heard": "mandarin,",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "avokado": {
+  "text": "avokado",
+  "heard": "Avokadu.",
+  "ratio": 0.86,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "grønnsaker": {
+  "text": "grønnsaker",
+  "heard": "grønnsaker.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "gulrot": {
+  "text": "gulrot",
+  "heard": "Gulerott.",
+  "ratio": 0.86,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "agurk": {
+  "text": "agurk",
+  "heard": "Agurk.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "tomat": {
+  "text": "tomat",
+  "heard": "tomat.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "paprika": {
+  "text": "paprika",
+  "heard": "paprika.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "salathode": {
+  "text": "salathode",
+  "heard": "Salatode.",
+  "ratio": 0.94,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "brokkoli": {
+  "text": "brokkoli",
+  "heard": "Broccoli.",
+  "ratio": 0.75,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "blomkål": {
+  "text": "blomkål",
+  "heard": "Blomkål.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "løk": {
+  "text": "løk",
+  "heard": "løk.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "mais": {
+  "text": "mais",
+  "heard": "Mais.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "erter": {
+  "text": "erter",
+  "heard": "artter.",
+  "ratio": 0.73,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "bønner": {
+  "text": "bønner",
+  "heard": "Bønner.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "sopp": {
+  "text": "sopp",
+  "heard": "Sopp.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "kål": {
+  "text": "kål",
+  "heard": "Hål.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "potet": {
+  "text": "potet",
+  "heard": "Potett.",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "squash": {
+  "text": "squash",
+  "heard": "Squash.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "reddik": {
+  "text": "reddik",
+  "heard": "Veddik.",
+  "ratio": 0.83,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "spinat": {
+  "text": "spinat",
+  "heard": "Spinat.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "selleri": {
+  "text": "selleri",
+  "heard": "Seleri.",
+  "ratio": 0.92,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "kake": {
+  "text": "kake",
+  "heard": "Kake.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bolle": {
+  "text": "bolle",
+  "heard": "bolle",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "kjeks": {
+  "text": "kjeks",
+  "heard": "Sex.",
+  "ratio": 0.25,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": false
+ },
+ "sjokolade": {
+  "text": "sjokolade",
+  "heard": "sjokolade",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "godteri": {
+  "text": "godteri",
+  "heard": "gutteri.",
+  "ratio": 0.71,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": true
+ },
+ "potetgull": {
+  "text": "potetgull",
+  "heard": "trottet gull.",
+  "ratio": 0.76,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "popcorn": {
+  "text": "popcorn",
+  "heard": "Popcorn.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "is": {
+  "text": "is",
+  "heard": "Ease.",
+  "ratio": 0.33,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": false
+ },
+ "iskrem": {
+  "text": "iskrem",
+  "heard": "iskrem.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "lakris": {
+  "text": "lakris",
+  "heard": "La kris.",
+  "ratio": 0.92,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "sjokoladekake": {
+  "text": "sjokoladekake",
+  "heard": "sjokoladekake",
+  "ratio": 1.0,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "muffins": {
+  "text": "muffins",
+  "heard": "Muffins.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "smågodt": {
+  "text": "smågodt",
+  "heard": "Små godt.",
+  "ratio": 0.93,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "tyggegummi": {
+  "text": "tyggegummi",
+  "heard": "Tiddi gømme.",
+  "ratio": 0.38,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": false
+ },
+ "dessert": {
+  "text": "dessert",
+  "heard": "er sert.",
+  "ratio": 0.71,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "rosiner": {
+  "text": "rosiner",
+  "heard": "russiiner.",
+  "ratio": 0.75,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "kveldsmat": {
+  "text": "kveldsmat",
+  "heard": "kveldsmatt,",
+  "ratio": 0.95,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "mellommåltid": {
+  "text": "mellommåltid",
+  "heard": "Mell om måltid.",
+  "ratio": 0.92,
+  "dur": 1.53,
+  "tries": 2,
+  "ok": true
+ },
+ "tallerken": {
+  "text": "tallerken",
+  "heard": "tallerken.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "skål": {
+  "text": "skål",
+  "heard": "Skål!",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "kniv": {
+  "text": "kniv",
+  "heard": "Niv.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "gaffel": {
+  "text": "gaffel",
+  "heard": "Gaffel.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": true
+ },
+ "skje": {
+  "text": "skje",
+  "heard": "Share.",
+  "ratio": 0.44,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": false
+ },
+ "bestikk": {
+  "text": "bestikk",
+  "heard": "bestik",
+  "ratio": 0.92,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "serviett": {
+  "text": "serviett",
+  "heard": "Serviett.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 2,
+  "ok": true
+ },
+ "dekke bordet": {
+  "text": "dekke bordet",
+  "heard": "Dekke bordet.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "tygge": {
+  "text": "tygge",
+  "heard": "Tiggje.",
+  "ratio": 0.73,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "svelge": {
+  "text": "svelge",
+  "heard": "Svelge.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "skjære": {
+  "text": "skjære",
+  "heard": "Shire.",
+  "ratio": 0.55,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": false
+ },
+ "nok": {
+  "text": "nok",
+  "heard": "nok.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "god": {
+  "text": "god",
+  "heard": "Gu.",
+  "ratio": 0.4,
+  "dur": 0.6,
+  "tries": 2,
+  "ok": false
+ },
+ "salt": {
+  "text": "salt",
+  "heard": "Salt.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "søt": {
+  "text": "søt",
+  "heard": "Søt.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 2,
+  "ok": true
+ },
+ "sur": {
+  "text": "sur",
+  "heard": "Sør.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "sterk": {
+  "text": "sterk",
+  "heard": "Sterk.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "vann": {
+  "text": "vann",
+  "heard": "Wann?",
+  "ratio": 0.75,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "melk": {
+  "text": "melk",
+  "heard": "melk",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "juice": {
+  "text": "juice",
+  "heard": "Jus.",
+  "ratio": 0.5,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": false
+ },
+ "eplejuice": {
+  "text": "eplejuice",
+  "heard": "Epleus.",
+  "ratio": 0.67,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "saft": {
+  "text": "saft",
+  "heard": "saft",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "brus": {
+  "text": "brus",
+  "heard": "Brys.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "kaffe": {
+  "text": "kaffe",
+  "heard": "taffe.",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "te": {
+  "text": "te",
+  "heard": "Takk.",
+  "ratio": 0.33,
+  "dur": 0.42,
+  "tries": 3,
+  "ok": false
+ },
+ "smoothie": {
+  "text": "smoothie",
+  "heard": "Smoothie.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "milkshake": {
+  "text": "milkshake",
+  "heard": "Milk shake.",
+  "ratio": 0.95,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "kullsyre": {
+  "text": "kullsyre",
+  "heard": "Kylssyre.",
+  "ratio": 0.75,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "isbiter": {
+  "text": "isbiter",
+  "heard": "isbyter.",
+  "ratio": 0.86,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "kopp": {
+  "text": "kopp",
+  "heard": "Hopp.",
+  "ratio": 0.75,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "glass": {
+  "text": "glass",
+  "heard": "Glass.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "flaske": {
+  "text": "flaske",
+  "heard": "Flaske.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "krus": {
+  "text": "krus",
+  "heard": "Frius.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "sugerør": {
+  "text": "sugerør",
+  "heard": "suger her,",
+  "ratio": 0.75,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "bukse": {
+  "text": "bukse",
+  "heard": "bukse,",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "genser": {
+  "text": "genser",
+  "heard": "genser.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "t-skjorte": {
+  "text": "t-skjorte",
+  "heard": "sjutte.",
+  "ratio": 0.43,
+  "dur": 1.07,
+  "tries": 2,
+  "ok": false
+ },
+ "skjorte": {
+  "text": "skjorte",
+  "heard": "Skål.",
+  "ratio": 0.36,
+  "dur": 0.88,
+  "tries": 2,
+  "ok": false
+ },
+ "kjole": {
+  "text": "kjole",
+  "heard": "Sjule.",
+  "ratio": 0.6,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "skjørt": {
+  "text": "skjørt",
+  "heard": "Kjert.",
+  "ratio": 0.73,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "jakke": {
+  "text": "jakke",
+  "heard": "Jakke.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "regnjakke": {
+  "text": "regnjakke",
+  "heard": "Ringjakke.",
+  "ratio": 0.78,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "vinterjakke": {
+  "text": "vinterjakke",
+  "heard": "Vinterjakke.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "lue": {
+  "text": "lue",
+  "heard": "Lige det.",
+  "ratio": 0.36,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "votter": {
+  "text": "votter",
+  "heard": "våtter",
+  "ratio": 0.83,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "hansker": {
+  "text": "hansker",
+  "heard": "Hanske.",
+  "ratio": 0.92,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "skjerf": {
+  "text": "skjerf",
+  "heard": "Serif",
+  "ratio": 0.73,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "sko": {
+  "text": "sko",
+  "heard": "Skål.",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "støvler": {
+  "text": "støvler",
+  "heard": "Størbley.",
+  "ratio": 0.67,
+  "dur": 0.88,
+  "tries": 3,
+  "ok": true
+ },
+ "tøfler": {
+  "text": "tøfler",
+  "heard": "Tøffler.",
+  "ratio": 0.92,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "sokker": {
+  "text": "sokker",
+  "heard": "Såkker.",
+  "ratio": 0.83,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "strømper": {
+  "text": "strømper",
+  "heard": "strømper",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "undertøy": {
+  "text": "undertøy",
+  "heard": "Undertekker!",
+  "ratio": 0.63,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "pyjamas": {
+  "text": "pyjamas",
+  "heard": "i amass.",
+  "ratio": 0.57,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": false
+ },
+ "badetøy": {
+  "text": "badetøy",
+  "heard": "badetøy.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 2,
+  "ok": true
+ },
+ "belte": {
+  "text": "belte",
+  "heard": "belte",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "caps": {
+  "text": "caps",
+  "heard": "caps.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 3,
+  "ok": true
+ },
+ "veske": {
+  "text": "veske",
+  "heard": "Væske.",
+  "ratio": 0.8,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "sekk": {
+  "text": "sekk",
+  "heard": "Sek.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "klokke": {
+  "text": "klokke",
+  "heard": "Klokke.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "smykke": {
+  "text": "smykke",
+  "heard": "Smykke.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "dress": {
+  "text": "dress",
+  "heard": "Dress.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "seng": {
+  "text": "seng",
+  "heard": "Seng.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "stol": {
+  "text": "stol",
+  "heard": "Stul.",
+  "ratio": 0.75,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "bord": {
+  "text": "bord",
+  "heard": "bur",
+  "ratio": 0.57,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": false
+ },
+ "sofa": {
+  "text": "sofa",
+  "heard": "Sofa.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "skap": {
+  "text": "skap",
+  "heard": "Skarp.",
+  "ratio": 0.89,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "hylle": {
+  "text": "hylle",
+  "heard": "Hylle.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "lampe": {
+  "text": "lampe",
+  "heard": "Lampe.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "teppe": {
+  "text": "teppe",
+  "heard": "Heppe!",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "pute": {
+  "text": "pute",
+  "heard": "ut.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "dyne": {
+  "text": "dyne",
+  "heard": "D, ne?",
+  "ratio": 0.75,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": true
+ },
+ "laken": {
+  "text": "laken",
+  "heard": "laken.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "gardin": {
+  "text": "gardin",
+  "heard": "Dardine.",
+  "ratio": 0.77,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "bilde": {
+  "text": "bilde",
+  "heard": "bilder.",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "dør": {
+  "text": "dør",
+  "heard": "Dør.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "vindu": {
+  "text": "vindu",
+  "heard": "Vindu.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "trapp": {
+  "text": "trapp",
+  "heard": "strapp.",
+  "ratio": 0.91,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": true
+ },
+ "heis": {
+  "text": "heis",
+  "heard": "Heis.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "lys": {
+  "text": "lys",
+  "heard": "Lys.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": true
+ },
+ "radio": {
+  "text": "radio",
+  "heard": "Radio.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "fjernkontroll": {
+  "text": "fjernkontroll",
+  "heard": "Fjernkontroll.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "nøkkel": {
+  "text": "nøkkel",
+  "heard": "Nøkkel.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "kjøleskap": {
+  "text": "kjøleskap",
+  "heard": "kjøleskap,",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "fryser": {
+  "text": "fryser",
+  "heard": "friser.",
+  "ratio": 0.83,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "komfyr": {
+  "text": "komfyr",
+  "heard": "kom fyr.",
+  "ratio": 0.92,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "ovn": {
+  "text": "ovn",
+  "heard": "On",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "mikrobølgeovn": {
+  "text": "mikrobølgeovn",
+  "heard": "mikrobølgåm.",
+  "ratio": 0.75,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "oppvaskmaskin": {
+  "text": "oppvaskmaskin",
+  "heard": "oppwaskmaskine.",
+  "ratio": 0.89,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "vask": {
+  "text": "vask",
+  "heard": "Vask.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "kjele": {
+  "text": "kjele",
+  "heard": "Heller!",
+  "ratio": 0.55,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": false
+ },
+ "stekepanne": {
+  "text": "stekepanne",
+  "heard": "stek i panne.",
+  "ratio": 0.82,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "vannkoker": {
+  "text": "vannkoker",
+  "heard": "Vann koker.",
+  "ratio": 0.95,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "kaffetrakter": {
+  "text": "kaffetrakter",
+  "heard": "kaffetrakter.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "brødrister": {
+  "text": "brødrister",
+  "heard": "Brødrister.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "boks": {
+  "text": "boks",
+  "heard": "Boks.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 3,
+  "ok": true
+ },
+ "søppel": {
+  "text": "søppel",
+  "heard": "Søppel.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "søppelspann": {
+  "text": "søppelspann",
+  "heard": "Søppelspann.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "oppvask": {
+  "text": "oppvask",
+  "heard": "oppvaske.",
+  "ratio": 0.93,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "badekar": {
+  "text": "badekar",
+  "heard": "badikar.",
+  "ratio": 0.86,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "vaskemaskin": {
+  "text": "vaskemaskin",
+  "heard": "vaskemaskin.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "tørketrommel": {
+  "text": "tørketrommel",
+  "heard": "Terke trommel.",
+  "ratio": 0.88,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "vaskepulver": {
+  "text": "vaskepulver",
+  "heard": "vaskepulver,",
+  "ratio": 1.0,
+  "dur": 1.21,
+  "tries": 1,
+  "ok": true
+ },
+ "støvsuger": {
+  "text": "støvsuger",
+  "heard": "Støv suger.",
+  "ratio": 0.95,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "kost": {
+  "text": "kost",
+  "heard": "kost",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "mopp": {
+  "text": "mopp",
+  "heard": "hopp",
+  "ratio": 0.75,
+  "dur": 0.46,
+  "tries": 1,
+  "ok": true
+ },
+ "spann": {
+  "text": "spann",
+  "heard": "Spann.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "klesvask": {
+  "text": "klesvask",
+  "heard": "hlesvask.",
+  "ratio": 0.88,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "skittentøy": {
+  "text": "skittentøy",
+  "heard": "Fittentøy.",
+  "ratio": 0.84,
+  "dur": 1.35,
+  "tries": 1,
+  "ok": true
+ },
+ "strykejern": {
+  "text": "strykejern",
+  "heard": "Strykjærn.",
+  "ratio": 0.84,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "rent": {
+  "text": "rent",
+  "heard": "Rent.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "skittent": {
+  "text": "skittent",
+  "heard": "Sittent.",
+  "ratio": 0.93,
+  "dur": 1.02,
+  "tries": 2,
+  "ok": true
+ },
+ "støvsuge": {
+  "text": "støvsuge",
+  "heard": "Størv suge.",
+  "ratio": 0.89,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "hjem": {
+  "text": "hjem",
+  "heard": "Jem.",
+  "ratio": 0.86,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "rommet mitt": {
+  "text": "rommet mitt",
+  "heard": "i rommet nytt.",
+  "ratio": 0.75,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "stue": {
+  "text": "stue",
+  "heard": "Stu.",
+  "ratio": 0.86,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "kjøkken": {
+  "text": "kjøkken",
+  "heard": "Kjøkken.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bad": {
+  "text": "bad",
+  "heard": "bad,",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "gang": {
+  "text": "gang",
+  "heard": "gang.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "hage": {
+  "text": "hage",
+  "heard": "Ha gje.",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "balkong": {
+  "text": "balkong",
+  "heard": "balkong",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "kjeller": {
+  "text": "kjeller",
+  "heard": "Kjeller.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "garasje": {
+  "text": "garasje",
+  "heard": "garashe.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "spisestue": {
+  "text": "spisestue",
+  "heard": "spiser stue",
+  "ratio": 0.9,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "ute": {
+  "text": "ute",
+  "heard": "ute.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "inne": {
+  "text": "inne",
+  "heard": "inne.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "avlastning": {
+  "text": "avlastning",
+  "heard": "avlastning.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "bofellesskap": {
+  "text": "bofellesskap",
+  "heard": "Bofelle ska",
+  "ratio": 0.87,
+  "dur": 1.21,
+  "tries": 1,
+  "ok": true
+ },
+ "butikk": {
+  "text": "butikk",
+  "heard": "butikk.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "kafé": {
+  "text": "kafé",
+  "heard": "Caffé.",
+  "ratio": 0.67,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "restaurant": {
+  "text": "restaurant",
+  "heard": "Restaurant.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "bibliotek": {
+  "text": "bibliotek",
+  "heard": "Bibliotek.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "kino": {
+  "text": "kino",
+  "heard": "Hino.",
+  "ratio": 0.75,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "svømmehall": {
+  "text": "svømmehall",
+  "heard": "Svømmhall.",
+  "ratio": 0.95,
+  "dur": 1.21,
+  "tries": 1,
+  "ok": true
+ },
+ "park": {
+  "text": "park",
+  "heard": "Hark.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "lekeplass": {
+  "text": "lekeplass",
+  "heard": "lekeplass.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "kirke": {
+  "text": "kirke",
+  "heard": "kirkke",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "bank": {
+  "text": "bank",
+  "heard": "bank.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "postkontor": {
+  "text": "postkontor",
+  "heard": "postkontor.",
+  "ratio": 1.0,
+  "dur": 1.21,
+  "tries": 1,
+  "ok": true
+ },
+ "busstopp": {
+  "text": "busstopp",
+  "heard": "Bist stopp.",
+  "ratio": 0.78,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "stasjon": {
+  "text": "stasjon",
+  "heard": "stasjon.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "flyplass": {
+  "text": "flyplass",
+  "heard": "Flytklass.",
+  "ratio": 0.82,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "museum": {
+  "text": "museum",
+  "heard": "museum",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "teater": {
+  "text": "teater",
+  "heard": "teater.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "torget": {
+  "text": "torget",
+  "heard": "Target.",
+  "ratio": 0.83,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "hotell": {
+  "text": "hotell",
+  "heard": "Hotel.",
+  "ratio": 0.91,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "gate": {
+  "text": "gate",
+  "heard": "Daarte.",
+  "ratio": 0.6,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "kjøpesenter": {
+  "text": "kjøpesenter",
+  "heard": "Kjøpesenter.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "bensinstasjon": {
+  "text": "bensinstasjon",
+  "heard": "bensinstasjon,",
+  "ratio": 1.0,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "hytte": {
+  "text": "hytte",
+  "heard": "Hytte.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "telt": {
+  "text": "telt",
+  "heard": "Helt.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "strand": {
+  "text": "strand",
+  "heard": "Strand.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "fjell": {
+  "text": "fjell",
+  "heard": "fell",
+  "ratio": 0.89,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "skog": {
+  "text": "skog",
+  "heard": "Skog.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "innsjø": {
+  "text": "innsjø",
+  "heard": "Innser.",
+  "ratio": 0.67,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "elv": {
+  "text": "elv",
+  "heard": "Elv.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 3,
+  "ok": true
+ },
+ "hav": {
+  "text": "hav",
+  "heard": "Hav",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "gård": {
+  "text": "gård",
+  "heard": "Gord.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "camping": {
+  "text": "camping",
+  "heard": "Kamping.",
+  "ratio": 0.86,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sti": {
+  "text": "sti",
+  "heard": "Sti.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bål": {
+  "text": "bål",
+  "heard": "Bål.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "grillplass": {
+  "text": "grillplass",
+  "heard": "Grillplass.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "utsikt": {
+  "text": "utsikt",
+  "heard": "Utsikt.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "fyrtårn": {
+  "text": "fyrtårn",
+  "heard": "Fyrtorn.",
+  "ratio": 0.86,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "fiske": {
+  "text": "fiske",
+  "heard": "fiske.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "reise": {
+  "text": "reise",
+  "heard": "reise.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "koffert": {
+  "text": "koffert",
+  "heard": "Koffert.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "pass": {
+  "text": "pass",
+  "heard": "Pass.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "billett": {
+  "text": "billett",
+  "heard": "bilet.",
+  "ratio": 0.83,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "kart": {
+  "text": "kart",
+  "heard": "Kart.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "bil": {
+  "text": "bil",
+  "heard": "Bill",
+  "ratio": 0.86,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "buss": {
+  "text": "buss",
+  "heard": "Bus.",
+  "ratio": 0.86,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": true
+ },
+ "tog": {
+  "text": "tog",
+  "heard": "Tog.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "trikk": {
+  "text": "trikk",
+  "heard": "Surikki.",
+  "ratio": 0.67,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": true
+ },
+ "t-bane": {
+  "text": "t-bane",
+  "heard": "E-bane.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sykkel": {
+  "text": "sykkel",
+  "heard": "sikker.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "moped": {
+  "text": "moped",
+  "heard": "Moped.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "motorsykkel": {
+  "text": "motorsykkel",
+  "heard": "Motosikkel.",
+  "ratio": 0.86,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "fly": {
+  "text": "fly",
+  "heard": "fløy.",
+  "ratio": 0.86,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "helikopter": {
+  "text": "helikopter",
+  "heard": "Helikopter.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "båt": {
+  "text": "båt",
+  "heard": "båt,",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "ferge": {
+  "text": "ferge",
+  "heard": "Farge.",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "skip": {
+  "text": "skip",
+  "heard": "Skip.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "drosje": {
+  "text": "drosje",
+  "heard": "Drosser.",
+  "ratio": 0.77,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "lastebil": {
+  "text": "lastebil",
+  "heard": "Lastebil.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "traktor": {
+  "text": "traktor",
+  "heard": "Traktor.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "kjøre": {
+  "text": "kjøre",
+  "heard": "Kjøre.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "sykle": {
+  "text": "sykle",
+  "heard": "Sikre.",
+  "ratio": 0.6,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "sette seg": {
+  "text": "sette seg",
+  "heard": "Set the side.",
+  "ratio": 0.76,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "sikkerhetsbelte": {
+  "text": "sikkerhetsbelte",
+  "heard": "Sikkerhetsbelte.",
+  "ratio": 1.0,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "holdeplass": {
+  "text": "holdeplass",
+  "heard": "holde plass.",
+  "ratio": 0.95,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "vei": {
+  "text": "vei",
+  "heard": "Bye!",
+  "ratio": 0.33,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "bro": {
+  "text": "bro",
+  "heard": "Bro.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "parkering": {
+  "text": "parkering",
+  "heard": "parkering.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 3,
+  "ok": true
+ },
+ "skole": {
+  "text": "skole",
+  "heard": "skole.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "barnehage": {
+  "text": "barnehage",
+  "heard": "barnehage.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 2,
+  "ok": true
+ },
+ "klasse": {
+  "text": "klasse",
+  "heard": "klasse.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "lekser": {
+  "text": "lekser",
+  "heard": "lekser",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "pult": {
+  "text": "pult",
+  "heard": "pult",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 2,
+  "ok": true
+ },
+ "penn": {
+  "text": "penn",
+  "heard": "hen.",
+  "ratio": 0.57,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": false
+ },
+ "blyant": {
+  "text": "blyant",
+  "heard": "Brillant!",
+  "ratio": 0.71,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "viskelær": {
+  "text": "viskelær",
+  "heard": "Viskelær.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "saks": {
+  "text": "saks",
+  "heard": "Sucks.",
+  "ratio": 0.67,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "lim": {
+  "text": "lim",
+  "heard": "Limm.",
+  "ratio": 0.86,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "tavle": {
+  "text": "tavle",
+  "heard": "Tavle.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bok": {
+  "text": "bok",
+  "heard": "Bok.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "skrivebok": {
+  "text": "skrivebok",
+  "heard": "skrivebok,",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "matte": {
+  "text": "matte",
+  "heard": "matte",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "gym": {
+  "text": "gym",
+  "heard": "Gim.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "musikktime": {
+  "text": "musikktime",
+  "heard": "Musikteame.",
+  "ratio": 0.8,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "friminutt": {
+  "text": "friminutt",
+  "heard": "3 minutt.",
+  "ratio": 0.71,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "samling": {
+  "text": "samling",
+  "heard": "Samling.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "sfo": {
+  "text": "sfo",
+  "heard": "Så.",
+  "ratio": 0.4,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": false
+ },
+ "jobb": {
+  "text": "jobb",
+  "heard": "Jobb.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "kontor": {
+  "text": "kontor",
+  "heard": "kontur.",
+  "ratio": 0.83,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "møte": {
+  "text": "møte",
+  "heard": "Møte.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "pause": {
+  "text": "pause",
+  "heard": "Hauser.",
+  "ratio": 0.73,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "kollega": {
+  "text": "kollega",
+  "heard": "kollega.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "dagsenter": {
+  "text": "dagsenter",
+  "heard": "DAKSenter.",
+  "ratio": 0.89,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "verksted": {
+  "text": "verksted",
+  "heard": "Merkstedt.",
+  "ratio": 0.82,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "verktøy": {
+  "text": "verktøy",
+  "heard": "Verktøy.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "hammer": {
+  "text": "hammer",
+  "heard": "Hammer.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "skrutrekker": {
+  "text": "skrutrekker",
+  "heard": "Skru trekker.",
+  "ratio": 0.96,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "datamaskin": {
+  "text": "datamaskin",
+  "heard": "datamaskin.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "telefon": {
+  "text": "telefon",
+  "heard": "Telefon.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "e-post": {
+  "text": "e-post",
+  "heard": "e-post.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "lønn": {
+  "text": "lønn",
+  "heard": "Lenn.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "arbeidsklær": {
+  "text": "arbeidsklær",
+  "heard": "arbeidskler.",
+  "ratio": 0.91,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "hjelm": {
+  "text": "hjelm",
+  "heard": "Hjell.",
+  "ratio": 0.8,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "spille": {
+  "text": "spille",
+  "heard": "Spille.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "brettspill": {
+  "text": "brettspill",
+  "heard": "bredt spill.",
+  "ratio": 0.86,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "kortspill": {
+  "text": "kortspill",
+  "heard": "Kortspill.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "puslespill": {
+  "text": "puslespill",
+  "heard": "pusselspill.",
+  "ratio": 0.86,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "klosser": {
+  "text": "klosser",
+  "heard": "klosser.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "bamse": {
+  "text": "bamse",
+  "heard": "Bamsa.",
+  "ratio": 0.8,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "leker": {
+  "text": "leker",
+  "heard": "Leker.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "ball": {
+  "text": "ball",
+  "heard": "Ball.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "bobler": {
+  "text": "bobler",
+  "heard": "Boble.",
+  "ratio": 0.91,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "trampoline": {
+  "text": "trampoline",
+  "heard": "trampolinen,",
+  "ratio": 0.95,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "sklie": {
+  "text": "sklie",
+  "heard": "Sklee.",
+  "ratio": 0.8,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "gjemsel": {
+  "text": "gjemsel",
+  "heard": "Jemsel.",
+  "ratio": 0.92,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "terning": {
+  "text": "terning",
+  "heard": "turning.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "lego": {
+  "text": "lego",
+  "heard": "Lego",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "leire": {
+  "text": "leire",
+  "heard": "Lære.",
+  "ratio": 0.67,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "se på fugler": {
+  "text": "se på fugler",
+  "heard": "Se på fugler.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "hagearbeid": {
+  "text": "hagearbeid",
+  "heard": "hagarbeid,",
+  "ratio": 0.95,
+  "dur": 1.16,
+  "tries": 2,
+  "ok": true
+ },
+ "besøke": {
+  "text": "besøke",
+  "heard": "besøke.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "pakke sekken": {
+  "text": "pakke sekken",
+  "heard": "pakke sekken.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "musikk": {
+  "text": "musikk",
+  "heard": "Musikk.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "synge": {
+  "text": "synge",
+  "heard": "Signe.",
+  "ratio": 0.6,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "danse": {
+  "text": "danse",
+  "heard": "danse,",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "trommer": {
+  "text": "trommer",
+  "heard": "Trommel.",
+  "ratio": 0.86,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "gitar": {
+  "text": "gitar",
+  "heard": "Gitar.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "piano": {
+  "text": "piano",
+  "heard": "Piano.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "fele": {
+  "text": "fele",
+  "heard": "Fjellet.",
+  "ratio": 0.73,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "konsert": {
+  "text": "konsert",
+  "heard": "konsert.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "tegne": {
+  "text": "tegne",
+  "heard": "Heina.",
+  "ratio": 0.4,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "male": {
+  "text": "male",
+  "heard": "male,",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "farge": {
+  "text": "farge",
+  "heard": "Farge.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "perle": {
+  "text": "perle",
+  "heard": "Perle.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "strikke": {
+  "text": "strikke",
+  "heard": "Strikke.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "gå tur": {
+  "text": "gå tur",
+  "heard": "gå tur,",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "svømme": {
+  "text": "svømme",
+  "heard": "Svømme.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "jogge": {
+  "text": "jogge",
+  "heard": "jogge",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "trene": {
+  "text": "trene",
+  "heard": "Trene.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "fotball": {
+  "text": "fotball",
+  "heard": "Furtball.",
+  "ratio": 0.8,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "ski": {
+  "text": "ski",
+  "heard": "Si.",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "skøyter": {
+  "text": "skøyter",
+  "heard": "Føyter.",
+  "ratio": 0.77,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "aking": {
+  "text": "aking",
+  "heard": "Åking.",
+  "ratio": 0.8,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "klatre": {
+  "text": "klatre",
+  "heard": "klatre",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "ri": {
+  "text": "ri",
+  "heard": "Rii.",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "bowling": {
+  "text": "bowling",
+  "heard": "Bowling",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "basketball": {
+  "text": "basketball",
+  "heard": "Basketball.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "tennis": {
+  "text": "tennis",
+  "heard": "Tannis.",
+  "ratio": 0.83,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "yoga": {
+  "text": "yoga",
+  "heard": "Yoga",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "turutstyr": {
+  "text": "turutstyr",
+  "heard": "Tyrut styr.",
+  "ratio": 0.84,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "tv": {
+  "text": "tv",
+  "heard": "TV.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "film": {
+  "text": "film",
+  "heard": "Film.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "nettbrett": {
+  "text": "nettbrett",
+  "heard": "Nettbrett.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "mobil": {
+  "text": "mobil",
+  "heard": "mobil,",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": true
+ },
+ "videospill": {
+  "text": "videospill",
+  "heard": "Videospill.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "musikkspiller": {
+  "text": "musikkspiller",
+  "heard": "Musikk spiller.",
+  "ratio": 0.96,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "bilder": {
+  "text": "bilder",
+  "heard": "bilder.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "ta bilde": {
+  "text": "ta bilde",
+  "heard": "Tabil de.",
+  "ratio": 0.88,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "ringe": {
+  "text": "ringe",
+  "heard": "Ringer.",
+  "ratio": 0.91,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "sende melding": {
+  "text": "sende melding",
+  "heard": "Send melding.",
+  "ratio": 0.96,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "hodetelefoner": {
+  "text": "hodetelefoner",
+  "heard": "hodetelefoner.",
+  "ratio": 1.0,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "lade": {
+  "text": "lade",
+  "heard": "La det.",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "skru opp": {
+  "text": "skru opp",
+  "heard": "Skri opp.",
+  "ratio": 0.88,
+  "dur": 0.93,
+  "tries": 2,
+  "ok": true
+ },
+ "skru ned": {
+  "text": "skru ned",
+  "heard": "Skru ned.",
+  "ratio": 1.0,
+  "dur": 1.35,
+  "tries": 2,
+  "ok": true
+ },
+ "internett": {
+  "text": "internett",
+  "heard": "Internet.",
+  "ratio": 0.94,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "hund": {
+  "text": "hund",
+  "heard": "Und",
+  "ratio": 0.86,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "katt": {
+  "text": "katt",
+  "heard": "Katt.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "kanin": {
+  "text": "kanin",
+  "heard": "Kamin.",
+  "ratio": 0.8,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "hamster": {
+  "text": "hamster",
+  "heard": "Hamster.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "marsvin": {
+  "text": "marsvin",
+  "heard": "Marsvin.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "hest": {
+  "text": "hest",
+  "heard": "Hest.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "ku": {
+  "text": "ku",
+  "heard": "skew.",
+  "ratio": 0.33,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "gris": {
+  "text": "gris",
+  "heard": "Gris.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 2,
+  "ok": true
+ },
+ "sau": {
+  "text": "sau",
+  "heard": "Sao.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "geit": {
+  "text": "geit",
+  "heard": "Geilt.",
+  "ratio": 0.89,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "høne": {
+  "text": "høne",
+  "heard": "Høna.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "and": {
+  "text": "and",
+  "heard": "an.",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "esel": {
+  "text": "esel",
+  "heard": "Æsel.",
+  "ratio": 0.75,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "fugl": {
+  "text": "fugl",
+  "heard": "Føgel.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "dyr": {
+  "text": "dyr",
+  "heard": "dyr",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "ulv": {
+  "text": "ulv",
+  "heard": "Ulf.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "bjørn": {
+  "text": "bjørn",
+  "heard": "Bjørn.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "rev": {
+  "text": "rev",
+  "heard": "Trev.",
+  "ratio": 0.86,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "elg": {
+  "text": "elg",
+  "heard": "Elgi.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "hjort": {
+  "text": "hjort",
+  "heard": "gjort.",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "ekorn": {
+  "text": "ekorn",
+  "heard": "Ekun.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "mus": {
+  "text": "mus",
+  "heard": "Miss",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "hare": {
+  "text": "hare",
+  "heard": "Hare!",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": true
+ },
+ "ugle": {
+  "text": "ugle",
+  "heard": "Ugle.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "ørn": {
+  "text": "ørn",
+  "heard": "Errn?",
+  "ratio": 0.57,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": false
+ },
+ "sel": {
+  "text": "sel",
+  "heard": "Sel",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "hval": {
+  "text": "hval",
+  "heard": "Val.",
+  "ratio": 0.86,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "delfin": {
+  "text": "delfin",
+  "heard": "Delfin?",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "hai": {
+  "text": "hai",
+  "heard": "Hai.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 3,
+  "ok": true
+ },
+ "elefant": {
+  "text": "elefant",
+  "heard": "Elefant.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "løve": {
+  "text": "løve",
+  "heard": "Løver.",
+  "ratio": 0.89,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "tiger": {
+  "text": "tiger",
+  "heard": "Tiggert.",
+  "ratio": 0.83,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "sjiraff": {
+  "text": "sjiraff",
+  "heard": "Shiraf.",
+  "ratio": 0.77,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "ape": {
+  "text": "ape",
+  "heard": "Ape.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "sebra": {
+  "text": "sebra",
+  "heard": "Se bra.",
+  "ratio": 0.91,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "krokodille": {
+  "text": "krokodille",
+  "heard": "krokodille",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "isbjørn": {
+  "text": "isbjørn",
+  "heard": "is bjørn.",
+  "ratio": 0.93,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "pingvin": {
+  "text": "pingvin",
+  "heard": "ting vinn.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "bie": {
+  "text": "bie",
+  "heard": "B.",
+  "ratio": 0.5,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": false
+ },
+ "sommerfugl": {
+  "text": "sommerfugl",
+  "heard": "SOMMERFUGEL",
+  "ratio": 0.95,
+  "dur": 1.21,
+  "tries": 3,
+  "ok": true
+ },
+ "maur": {
+  "text": "maur",
+  "heard": "Maur.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "edderkopp": {
+  "text": "edderkopp",
+  "heard": "Edderkopp.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "mygg": {
+  "text": "mygg",
+  "heard": "Mug.",
+  "ratio": 0.57,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": false
+ },
+ "veps": {
+  "text": "veps",
+  "heard": "Vips.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "flue": {
+  "text": "flue",
+  "heard": "Flue.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "snegle": {
+  "text": "snegle",
+  "heard": "snegle",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "orm": {
+  "text": "orm",
+  "heard": "Orim.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "marihøne": {
+  "text": "marihøne",
+  "heard": "Mari høne.",
+  "ratio": 0.94,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sol": {
+  "text": "sol",
+  "heard": "Sol.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "regn": {
+  "text": "regn",
+  "heard": "Reng.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "snø": {
+  "text": "snø",
+  "heard": "No",
+  "ratio": 0.4,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": false
+ },
+ "vind": {
+  "text": "vind",
+  "heard": "Win.",
+  "ratio": 0.57,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": false
+ },
+ "sky": {
+  "text": "sky",
+  "heard": "Ski.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "tåke": {
+  "text": "tåke",
+  "heard": "Tåke.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "torden": {
+  "text": "torden",
+  "heard": "forden.",
+  "ratio": 0.83,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "lyn": {
+  "text": "lyn",
+  "heard": "Lean",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "regnbue": {
+  "text": "regnbue",
+  "heard": "rainbow,",
+  "ratio": 0.43,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": false
+ },
+ "storm": {
+  "text": "storm",
+  "heard": "Storm.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "himmel": {
+  "text": "himmel",
+  "heard": "Himmel.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "måne": {
+  "text": "måne",
+  "heard": "Mån.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "stjerne": {
+  "text": "stjerne",
+  "heard": "stjerne",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "glatt": {
+  "text": "glatt",
+  "heard": "glatt.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "varmt": {
+  "text": "varmt",
+  "heard": "varmt.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "kaldt": {
+  "text": "kaldt",
+  "heard": "Kalt.",
+  "ratio": 0.89,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "trær": {
+  "text": "trær",
+  "heard": "Serer.",
+  "ratio": 0.44,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "blomst": {
+  "text": "blomst",
+  "heard": "Blomst.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "rose": {
+  "text": "rose",
+  "heard": "ruse.",
+  "ratio": 0.75,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "gress": {
+  "text": "gress",
+  "heard": "Gires.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 3,
+  "ok": true
+ },
+ "blad": {
+  "text": "blad",
+  "heard": "Blad.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "busk": {
+  "text": "busk",
+  "heard": "Bøsk",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "stein": {
+  "text": "stein",
+  "heard": "Stein.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "sand": {
+  "text": "sand",
+  "heard": "Son.",
+  "ratio": 0.57,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": false
+ },
+ "jord": {
+  "text": "jord",
+  "heard": "Jord.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bær": {
+  "text": "bær",
+  "heard": "Bad?",
+  "ratio": 0.33,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": false
+ },
+ "kongle": {
+  "text": "kongle",
+  "heard": "Kongle.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "plante": {
+  "text": "plante",
+  "heard": "plante.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "frø": {
+  "text": "frø",
+  "heard": "Sre.",
+  "ratio": 0.33,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "i dag": {
+  "text": "i dag",
+  "heard": "i dag.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "i morgen": {
+  "text": "i morgen",
+  "heard": "i morgen.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "i går": {
+  "text": "i går",
+  "heard": "Igor.",
+  "ratio": 0.67,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "morgen": {
+  "text": "morgen",
+  "heard": "Morden.",
+  "ratio": 0.83,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "formiddag": {
+  "text": "formiddag",
+  "heard": "Formiddag.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "ettermiddag": {
+  "text": "ettermiddag",
+  "heard": "Hettemiddag.",
+  "ratio": 0.91,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "kveld": {
+  "text": "kveld",
+  "heard": "svel",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "natt": {
+  "text": "natt",
+  "heard": "Natt.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "dag": {
+  "text": "dag",
+  "heard": "dag.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "uke": {
+  "text": "uke",
+  "heard": "uke.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "helg": {
+  "text": "helg",
+  "heard": "Helg.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "mandag": {
+  "text": "mandag",
+  "heard": "Mandag.",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "tirsdag": {
+  "text": "tirsdag",
+  "heard": "Tisht da?",
+  "ratio": 0.67,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "onsdag": {
+  "text": "onsdag",
+  "heard": "Unstag.",
+  "ratio": 0.67,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "torsdag": {
+  "text": "torsdag",
+  "heard": "Torstak.",
+  "ratio": 0.71,
+  "dur": 0.88,
+  "tries": 3,
+  "ok": true
+ },
+ "fredag": {
+  "text": "fredag",
+  "heard": "Fredag.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "lørdag": {
+  "text": "lørdag",
+  "heard": "Lørdag.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "søndag": {
+  "text": "søndag",
+  "heard": "Søndag.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "neste uke": {
+  "text": "neste uke",
+  "heard": "neste uke.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "forrige uke": {
+  "text": "forrige uke",
+  "heard": "for i uke.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "time": {
+  "text": "time",
+  "heard": "Tima.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "minutt": {
+  "text": "minutt",
+  "heard": "minutt.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "sekund": {
+  "text": "sekund",
+  "heard": "Sekund.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "tidlig": {
+  "text": "tidlig",
+  "heard": "tidlig.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "sent": {
+  "text": "sent",
+  "heard": "Sent.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "etter": {
+  "text": "etter",
+  "heard": "Enter.",
+  "ratio": 0.8,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "kalender": {
+  "text": "kalender",
+  "heard": "kalender,",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "fødselsdag": {
+  "text": "fødselsdag",
+  "heard": "Fødselsdag.",
+  "ratio": 1.0,
+  "dur": 1.35,
+  "tries": 2,
+  "ok": true
+ },
+ "sommer": {
+  "text": "sommer",
+  "heard": "Sommer.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "høst": {
+  "text": "høst",
+  "heard": "Hest.",
+  "ratio": 0.75,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "vinter": {
+  "text": "vinter",
+  "heard": "Winter.",
+  "ratio": 0.83,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "januar": {
+  "text": "januar",
+  "heard": "Januar.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "februar": {
+  "text": "februar",
+  "heard": "februar.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "mars": {
+  "text": "mars",
+  "heard": "Mars.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "april": {
+  "text": "april",
+  "heard": "april.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "mai": {
+  "text": "mai",
+  "heard": "Mai.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "juni": {
+  "text": "juni",
+  "heard": "Juni.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "juli": {
+  "text": "juli",
+  "heard": "Juli",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "august": {
+  "text": "august",
+  "heard": "August.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "september": {
+  "text": "september",
+  "heard": "September.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "oktober": {
+  "text": "oktober",
+  "heard": "oktober",
+  "ratio": 1.0,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "november": {
+  "text": "november",
+  "heard": "November",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "desember": {
+  "text": "desember",
+  "heard": "December.",
+  "ratio": 0.88,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "måned": {
+  "text": "måned",
+  "heard": "måned.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "år": {
+  "text": "år",
+  "heard": "År.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "null": {
+  "text": "null",
+  "heard": "Nul.",
+  "ratio": 0.86,
+  "dur": 0.6,
+  "tries": 2,
+  "ok": true
+ },
+ "en": {
+  "text": "en",
+  "heard": "En.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "to": {
+  "text": "to",
+  "heard": "tool",
+  "ratio": 0.67,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "tre": {
+  "text": "tre",
+  "heard": "Seri.",
+  "ratio": 0.29,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": false
+ },
+ "fire": {
+  "text": "fire",
+  "heard": "Fire.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 2,
+  "ok": true
+ },
+ "fem": {
+  "text": "fem",
+  "heard": "Femme.",
+  "ratio": 0.75,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "seks": {
+  "text": "seks",
+  "heard": "6",
+  "ratio": 0.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": false
+ },
+ "sju": {
+  "text": "sju",
+  "heard": "she",
+  "ratio": 0.33,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": false
+ },
+ "åtte": {
+  "text": "åtte",
+  "heard": "Ette.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "ni": {
+  "text": "ni",
+  "heard": "Nii?",
+  "ratio": 0.8,
+  "dur": 0.46,
+  "tries": 1,
+  "ok": true
+ },
+ "ti": {
+  "text": "ti",
+  "heard": "T",
+  "ratio": 0.67,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "elleve": {
+  "text": "elleve",
+  "heard": "Lever.",
+  "ratio": 0.73,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "tolv": {
+  "text": "tolv",
+  "heard": "Toll.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "tjue": {
+  "text": "tjue",
+  "heard": "Tjør.",
+  "ratio": 0.5,
+  "dur": 0.42,
+  "tries": 2,
+  "ok": false
+ },
+ "femti": {
+  "text": "femti",
+  "heard": "Semtig.",
+  "ratio": 0.73,
+  "dur": 0.74,
+  "tries": 3,
+  "ok": true
+ },
+ "hundre": {
+  "text": "hundre",
+  "heard": "Undre.",
+  "ratio": 0.91,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "halv": {
+  "text": "halv",
+  "heard": "Hall.",
+  "ratio": 0.75,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "rød": {
+  "text": "rød",
+  "heard": "Red.",
+  "ratio": 0.67,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "blå": {
+  "text": "blå",
+  "heard": "Blå.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "gul": {
+  "text": "gul",
+  "heard": "Gul.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 3,
+  "ok": true
+ },
+ "grønn": {
+  "text": "grønn",
+  "heard": "Grønn.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "svart": {
+  "text": "svart",
+  "heard": "svart.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "hvit": {
+  "text": "hvit",
+  "heard": "vit.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "brun": {
+  "text": "brun",
+  "heard": "Brøn.",
+  "ratio": 0.75,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "rosa": {
+  "text": "rosa",
+  "heard": "Rosa.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "lilla": {
+  "text": "lilla",
+  "heard": "Lilla",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "oransje": {
+  "text": "oransje",
+  "heard": "Oranse.",
+  "ratio": 0.92,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": true
+ },
+ "grå": {
+  "text": "grå",
+  "heard": "Giro",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": false
+ },
+ "gull": {
+  "text": "gull",
+  "heard": "Gül.",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": false
+ },
+ "sølv": {
+  "text": "sølv",
+  "heard": "Sol.",
+  "ratio": 0.57,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": false
+ },
+ "lyseblå": {
+  "text": "lyseblå",
+  "heard": "Lyser blå.",
+  "ratio": 0.88,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "mørkeblå": {
+  "text": "mørkeblå",
+  "heard": "Mørkeblå.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "sirkel": {
+  "text": "sirkel",
+  "heard": "Sikkel.",
+  "ratio": 0.83,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "firkant": {
+  "text": "firkant",
+  "heard": "Fikkant.",
+  "ratio": 0.86,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "trekant": {
+  "text": "trekant",
+  "heard": "Trekint.",
+  "ratio": 0.86,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "rektangel": {
+  "text": "rektangel",
+  "heard": "Rektan med.",
+  "ratio": 0.74,
+  "dur": 0.88,
+  "tries": 3,
+  "ok": true
+ },
+ "oval": {
+  "text": "oval",
+  "heard": "og val.",
+  "ratio": 0.8,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "strek": {
+  "text": "strek",
+  "heard": "strekken.",
+  "ratio": 0.77,
+  "dur": 0.93,
+  "tries": 1,
+  "ok": true
+ },
+ "bursdag": {
+  "text": "bursdag",
+  "heard": "bøstag,",
+  "ratio": 0.62,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "gave": {
+  "text": "gave",
+  "heard": "gave.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "ballong": {
+  "text": "ballong",
+  "heard": "Ballon.",
+  "ratio": 0.92,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "fest": {
+  "text": "fest",
+  "heard": "fest.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "invitasjon": {
+  "text": "invitasjon",
+  "heard": "Invitation.",
+  "ratio": 0.8,
+  "dur": 1.21,
+  "tries": 1,
+  "ok": true
+ },
+ "jul": {
+  "text": "jul",
+  "heard": "jul",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "juletre": {
+  "text": "juletre",
+  "heard": "i juletre.",
+  "ratio": 0.88,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "julenisse": {
+  "text": "julenisse",
+  "heard": "Julenisse.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "pepperkaker": {
+  "text": "pepperkaker",
+  "heard": "pepperkaker.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "påske": {
+  "text": "påske",
+  "heard": "foske.",
+  "ratio": 0.6,
+  "dur": 0.79,
+  "tries": 2,
+  "ok": true
+ },
+ "påskeegg": {
+  "text": "påskeegg",
+  "heard": "påske jeg.",
+  "ratio": 0.82,
+  "dur": 0.98,
+  "tries": 2,
+  "ok": true
+ },
+ "syttende mai": {
+  "text": "syttende mai",
+  "heard": "Skittende meg.",
+  "ratio": 0.72,
+  "dur": 1.11,
+  "tries": 2,
+  "ok": true
+ },
+ "flagg": {
+  "text": "flagg",
+  "heard": "Slaggi.",
+  "ratio": 0.73,
+  "dur": 0.56,
+  "tries": 3,
+  "ok": true
+ },
+ "nyttår": {
+  "text": "nyttår",
+  "heard": "nyttår.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 2,
+  "ok": true
+ },
+ "fyrverkeri": {
+  "text": "fyrverkeri",
+  "heard": "Fyrverkeri.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "bryllup": {
+  "text": "bryllup",
+  "heard": "Bryllup.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "feire": {
+  "text": "feire",
+  "heard": "Fyre.",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 3,
+  "ok": true
+ },
+ "gratulere": {
+  "text": "gratulere",
+  "heard": "Gratulerer!",
+  "ratio": 0.95,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "lang": {
+  "text": "lang",
+  "heard": "lang.",
+  "ratio": 1.0,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "kort": {
+  "text": "kort",
+  "heard": "Kort.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "høy": {
+  "text": "høy",
+  "heard": "Hei!",
+  "ratio": 0.33,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": false
+ },
+ "lav": {
+  "text": "lav",
+  "heard": "love",
+  "ratio": 0.57,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": false
+ },
+ "tung": {
+  "text": "tung",
+  "heard": "Tung.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "lett": {
+  "text": "lett",
+  "heard": "lett.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bred": {
+  "text": "bred",
+  "heard": "Brede.",
+  "ratio": 0.89,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "smal": {
+  "text": "smal",
+  "heard": "small",
+  "ratio": 0.89,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "tykk": {
+  "text": "tykk",
+  "heard": "Tikk.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "tynn": {
+  "text": "tynn",
+  "heard": "Tyn.",
+  "ratio": 0.86,
+  "dur": 0.56,
+  "tries": 1,
+  "ok": true
+ },
+ "mye": {
+  "text": "mye",
+  "heard": "mye.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "lite": {
+  "text": "lite",
+  "heard": "Lite.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "mange": {
+  "text": "mange",
+  "heard": "Magne.",
+  "ratio": 0.8,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "full": {
+  "text": "full",
+  "heard": "Sol.",
+  "ratio": 0.29,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": false
+ },
+ "tom": {
+  "text": "tom",
+  "heard": "som",
+  "ratio": 0.67,
+  "dur": 0.56,
+  "tries": 2,
+  "ok": true
+ },
+ "flere": {
+  "text": "flere",
+  "heard": "flere.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "fin": {
+  "text": "fin",
+  "heard": "Finn.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "pen": {
+  "text": "pen",
+  "heard": "hen.",
+  "ratio": 0.67,
+  "dur": 0.51,
+  "tries": 3,
+  "ok": true
+ },
+ "stygg": {
+  "text": "stygg",
+  "heard": "Stig.",
+  "ratio": 0.67,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "ny": {
+  "text": "ny",
+  "heard": "Nii.",
+  "ratio": 0.4,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": false
+ },
+ "gammel": {
+  "text": "gammel",
+  "heard": "Gammel.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "ung": {
+  "text": "ung",
+  "heard": "en.",
+  "ratio": 0.4,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": false
+ },
+ "ren": {
+  "text": "ren",
+  "heard": "Ren.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "skitten": {
+  "text": "skitten",
+  "heard": "sikten.",
+  "ratio": 0.77,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "våt": {
+  "text": "våt",
+  "heard": "våt,",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "tørr": {
+  "text": "tørr",
+  "heard": "Sør.",
+  "ratio": 0.57,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": false
+ },
+ "hard": {
+  "text": "hard",
+  "heard": "Hard.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "myk": {
+  "text": "myk",
+  "heard": "Myk.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "vanskelig": {
+  "text": "vanskelig",
+  "heard": "Vanskelig?",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "farlig": {
+  "text": "farlig",
+  "heard": "farlig.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 3,
+  "ok": true
+ },
+ "viktig": {
+  "text": "viktig",
+  "heard": "viktig.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "rar": {
+  "text": "rar",
+  "heard": "dar",
+  "ratio": 0.67,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "gøy": {
+  "text": "gøy",
+  "heard": "Gjøy.",
+  "ratio": 0.86,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "høyt": {
+  "text": "høyt",
+  "heard": "Høyt!",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "stille": {
+  "text": "stille",
+  "heard": "stille.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "bråk": {
+  "text": "bråk",
+  "heard": "bråk",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "mørk": {
+  "text": "mørk",
+  "heard": "Mörk.",
+  "ratio": 0.75,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "rask": {
+  "text": "rask",
+  "heard": "Rask.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "sakte": {
+  "text": "sakte",
+  "heard": "Sakte.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "lukt": {
+  "text": "lukt",
+  "heard": "løkt.",
+  "ratio": 0.75,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "ru": {
+  "text": "ru",
+  "heard": "Rue.",
+  "ratio": 0.8,
+  "dur": 0.51,
+  "tries": 2,
+  "ok": true
+ },
+ "opp": {
+  "text": "opp",
+  "heard": "opp.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "ned": {
+  "text": "ned",
+  "heard": "ned,",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "inn": {
+  "text": "inn",
+  "heard": "inn.",
+  "ratio": 1.0,
+  "dur": 0.51,
+  "tries": 1,
+  "ok": true
+ },
+ "ut": {
+  "text": "ut",
+  "heard": "ut.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "over": {
+  "text": "over",
+  "heard": "over.",
+  "ratio": 1.0,
+  "dur": 0.65,
+  "tries": 1,
+  "ok": true
+ },
+ "under": {
+  "text": "under",
+  "heard": "Unnir.",
+  "ratio": 0.6,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "foran": {
+  "text": "foran",
+  "heard": "foran",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "bak": {
+  "text": "bak",
+  "heard": "bak.",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 1,
+  "ok": true
+ },
+ "ved siden av": {
+  "text": "ved siden av",
+  "heard": "på siden av.",
+  "ratio": 0.78,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "mellom": {
+  "text": "mellom",
+  "heard": "Mellom.",
+  "ratio": 1.0,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": true
+ },
+ "oppå": {
+  "text": "oppå",
+  "heard": "oppå.",
+  "ratio": 1.0,
+  "dur": 0.6,
+  "tries": 1,
+  "ok": true
+ },
+ "nær": {
+  "text": "nær",
+  "heard": "Nei.",
+  "ratio": 0.33,
+  "dur": 0.7,
+  "tries": 2,
+  "ok": false
+ },
+ "borte": {
+  "text": "borte",
+  "heard": "Borte.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "frem": {
+  "text": "frem",
+  "heard": "Srem.",
+  "ratio": 0.75,
+  "dur": 0.65,
+  "tries": 2,
+  "ok": true
+ },
+ "tilbake": {
+  "text": "tilbake",
+  "heard": "tilbake.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "venstre": {
+  "text": "venstre",
+  "heard": "Venstre.",
+  "ratio": 1.0,
+  "dur": 0.79,
+  "tries": 1,
+  "ok": true
+ },
+ "høyre": {
+  "text": "høyre",
+  "heard": "Heire.",
+  "ratio": 0.6,
+  "dur": 0.7,
+  "tries": 1,
+  "ok": true
+ },
+ "rundt": {
+  "text": "rundt",
+  "heard": "rundt",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg trenger hjelp": {
+  "text": "Jeg trenger hjelp",
+  "heard": "Jeg trenger hjelp.",
+  "ratio": 1.0,
+  "dur": 1.35,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg er ferdig": {
+  "text": "Jeg er ferdig",
+  "heard": "Jeg er ferdig.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "vent litt": {
+  "text": "Vent litt",
+  "heard": "Vent gitt.",
+  "ratio": 0.89,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "si det igjen": {
+  "text": "Si det igjen",
+  "heard": "Sige det igjen.",
+  "ratio": 0.92,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil hjem": {
+  "text": "Jeg vil hjem",
+  "heard": "Jeg vil hjem.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg må på do": {
+  "text": "Jeg må på do",
+  "heard": "Jeg må på do.",
+  "ratio": 1.0,
+  "dur": 1.3,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg har vondt": {
+  "text": "Jeg har vondt",
+  "heard": "Jeg har vondt.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil ha mer": {
+  "text": "Jeg vil ha mer",
+  "heard": "Jeg vil ha mer.",
+  "ratio": 1.0,
+  "dur": 0.98,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg er sulten": {
+  "text": "Jeg er sulten",
+  "heard": "Jeg er sulten.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg er tørst": {
+  "text": "Jeg er tørst",
+  "heard": "Jeg er tøst.",
+  "ratio": 0.96,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil snakke med": {
+  "text": "Jeg vil snakke med",
+  "heard": "Jeg vil snakke med.",
+  "ratio": 1.0,
+  "dur": 1.25,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg har vondt i": {
+  "text": "Jeg har vondt i",
+  "heard": "Jeg har vondt i.",
+  "ratio": 1.0,
+  "dur": 1.07,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil ha på": {
+  "text": "Jeg vil ha på",
+  "heard": "jeg vil ha på.",
+  "ratio": 1.0,
+  "dur": 1.02,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil til": {
+  "text": "Jeg vil til",
+  "heard": "Jeg vil til.",
+  "ratio": 1.0,
+  "dur": 0.88,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil med": {
+  "text": "Jeg vil med",
+  "heard": "Ja vil med.",
+  "ratio": 0.86,
+  "dur": 0.98,
+  "tries": 3,
+  "ok": true
+ },
+ "jeg skal på": {
+  "text": "Jeg skal på",
+  "heard": "Jeg skal på.",
+  "ratio": 1.0,
+  "dur": 1.16,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg vil": {
+  "text": "Jeg vil",
+  "heard": "Jeg vil.",
+  "ratio": 1.0,
+  "dur": 0.74,
+  "tries": 1,
+  "ok": true
+ },
+ "jeg ser": {
+  "text": "Jeg ser",
+  "heard": "Ja, jeg ser.",
+  "ratio": 0.82,
+  "dur": 0.7,
+  "tries": 3,
+  "ok": true
+ },
+ "jeg gleder meg til": {
+  "text": "Jeg gleder meg til",
+  "heard": "Jeg gleder meg til.",
+  "ratio": 1.0,
+  "dur": 1.11,
+  "tries": 1,
+  "ok": true
+ },
+ "det er": {
+  "text": "Det er",
+  "heard": "det er",
+  "ratio": 1.0,
+  "dur": 0.84,
+  "tries": 2,
+  "ok": true
+ },
+ "hjelp! kan noen komme": {
+  "text": "Hjelp! Kan noen komme?",
+  "heard": "Hjelp. Kan noen komme?",
+  "ratio": 1.0,
+  "dur": 1.81,
+  "tries": 1,
+  "ok": true
+ }
+}
