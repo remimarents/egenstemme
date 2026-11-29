@@ -111,7 +111,11 @@ function categoryPages(c) {
     out.push(mk(c.subs[0], c.id, c.label, { kind: 'words', cat: c.id }));
     return out;
   }
-  out.push(page(c.id, c.label, c.subs.map((s) => folderCell(s.id, s.label, s)), { kind: 'category', cat: c.id }));
+  // Mine kort har få mapper: større ruter (4×2) i stedet for en nesten tom 6×5-side
+  const small = c.id === 'minekort' ? { cols: 4, rows: 2 } : {};
+  const catPage = page(c.id, c.label, c.subs.map((s) => folderCell(s.id, s.label, s)), { kind: 'category', cat: c.id, ...small });
+  if (small.cols) catPage.cells = catPage.cells.slice(0, small.cols * small.rows);
+  out.push(catPage);
   for (const s of c.subs) {
     if (s.id === MY_PHRASES) {
       out.push(page(s.id, s.label, [], { kind: 'phrases', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne fraser (voksenmenyen → Rediger tavla → «＋ Egen frase»).' }));
@@ -188,6 +192,7 @@ export function mergeV4(old) {
       pages.fraser = { ...p, cols: PAGE.cols, rows: PAGE.rows, cells: fill([...kept, ...add]), kind: 'phrases' };
       continue;
     }
+    if (id === 'minekort') { pages[id] = fp; continue; }
     if (p.kind === 'category' || p.kind === 'hub') {
       const have = targets(p);
       placeInGaps(p, fp.cells.filter((c) => c?.action?.type === 'folder' && !have.has(c.action.target)));

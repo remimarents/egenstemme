@@ -156,6 +156,10 @@ def main():
             subs[sid] = (c, sub)
         assert len(c['subs']) <= 30, cid
 
+    # Mine kort: symboler på mappene
+    for sub in cats['minekort']['subs']:
+        sub['mulberry'] = sub.get('mulberry') or {'mk-familie': 'family', 'mk-venner': 'group_work', 'mk-personale': 'care_assistant_1a',
+                                                   'mk-aktiviteter': 'play_,_to', 'mk-steder': 'house', 'mk-ting': 'favourite'}.get(sub['id'])
     # Mine fraser: egen side under Mine kort der personalet skriver inn egne fraser
     if not any(x['id'] == 'mk-fraser' for x in cats['minekort']['subs']):
         cats['minekort']['subs'].append({'id': 'mk-fraser', 'label': 'Mine fraser', 'words': [], 'dagsplan': None, 'mulberry': 'talk_1_,_to'})
