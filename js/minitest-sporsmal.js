@@ -84,7 +84,7 @@ export const MINITEST = {
     tekst: 'Du kjenner listen, men opplever ikke dette som problematisk eller bekymringsfullt. Da blir vi nysgjerrige. Vi har gått gjennom tilgjengelig utviklerdokumentasjon, og det brukere, pårørende og fagfolk typisk klager på, uten å finne at de etablerte systemene faktisk løser dette. Hvis du har funnet en genial måte å bruke dem på – en måte verken vi eller leverandørene har fått fram – vil vi gjerne høre det.',
     sporsmal: 'Kan vi ta en uforpliktende prat med deg?',
     mailTekst: 'Ja, send en e-post',
-    mail: 'prateboks@ferdighet.no',
+    mail: 'remi@ferdighet.no',
     emne: 'Intervju om talemaskin – EgenStemme',
     kropp: 'Hei!\n\nJeg tok minitesten på EgenStemme og kan være åpen for en uforpliktende samtale om hvordan jeg bruker dagens talemaskiner.\n\n',
     mer: 'Uansett anbefaler vi at du tar en uforpliktende, gratis titt på EgenStemme. Det koster ingenting, og du binder deg ikke til noe.',
