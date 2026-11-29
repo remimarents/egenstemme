@@ -150,7 +150,7 @@ function lastPage() {
 <p class="fine">Rapporten er skrevet 28. november 2026. Den gjennomgår 99 kjente svakheter ved etablerte talemaskiner, og viser hvordan EgenStemme løser hvert punkt. Statusene «Løst», «Løst nå» og «Delvis» gjelder EgenStemme versjon 0.3.3 og senere. Sitater er ikke funnet på. Enkelte prisoversikter kommer fra andre utgivere og bør sjekkes på kjøpsdagen.</p>`;
 }
 
-const bodyHtml = `<!doctype html><html lang="nb"><head><meta charset="utf-8"><title>Svakheter ved etablerte talemaskiner – og slik løser EgenStemme dem</title>${fonts}<style>${base}${bodyCss}</style></head><body><div class="blank"></div>${toc()}${body()}${lastPage()}</body></html>`;
+const bodyHtml = `<!doctype html><html lang="nb"><head><meta charset="utf-8"><title>Sammenligning av de etablerte talemaskinproduktene i Norge – og hvordan det nye produktet EgenStemme.no løser det – gratis</title>${fonts}<style>${base}${bodyCss}</style></head><body><div class="blank"></div>${toc()}${body()}${lastPage()}</body></html>`;
 
 const coverHtml = `<!doctype html><html lang="nb"><head><meta charset="utf-8">${fonts}<style>${base}
 @page{size:A4;margin:0}
@@ -159,7 +159,7 @@ const coverHtml = `<!doctype html><html lang="nb"><head><meta charset="utf-8">${
 .top{flex:1;background:var(--navy);color:#fff;padding:20mm 15mm 16mm;display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:9pt;font-size:12pt;font-weight:600}
 .brand img{width:22pt;height:22pt;border-radius:5pt}
-h1{font-family:'Fraunces',serif;font-weight:700;font-size:32pt;line-height:1.18;margin:62mm 0 12pt;max-width:135mm}
+h1{font-family:'Fraunces',serif;font-weight:700;font-size:27pt;line-height:1.2;margin:52mm 0 12pt;max-width:160mm;text-wrap:balance}
 .sub{font-size:11pt;opacity:.92}
 .tag{margin-top:auto;font-family:'Fraunces',serif;font-style:italic;font-size:18pt}
 .bottom{background:#fbfaf7;padding:11mm 15mm 13mm;display:flex;gap:14pt;align-items:center}
@@ -169,11 +169,11 @@ h1{font-family:'Fraunces',serif;font-weight:700;font-size:32pt;line-height:1.18;
 .bottom a{color:var(--ink);font-weight:600;text-decoration:none;font-size:9pt}
 </style></head><body><div class="cover"><div class="bar">${ACCENTS.slice(0, 2).concat(['#2e9d4f', '#f08a24', '#2f7fd8']).map((c) => `<i style="background:${c}"></i>`).join('')}</div>
 <div class="top"><div class="brand"><img src="${icon}" alt="">EgenStemme</div>
-<h1>Svakheter ved etablerte talemaskiner – og slik løser EgenStemme dem</h1><div class="sub">Gratis rapport · november 2026</div>
+<h1>Sammenligning av de etablerte talemaskinproduktene i Norge – og hvordan det nye produktet EgenStemme.no løser det – gratis</h1><div class="sub">Gratis rapport · november 2026</div>
 <div class="tag">Det burde være gratis å snakke.</div></div>
 <div class="bottom"><div class="qr">${qrSvg(APP_URL, '#14202e', '#fbfaf7')}</div><div><b>Prøv EgenStemme når som helst</b><span>Skann koden, eller åpne</span><br><a href="${APP_URL}">${APP_URL}</a></div></div></div></body></html>`;
 
-const hdr = `<div style="width:100%;font-family:'Source Sans 3',Helvetica,sans-serif;font-size:7.6pt;color:#5b6878;padding:0 18mm;display:flex;justify-content:space-between;margin-top:7mm"><span style="font-weight:600;letter-spacing:.12em">EGENSTEMME</span><span>Svakheter ved etablerte talemaskiner</span></div>`;
+const hdr = `<div style="width:100%;font-family:'Source Sans 3',Helvetica,sans-serif;font-size:7.6pt;color:#5b6878;padding:0 18mm;display:flex;justify-content:space-between;margin-top:7mm"><span style="font-weight:600;letter-spacing:.12em">EGENSTEMME</span><span>Sammenligning av talemaskiner i Norge</span></div>`;
 const ftr = `<div style="width:100%;font-family:'Source Sans 3',Helvetica,sans-serif;font-size:7.6pt;color:#5b6878;padding:0 18mm;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7mm"><span>Gratis rapport · november 2026</span><span style="font-family:Fraunces,Georgia,serif;font-style:italic;font-size:8.6pt;color:#16324f">Det burde være gratis å snakke.</span><span>Side <span class="pageNumber"></span></span></div>`;
 
 const b = await chromium.launch();
