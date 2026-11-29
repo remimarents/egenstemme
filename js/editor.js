@@ -128,7 +128,21 @@ function addSection() {
       b('⭐', 'Favoritt eller ting med bilde', () => addCardOn('mk-ting')),
       b('💬', 'Egen frase', () => addOwnOn(MY_PHRASES, ['home', 'minekort', MY_PHRASES])),
       b('🔤', 'Eget ord på denne siden', addHere)),
-    h('p', { class: 'muted' }, 'Bilder lagres bare på denne iPaden og i den krypterte sikkerhetskopien.'));
+    h('p', { class: 'muted' }, 'Bilder lagres bare på denne iPaden og i den krypterte sikkerhetskopien.'),
+    myCardsNav());
+}
+// Mine kort som tekstliste i panelet: rett til Familie, Personale osv. uten å lete i rutenettet.
+function myCardsNav() {
+  const cat = getVocab()?.catById?.minekort;
+  if (!cat) return null;
+  const cur = currentPage().id;
+  const count = (id) => (state.board.pages[id]?.cells || []).filter(Boolean).length;
+  return h('div', { class: 'mk-nav' },
+    h('h3', {}, 'Mine kort'),
+    ...cat.subs.filter((sub) => state.board.pages[sub.id]).map((sub) => h('button', {
+      type: 'button', class: `mk-link${cur === sub.id ? ' current' : ''}`,
+      onclick: () => { goTo(['home', 'minekort', sub.id]); render(); },
+    }, h('span', {}, sub.label), h('span', { class: 'muted' }, String(count(sub.id))))));
 }
 
 // Finn et ord på tavla (viser hvor det ligger) og hopp dit.
