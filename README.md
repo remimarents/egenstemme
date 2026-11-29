@@ -14,7 +14,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 # åpne http://127.0.0.1:8765/
 ```
 Service worker og WebCrypto krever `localhost` eller HTTPS. Alle stier er relative, så den samme mappen kan også legges ut som `ferdighet.no/pb/`.
-Felles innlogging med Dagsplan er **ikke** koblet på i v1.
+Planleggere har en egen side, `planlegger/`, med innlogging fra Min Dagsplan. Se [docs/PLANLEGGER.md](docs/PLANLEGGER.md).
 
 ## Hva som er med i v1
 - **Oppsettveiviser** første gang: nivå 1/2/3, visningsnavn (valgfritt, kun lokalt), stemme + test, 4-sifret voksenkode (ingen hovedkode), tips om Hjem-skjerm og Guidet tilgang.
@@ -65,7 +65,7 @@ Eldre test (v0.1):
 
 ## Gjenstår mot spesifikasjonen
 - Testing på ekte iPad: Web Speech-stemmer (Nora/Henrik), Hjem-skjerm-lagring, Web Share med fil, lydopptak (MediaRecorder i Safari), berøringsvern [T].
-- Felles innlogging med Dagsplan og utlegging på ferdighet.no/pb.
+- Brukere som følger planleggerkontoen på tvers av enheter (se docs/PLANLEGGER.md).
 - «Flett» ved import (bare «Erstatt alt» nå); påminnelse om sikkerhetskopi vises bare i voksenmenyen.
 - Ordlisten og plasseringene må valideres av logoped/Statped. Om lag en tredjedel av ordene (konkrete substantiv som kjøkken, telt, innsjø, men også abstrakte ord som igjen, takk) finnes verken i Dagsplan eller Mulberry 3.6.1 og vises som tekst. Se `ord-uten-symbol.json`; kandidater for nye Dagsplan-symboler, norsk Mulberry-arbeid eller eget bilde.
 - v2-punkter: ordformer, ordsøk med sti, vokabularfilter, modellmodus/tellere, tastatur/prediksjon, Dagsplan-kobling, «Mine tegn»-PDF, tegn-merke på knapper, egne tegn-foto/-video.

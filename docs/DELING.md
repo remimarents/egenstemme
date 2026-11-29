@@ -21,16 +21,19 @@ Løsningen er bevisst bygd slik at serveren aldri kan lese noe om brukeren:
 Personalet kobler til på brukerens iPad etter muntlig beskjed fra vergen. Appen har ingen egne samtykkesteg.
 
 ## Slik bruker du det
-**På brukerens iPad:** Voksenmeny → **Tilgang** → **Gi tilgang** → velg *Kan redigere* eller *Kan se* → **Lag engangskode**.
+Hjelpere kalles nå **planleggere** og har en egen side: `planlegger/`. Se [PLANLEGGER.md](PLANLEGGER.md).
 
-**På hjelperens enhet:**
-- Telefon/iPad: scann QR-koden med kameraet. Lenken åpner EgenStemme og kobler til.
-- PC: åpne EgenStemme, trykk «Kom i gang» på forsiden og så **Koble til som hjelper** nede til venstre, og skriv inn engangskoden (eller skann med webkamera).
+**På brukerens iPad:** Voksenmeny → **Planleggere** → **Koble til planlegger** → velg *Kan redigere* eller *Kan se* → **Lag engangskode**.
+
+**På planleggerens enhet:**
+- Logg inn på `egenstemme.no/planlegger/` med kontoen fra Min Dagsplan.
+- Telefon/iPad: scann QR-koden med kameraet. Lenken åpner planleggerdelen og kobler til etter innlogging.
+- PC: skriv inn engangskoden i planleggerdelen (eller skann med webkamera).
 - Skriv et enhetsnavn (f.eks. «Kommunens PC»). Navnet lagres kryptert og vises bare på brukerens iPad.
 
-**Endre eller fjerne tilgang:** Voksenmeny → Tilgang → velg *Kan se* / *Kan redigere*, eller **Fjern tilgang**.
+**Endre eller fjerne tilgang:** Voksenmeny → Planleggere → velg *Kan se* / *Kan redigere*, eller **Fjern tilgang**.
 
-**Slå av sikkerhetskopi:** Voksenmeny → Tilgang → Kryptert sikkerhetskopi → *Av*. Kopien på serveren slettes, og hjelpere mister tilgangen.
+**Slå av sikkerhetskopi:** Voksenmeny → Planleggere → Kryptert sikkerhetskopi → *Av*. Kopien på serveren slettes, og hjelpere mister tilgangen.
 
 ## Sammenslåing (når flere endrer)
 Oppsettet deles opp i biter: hver side på tavla, hver innstilling og hvert bilde. Endrer bare én enhet en bit, brukes den endringen. Endrer to enheter samme bit før de har synket, beholder enheten som synker sist sin egen versjon. På brukerens iPad legges forrige oppsett alltid i **Versjoner** før endringer fra hjelpere tas inn.

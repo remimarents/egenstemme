@@ -15,16 +15,11 @@ import { openSignList } from './signs.js';
 import { openDutyList } from './cards.js';
 import { showWelcome, openAboutEgenStemme } from './landing.js';
 import { openAccess } from './share.js';
-import { SHARING_ENABLED } from './config.js';
+import { sharingAvailable } from './config.js';
 import { sloganEl, startSloganRotation } from './brand.js';
 import { isHelper } from './sync.js';
 import { openAccount, currentAccount } from './account.js';
 import { voicePackStatus, prefetchVoicePack, loadVoicePack } from './voice.js';
-
-// Planleggervisning direkte (?planlegger): uten kode hvis ingen kode er satt, ellers kodespørsmål
-export function openPlannerView() {
-  if (!state.profile?.lockHash) showMenu(); else openAdultMenu();
-}
 
 // ---------------- Kode og meny ----------------
 export async function openAdultMenu() {
@@ -57,7 +52,7 @@ function showMenu() {
       tile('🤟', 'Tegn til tale', 'Tegnliste: lærer / kan / bruker', openSignList),
       tile('⚙️', 'Innstillinger', 'Tale, berøring, nivå og visning', openSettings),
       tile('💾', 'Sikkerhetskopi', 'Kryptert .egenstemme-fil', openBackup),
-      SHARING_ENABLED && tile('🔗', 'Tilgang', 'Gi hjelpere tilgang · kryptert sikkerhetskopi', openAccess),
+      sharingAvailable() && tile('🧑‍🏫', 'Planleggere', 'Koble til planleggere · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
       tile('👤', 'Konto', 'Logg inn med kontoen fra Min Dagsplan', openAccount),
       tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
@@ -66,7 +61,7 @@ function showMenu() {
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
     ),
     sloganEl('p', 'menu-slogan'),
-    h('p', { class: 'muted center' }, `EgenStemme ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
+    h('p', { class: 'muted center' }, `EgenStemme ${APP_VERSION} · ${sharingAvailable() ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
   openPanel('Voksenmeny', body);
   // Admin-flis bare for administratoren (sjekkes mot serveren, virker ikke uten nett).
   currentAccount().then((me) => {
@@ -90,7 +85,7 @@ export function runSetupWizard() {
     const steps = [
       () => h('div', {},
         h('h2', {}, '1. Velg startnivå'),
-        h('p', { class: 'lead' }, SHARING_ENABLED ? 'Alt oppsett lagres på denne iPaden. En kryptert sikkerhetskopi står på som standard – serveren kan ikke lese den.' : 'Alt oppsett lagres bare på denne iPaden – ingen navn eller tavler sendes til en server.'),
+        h('p', { class: 'lead' }, sharingAvailable() ? 'Alt oppsett lagres på denne iPaden. En kryptert sikkerhetskopi står på som standard – serveren kan ikke lese den.' : 'Alt oppsett lagres bare på denne iPaden – ingen navn eller tavler sendes til en server.'),
         h('div', { class: 'level-pick' }, ...[1, 2, 3].map((lv) => h('button', { class: `level-card${p.level === lv ? ' on' : ''}`, onclick: () => { p.level = lv; paint(); } },
           h('div', { class: 'mini-grid', style: { '--cols': LEVELS[lv].cols, '--rows': LEVELS[lv].rows } }, ...Array.from({ length: LEVELS[lv].cols * LEVELS[lv].rows }, () => h('i'))),
           h('strong', {}, LEVELS[lv].name),
