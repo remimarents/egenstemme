@@ -27,6 +27,7 @@ p.add_argument('--ref-text', required=True)
 p.add_argument('--voice', required=True)
 p.add_argument('--limit', type=int, default=0)
 p.add_argument('--tries', type=int, default=3)
+p.add_argument('--shard', default='', help='k/n: denne prosessen tar hver n-te manglende tekst (flere prosesser samtidig). Slå sammen med finalize.py.')
 a = p.parse_args()
 
 out_dir = ROOT / 'voice' / a.voice
@@ -37,6 +38,15 @@ if a.limit:
 index_path, qc_path = out_dir / 'index.json', ROOT / f'tools/voice/qc-{a.voice}.json'
 index = json.loads(index_path.read_text()) if index_path.exists() else {}
 qc = json.loads(qc_path.read_text()) if qc_path.exists() else {}
+if a.shard:
+    # Hver prosess skriver egne delfiler (index.part-k.json, qc-<stemme>.part-k.json); finalize.py slår dem sammen.
+    k, n = map(int, a.shard.split('/'))
+    for part in out_dir.glob('index.part-*.json'):
+        index.update(json.loads(part.read_text()))
+    texts = [t for t in texts if not (t['key'] in index and (out_dir / index[t['key']]).exists())][k::n]
+    index_path, qc_path = out_dir / f'index.part-{k}.json', ROOT / f'tools/voice/qc-{a.voice}.part-{k}.json'
+    index = json.loads(index_path.read_text()) if index_path.exists() else {}
+    qc = json.loads(qc_path.read_text()) if qc_path.exists() else {}
 
 def norm(t):
     t = unicodedata.normalize('NFC', t).lower()
@@ -83,7 +93,7 @@ done = 0
 for i, item in enumerate(texts):
     key, text = item['key'], item['text']
     name = fname(key)
-    if (out_dir / name).exists() and key in index:
+    if key in index and (out_dir / index[key]).exists():
         continue
     best = None
     for attempt in range(a.tries):

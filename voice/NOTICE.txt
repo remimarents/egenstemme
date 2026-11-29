@@ -3,3 +3,5 @@ This model is licensed under the Fish Audio Research License, Copyright © 39 AI
 Lydfilene i voice/remi/ er laget med Fish Audio S2 Pro (mlx-community/fish-audio-s2-pro). Built with Fish Audio.
 Stemmen er en klon av Remi Marents sin egen stemme, laget med hans samtykke.
 Lisensteksten ligger i FISH-AUDIO-LICENSE.md.
+
+Ordformene (bøyningene) er hentet fra Norsk ordbank bokmål 2005 (Språkbanken, Nasjonalbiblioteket), lisens CC BY 4.0.

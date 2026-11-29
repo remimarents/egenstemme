@@ -33,9 +33,10 @@ export const WORD_CLASSES = {
 //     spørreord | pronomen | hjelpeverb | handlingsverb | substantiv (mapper) | adjektiv/adverb/svar | beskrivelser | tid og småord
 //   Alle kategorier = fast side 6×5 med hovedkategoriene i fast rekkefølge (Mine kort først).
 //   Kategorier med undermapper: kategoriside (mapper) → underside (setningsstarter + ord, 6×5).
-//   Data (ord, kategorier, symboler): data/vocab-nb.json, generert av tools/build_vocab3.py.
+//   Data (ord, kategorier, symboler): data/vocab-nb.json, generert av tools/build_vocab3.py og utvidet av tools/vocab/utvid.py (v4).
+//   v4: Hurtigfraser er 6×5 med situasjonsmapper (Morgen, Måltid …). Ord kan ha «forms» (ordformer, se js/forms.js).
 // ---------------------------------------------------------------------------
-export const BOARD_VERSION = 3;
+export const BOARD_VERSION = 4;
 export const LEVELS = {
   1: { cols: 4, rows: 3, name: 'Nivå 1 – 12 ruter' },
   2: { cols: 6, rows: 6, name: 'Nivå 2 – 36 ruter' },
@@ -120,27 +121,78 @@ function categoryPages(c) {
   return out;
 }
 
+const phraseCell = (p) => ({ id: uid('c'), vocabId: p.id, label: p.label, cls: p.cls, symbol: autoSym(p), action: { type: 'phrase' }, hidden: false });
+const alarmCell = () => ({
+  id: uid('c'), vocabId: 'f-alarm', label: 'Ring etter hjelp!', spoken: 'Hjelp! Kan noen komme?', cls: 'neg',
+  symbol: { src: 'auto', dagsplan: 'hjelper', mulberry: 'help_,_to' }, action: { type: 'phrase', alarm: true }, hidden: false,
+});
+const groupCell = (g) => folderCell(g.id, g.label, g);
+
+// Hurtigfraser (6×5): de faste frasene og «Ring etter hjelp!» først, deretter en mappe per situasjon.
 function phrasesPage() {
-  const cells = vocab.phrases.map((p) => ({
-    id: uid('c'), vocabId: p.id, label: p.label, cls: p.cls,
-    symbol: autoSym(p), action: { type: 'phrase' }, hidden: false,
-  }));
-  cells.push({
-    id: uid('c'), vocabId: 'f-alarm', label: 'Ring etter hjelp!', spoken: 'Hjelp! Kan noen komme?', cls: 'neg',
-    symbol: { src: 'auto', dagsplan: 'hjelper', mulberry: 'help_,_to' }, action: { type: 'phrase', alarm: true }, hidden: false,
-  });
-  while (cells.length < 16) cells.push(null);
-  return { id: 'fraser', name: 'Hurtigfraser', cols: 4, rows: 4, cells, folder: true, kind: 'phrases' };
+  const cells = [...vocab.phrases.map(phraseCell), alarmCell(), ...(vocab.phraseGroups || []).map(groupCell)];
+  return page('fraser', 'Hurtigfraser', cells, { kind: 'phrases' });
 }
+const phraseGroupPage = (g) => page(g.id, g.label, g.phrases.map(phraseCell), { kind: 'phrases', parent: 'fraser' });
 
 export function defaultBoard(level) {
   const pages = { home: homePage(level), fraser: phrasesPage(), [HUB_ID]: hubPage() };
+  for (const g of vocab.phraseGroups || []) pages[g.id] = phraseGroupPage(g);
   for (const c of vocab.categories) for (const p of categoryPages(c)) pages[p.id] = p;
   return { id: 'main', version: BOARD_VERSION, level, pages };
 }
 
-// Eldre tavler (versjon < 3) får ny struktur. Egne kort (Mine kort) tas med hvis de finnes.
+// Legg celler inn på ledige plasser (null) bakerst på siden. Returnerer antall som fikk plass.
+function placeInGaps(page, cells) {
+  let n = 0;
+  for (const cell of cells) {
+    const i = page.cells.indexOf(null);
+    if (i < 0) break;
+    page.cells[i] = cell; n++;
+  }
+  return n;
+}
+
+// v3 → v4: nye ord, sider og situasjonsfraser flettes inn uten å røre det brukeren har laget eller flyttet.
+// Ord som allerede står et sted på tavla, legges ikke inn på nytt. Hjem-siden endres ikke.
+export function mergeV4(old) {
+  const fresh = defaultBoard(old.level || 2);
+  const pages = structuredClone(old.pages);
+  const onBoard = new Set(Object.values(pages).flatMap((p) => (p.cells || []).filter(Boolean).map((c) => c.vocabId)));
+  const targets = (p) => new Set((p.cells || []).filter((c) => c?.action?.type === 'folder').map((c) => c.action.target));
+  for (const c of vocab.categories) {
+    const was = pages[c.id];
+    if (was?.kind === 'words' && fresh.pages[c.id].kind === 'category') {
+      // Kategorien har fått undersider: den gamle siden (med brukerens endringer) blir første underside
+      const first = c.subs[0];
+      pages[first.id] = { ...was, id: first.id, name: first.label, kind: 'words', cat: c.id, parent: c.id };
+      pages[c.id] = fresh.pages[c.id];
+    }
+  }
+  for (const [id, fp] of Object.entries(fresh.pages)) {
+    const p = pages[id];
+    if (!p) { pages[id] = fp; continue; }
+    if (id === 'home' || p.kind === 'cards') continue;
+    if (id === 'fraser') {
+      const have = targets(p);
+      const kept = p.cells.filter(Boolean);
+      const add = (vocab.phraseGroups || []).filter((g) => !have.has(g.id)).map(groupCell);
+      pages.fraser = { ...p, cols: PAGE.cols, rows: PAGE.rows, cells: fill([...kept, ...add]), kind: 'phrases' };
+      continue;
+    }
+    if (p.kind === 'category' || p.kind === 'hub') {
+      const have = targets(p);
+      placeInGaps(p, fp.cells.filter((c) => c?.action?.type === 'folder' && !have.has(c.action.target)));
+      continue;
+    }
+    placeInGaps(p, fp.cells.filter((c) => c && c.vocabId && !onBoard.has(c.vocabId)));
+  }
+  return { ...old, version: BOARD_VERSION, pages };
+}
+
+// Eldre tavler får ny struktur. v3 flettes (mergeV4); eldre enn v3 bygges på nytt, og egne kort (Mine kort) tas med.
 export function upgradeBoard(old) {
+  if ((old.version || 1) === 3) return mergeV4(old);
   const fresh = defaultBoard(old.level || 2);
   for (const id of Object.keys(fresh.pages)) {
     if (fresh.pages[id].kind === 'cards' && old.pages?.[id]) fresh.pages[id] = old.pages[id];

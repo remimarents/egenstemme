@@ -20,6 +20,15 @@ img { -webkit-user-drag: none; }
 .sbtn { border: 0; border-radius: var(--radius); background: var(--surface); min-width: 92px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-weight: 600; font-size: 15px; box-shadow: 0 1px 0 var(--line), 0 0 0 1px var(--line) inset; }
 .sbtn .ico { font-size: 28px; line-height: 1; }
 .sbtn:active { transform: scale(.97); background: #f3f6fa; }
+.sbtn:disabled { opacity: .35; }
+/* Ordform-velger (js/forms.js) */
+.forms-backdrop { position: fixed; inset: 0; background: rgba(15, 25, 40, .35); display: flex; align-items: flex-start; justify-content: center; padding-top: calc(var(--bar-h) + 24px); z-index: 60; }
+.forms-pop { background: var(--surface); border-radius: 20px; padding: 14px 16px 16px; box-shadow: 0 16px 48px rgba(0,0,0,.25); max-width: 94vw; }
+.forms-title { margin: 0 0 10px; font-weight: 700; color: #5d6b7a; }
+.forms-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.forms-btn { border: 0; border-radius: 16px; background: #f1f4f8; box-shadow: 0 0 0 2px var(--line) inset; min-width: 120px; min-height: 84px; padding: 10px 18px; font-size: 26px; font-weight: 700; }
+.forms-btn.current { box-shadow: 0 0 0 3px var(--ok) inset; }
+.forms-btn:active { transform: scale(.97); }
 .sbtn.speak { background: var(--ok); color: #fff; min-width: 150px; font-size: 22px; box-shadow: none; }
 .sbtn.speak .ico { font-size: 34px; }
 #strip { background: var(--surface); border-radius: var(--radius); box-shadow: 0 0 0 2px var(--line) inset; display: flex; align-items: center; gap: 6px; padding: 6px 10px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }

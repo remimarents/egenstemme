@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Samler alle tekster EgenStemme kan si fra ordforrådet (ord, fraser, setningsstartere, alarm).
+"""Samler alle tekster EgenStemme kan si fra ordforrådet (ord, fraser, situasjonsfraser, setningsstartere, alarm, ordformer).
+
+Ordformene kommer sist, slik at generate.py lager ord og fraser først.
 
 Skriver tools/voice/texts.json: [{key, text}]. key er normalisert tekst (samme regel som voiceKey i js/voice.js).
 """
@@ -19,6 +21,8 @@ texts += [p['label'] for p in d['phrases']]
 texts += [c['starter'] for c in d['categories'] if c.get('starter')]
 texts += [s['starter'] for c in d['categories'] for s in c['subs'] if s.get('starter')]
 texts += ['Hjelp! Kan noen komme?']
+texts += [p['label'] for g in d.get('phraseGroups', []) for p in g['phrases']]
+texts += [f for w in d['words'].values() for f in w.get('forms', [])]
 seen, out = set(), []
 for t in texts:
     k = key(t)
