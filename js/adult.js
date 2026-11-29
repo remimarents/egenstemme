@@ -13,7 +13,7 @@ import { listSnapshots, put, wipeEverything } from './store.js';
 import { enterEditMode } from './editor.js';
 import { openSignList } from './signs.js';
 import { openDutyList } from './cards.js';
-import { showWelcome, openAboutPrateboks } from './landing.js';
+import { showWelcome, openAboutEgenStemme } from './landing.js';
 import { openAccess } from './share.js';
 import { SHARING_ENABLED, SLOGAN } from './config.js';
 import { isHelper } from './sync.js';
@@ -56,7 +56,7 @@ function showMenu() {
       SHARING_ENABLED && tile('🔗', 'Tilgang', 'Gi hjelpere tilgang · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
       tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
-      tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutPrateboks),
+      tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutEgenStemme),
       tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
     ),
@@ -262,7 +262,7 @@ function openBackup() {
   const pass1 = h('input', { class: 'input', type: 'password', placeholder: 'Passord (minst 8 tegn)', autocomplete: 'new-password' });
   const pass2 = h('input', { class: 'input', type: 'password', placeholder: 'Gjenta passord', autocomplete: 'new-password' });
   const status = h('p', { class: 'muted' });
-  const fileIn = h('input', { type: 'file', accept: '.egenstemme,.prateboks,application/octet-stream', class: 'input' });
+  const fileIn = h('input', { type: 'file', accept: '.egenstemme,application/octet-stream', class: 'input' });
   const passIn = h('input', { class: 'input', type: 'password', placeholder: 'Passordet filen ble laget med', autocomplete: 'off' });
   const preview = h('div', {});
 
@@ -286,7 +286,7 @@ function openBackup() {
 
   const doDecrypt = async (e) => {
     const f = fileIn.files?.[0];
-    if (!f) return toast('Velg en sikkerhetskopi (.egenstemme eller .prateboks) først.');
+    if (!f) return toast('Velg en .egenstemme-fil først.');
     e.target.disabled = true; preview.replaceChildren(h('p', { class: 'muted' }, 'Dekrypterer …'));
     try {
       const payload = await decryptFile(f, passIn.value);

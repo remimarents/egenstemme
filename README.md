@@ -6,7 +6,7 @@ Et enkelt norsk talebrett (ASK) for iPad, laget etter `prateboks-spec/PRATEBOKS-
 Ren statisk PWA: vanilla JS (ES-moduler), ingen byggesteg. **Arbeidskopien av tm-oppsettet ligger i IndexedDB på iPaden.** Den eneste server-lagringen er den krypterte sikkerhetskopien (serveren ser bare chiffertekst, se under).
 
 ## Prøve appen
-Live på GitHub Pages: https://remimarents.github.io/prateboks/
+Live: https://egenstemme.no/ (kopi på GitHub Pages: https://remimarents.github.io/egenstemme/)
 
 Kjøre lokalt (fra denne mappen):
 ```bash
@@ -21,7 +21,7 @@ Felles innlogging med Dagsplan er **ikke** koblet på i v1.
 - **Tm-modus**: kjerneord på faste plasser med Fitzgerald-farger (kant/fyll/av). Nivå 1 = 4×3 (12), nivå 2 = 6×6 (36), nivå 3 = 8×6 (48). Ord på nivå 2 står på samme rad/kolonne på nivå 3 (testet automatisk).
 - **Meldingsstripe** øverst: «Slett siste», «Tøm», stor «Tal». Valg: si ordet + legg i stripen / bare si / bare stripe.
 - **Ordforråd v3: ca. 1 000 ord i 20 kategorier** (se «Kategoristruktur» under), med setningsstarter på hver ordside, brødsmulesti i navigasjonen og automatisk tilbake til Hjem etter valgt ord (kan slås av).
-- **Mine kort**: egen hovedkategori med Familie, Venner, **Personale**, Favorittaktiviteter, Steder jeg liker og Favoritter og ting. Personalet legger inn **bilde + navn** per kort («＋ Nytt kort» i redigering). Bilder beskjæres til firkant, lagres bare i IndexedDB på iPaden og følger med i den krypterte `.prateboks`-filen. Slettes et kort, slettes bildet også.
+- **Mine kort**: egen hovedkategori med Familie, Venner, **Personale**, Favorittaktiviteter, Steder jeg liker og Favoritter og ting. Personalet legger inn **bilde + navn** per kort («＋ Nytt kort» i redigering). Bilder beskjæres til firkant, lagres bare i IndexedDB på iPaden og følger med i den krypterte `.egenstemme`-filen. Slettes et kort, slettes bildet også.
 - **Hvem er på jobb i dag?**: personalkort kan hukes av som «på jobb i dag» (voksenmeny → «Hvem er på jobb i dag?», eller i redigering). Brukeren ser da store bilder + navn under Mine kort → Personale. Valget gjelder bare dagens dato og nullstilles av seg selv.
 - **Finn ord** (redigering): søker i hele tavla og viser hvor ordet ligger (f.eks. «Hjem › Folk › Yrker og hjelpere»), og hopper dit.
 - **Hurtigfraser** (egen knapp) inkl. «Ring etter hjelp!» med valgfri varsellyd.
@@ -31,7 +31,7 @@ Felles innlogging med Dagsplan er **ikke** koblet på i v1.
 - **Redigering**: endre tekst (hurtig-legg-til fra ordlisten gir symbol og ordklasse), uttale, ordklasse/farge, symbol (søk i Dagsplan + Mulberry, eget foto), eget lydopptak, skjul/vis (plassen beholdes), slett, flytt (bytt plass), angre/gjør om, redigere mappene.
 - **Versjoner**: automatisk øyeblikksbilde etter redigering og før nivåbytte/import (20 siste), med gjenoppretting.
 - **Tegn til tale (ansattmodus)**: tegnliste med ord, status Lærer/Kan/Bruker, dato og notat, filter og forslag fra ordlisten. «Åpne i Tegnordbok» kopierer ordet og åpner Statpeds Tegnordbok (bare lenke – ingenting fra Statped lagres).
-- **Kryptert sikkerhetskopi** `.prateboks`: gzip + AES-GCM 256, nøkkel via PBKDF2-SHA256 600 000 iterasjoner. Import med forhåndsvisning; feil passord endrer ingenting. Voksenkoden følger ikke med filen.
+- **Kryptert sikkerhetskopi** `.egenstemme`: gzip + AES-GCM 256, nøkkel via PBKDF2-SHA256 600 000 iterasjoner. Import med forhåndsvisning; feil passord endrer ingenting. Voksenkoden følger ikke med filen.
 - **Om symboler** og **Hjelp og oppsett**.
 - **Offline**: service worker cacher appskallet, alle Dagsplan-symbolene og Mulberry-symbolene som brukes i ordlisten.
 

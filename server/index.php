@@ -7,7 +7,7 @@ declare(strict_types=1);
 
 $cfgFile = __DIR__ . '/config.php';
 $cfg = is_file($cfgFile) ? (require $cfgFile) : [];
-$DB_PATH = getenv('PB_SHARE_DB') ?: ($cfg['db'] ?? (__DIR__ . '/data/prateboks-share.sqlite'));
+$DB_PATH = getenv('PB_SHARE_DB') ?: ($cfg['db'] ?? (__DIR__ . '/data/egenstemme-share.sqlite'));
 $ORIGINS = array_filter(array_map('trim', explode(',', getenv('PB_ALLOWED_ORIGINS') ?: ($cfg['origins'] ?? 'https://remimarents.github.io'))));
 const MAX_CT = 30 * 1024 * 1024;   // maks størrelse på kryptert kopi (base64)
 const INVITE_AGE = 600;            // engangskode: 10 minutter
@@ -109,7 +109,7 @@ if ($method === 'POST') {
 }
 
 // Helse: brukes av appen for å se om serveren finnes
-if ($a === 'health') out(200, ['ok' => true, 'service' => 'prateboks-share', 'version' => 1]);
+if ($a === 'health') out(200, ['ok' => true, 'service' => 'egenstemme-share', 'version' => 1]);
 
 // Brukerens iPad oppretter et tomt rom (tilfeldig id, ingen konto, ingen navn)
 if ($a === 'space' && $method === 'POST') {

@@ -1,7 +1,7 @@
-// Kryptert sikkerhetskopi (.prateboks): AES-GCM, nøkkel fra passord via PBKDF2 (600 000 iterasjoner).
+// Kryptert sikkerhetskopi (.egenstemme): AES-GCM, nøkkel fra passord via PBKDF2 (600 000 iterasjoner).
 import { entries, get, put, clear } from './store.js';
 
-const MAGIC = 'PRATEBOKS1';
+const MAGIC = 'EGENSTEMME1';
 const ITER = 600000;
 const enc = new TextEncoder();
 const dec = new TextDecoder();

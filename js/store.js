@@ -1,5 +1,5 @@
 // Lokal lagring (IndexedDB). Alt tm-data ligger kun på denne enheten.
-let DB_NAME = 'prateboks';
+let DB_NAME = 'egenstemme';
 const DB_VERSION = 1;
 let dbPromise = null;
 

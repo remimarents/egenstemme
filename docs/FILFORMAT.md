@@ -1,4 +1,4 @@
-# Filformatet .prateboks
+# Filformatet .egenstemme
 
 *Det burde være gratis å snakke.*
 
@@ -9,7 +9,7 @@ så hvem som helst kan lese den ut igjen med passordet – også uten EgenStemme
 
 | Byte | Innhold |
 | --- | --- |
-| 0–9 | Teksten `PRATEBOKS1` (ASCII) |
+| 0–9 | Teksten `EGENSTEMME1` (ASCII) |
 | 10 | `1` hvis innholdet er gzip-komprimert, ellers `0` |
 | 11–26 | Salt (16 byte) |
 | 27–38 | IV (12 byte) |

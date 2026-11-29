@@ -118,7 +118,7 @@ export function showWelcome() {
 }
 
 /** Samme forside, åpnes fra voksenmenyen. */
-export function openAboutPrateboks() {
+export function openAboutEgenStemme() {
   closePanel();
   withSound(() => mountLanding({ primaryLabel: 'Lukk', onPrimary: () => {} }));
 }

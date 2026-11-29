@@ -39,12 +39,12 @@ Oppsettet deles opp i biter: hver side på tavla, hver innstilling og hvert bild
 API-et er én PHP-fil uten avhengigheter: `server/index.php` (PHP 8.3, PDO SQLite). Det rører ikke Dagsplan.
 
 1. Kopier mappen `server/` til webserveren som `…/pb/api/`, slik at `https://ferdighet.no/pb/api/index.php` finnes.
-2. Lag en mappe for databasen **utenfor webroten**, f.eks. `/var/lib/prateboks/`, og gi PHP-brukeren skrivetilgang (`chown www-data /var/lib/prateboks && chmod 700 /var/lib/prateboks`).
+2. Lag en mappe for databasen **utenfor webroten**, f.eks. `/var/lib/egenstemme/`, og gi PHP-brukeren skrivetilgang (`chown www-data /var/lib/egenstemme && chmod 700 /var/lib/egenstemme`).
 3. Kopier `server/config.example.php` til `server/config.php` på serveren og sett:
-   - `'db' => '/var/lib/prateboks/prateboks-share.sqlite'`
+   - `'db' => '/var/lib/egenstemme/egenstemme-share.sqlite'`
    - `'origins' => 'https://remimarents.github.io'` (nettsteder som får bruke API-et; samme domene er alltid tillatt)
 4. Sørg for at PHP tillater store forespørsler (kopier med bilder): `post_max_size = 32M` og `memory_limit = 256M`. `server/.user.ini` (PHP-FPM) og `server/.htaccess` (Apache mod_php) gjør dette der det støttes. På nginx: `client_max_body_size 32m;`.
-5. Sjekk: `https://ferdighet.no/pb/api/?a=health` skal svare `{"ok":true,"service":"prateboks-share","version":1}`.
+5. Sjekk: `https://ferdighet.no/pb/api/?a=health` skal svare `{"ok":true,"service":"egenstemme-share","version":1}`.
 6. Fortell appen hvor API-et er:
    - Ligger appen også på `ferdighet.no/pb/`, finner den API-et automatisk (`/pb/api/`).
    - Kjøres appen fra GitHub Pages, sett `export const SHARE_API = 'https://ferdighet.no/pb/api/';` i `js/config.js`, commit og push.
@@ -58,7 +58,7 @@ Inntil serveren er satt opp, viser appen «Ikke tilgjengelig ennå» og fortsett
 - iPaden får hjelperens endringer først når den er på nett med EgenStemme åpen (Safari/hjemskjerm-apper kjører ikke i bakgrunnen).
 - Hvis sikkerhetskopien slås av, kan hjelpere ikke jobbe med oppsettet.
 - På iPhone/iPad er Safari og en app lagt til på Hjem-skjermen to separate lagre. En hjelper som kobler til i Safari og senere legger appen til Hjem-skjermen, må koble til på nytt med ny kode.
-- Mister brukerens iPad både data og nøkkel (f.eks. «Slett alt»), kan ikke serveren gjenopprette noe – det er nettopp fordi den ikke har nøkkelen. Bruk også .prateboks-filen (Sikkerhetskopi) innimellom.
+- Mister brukerens iPad både data og nøkkel (f.eks. «Slett alt»), kan ikke serveren gjenopprette noe – det er nettopp fordi den ikke har nøkkelen. Bruk også .egenstemme-filen (Sikkerhetskopi) innimellom.
 
 ---
 

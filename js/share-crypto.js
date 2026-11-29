@@ -43,7 +43,7 @@ export const codeHash = (code) => sha256hex(`pb-invite:${code}`);
 // Enhetsnøkkel avledes av engangskoden (HKDF). Serveren ser aldri koden, bare hashen.
 export async function codeDeviceKey(code) {
   const base = await crypto.subtle.importKey('raw', enc.encode(code), 'HKDF', false, ['deriveBits']);
-  const bits = await crypto.subtle.deriveBits({ name: 'HKDF', hash: 'SHA-256', salt: enc.encode('prateboks-deling-v1'), info: enc.encode('device-key') }, base, 256);
+  const bits = await crypto.subtle.deriveBits({ name: 'HKDF', hash: 'SHA-256', salt: enc.encode('egenstemme-deling-v1'), info: enc.encode('device-key') }, base, 256);
   return new Uint8Array(bits);
 }
 

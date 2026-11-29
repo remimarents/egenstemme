@@ -33,7 +33,7 @@ export function saveLink(link) { saveLinks([...links().filter((l) => l.spaceId !
 export async function removeLink(spaceId) {
   saveLinks(links().filter((l) => l.spaceId !== spaceId));
   if (ctx?.kind === 'device' && ctx.spaceId === spaceId) await closeDb();
-  await new Promise((res) => { const r = indexedDB.deleteDatabase(`prateboks-h-${spaceId}`); r.onsuccess = r.onerror = r.onblocked = () => res(); });
+  await new Promise((res) => { const r = indexedDB.deleteDatabase(`egenstemme-h-${spaceId}`); r.onsuccess = r.onerror = r.onblocked = () => res(); });
 }
 
 // ---------- API ----------
@@ -55,7 +55,7 @@ export async function serverAvailable(base = shareApiBase()) {
     const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 5000);
     const res = await fetch(`${base}?a=health`, { cache: 'no-store', signal: ctl.signal });
     clearTimeout(t);
-    return res.ok && (await res.json()).service === 'prateboks-share';
+    return res.ok && (await res.json()).service === 'egenstemme-share';
   } catch { return false; }
 }
 
@@ -327,7 +327,7 @@ export async function joinWithCode(rawCode, deviceName, apiOverride) {
 export async function startHelper(spaceId) {
   const link = links().find((l) => l.spaceId === spaceId);
   if (!link) return { ok: false, reason: 'missing' };
-  setDbName(`prateboks-h-${spaceId}`);
+  setDbName(`egenstemme-h-${spaceId}`);
   ctx = { kind: 'device', api: link.api, token: link.token, spaceId, link };
   dirty = false;
   await syncNow();
