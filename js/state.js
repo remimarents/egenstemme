@@ -3,7 +3,7 @@ import { get, put, addSnapshot } from './store.js';
 import { DEFAULT_TOUCH } from './touch-guard.js';
 import { dutyPage, DUTY_ID } from './vocab.js';
 
-export const APP_VERSION = '0.8.0';
+export const APP_VERSION = '0.9.0';
 
 export const state = {
   profile: null,
@@ -21,6 +21,8 @@ export function defaultProfile() {
     touch: { ...DEFAULT_TOUCH },
     colorMode: 'kant', // 'kant' | 'fyll' | 'av'
     showLabels: true,
+    theme: 'lys', // 'lys' | 'mork' (bare talebrettet)
+    spacing: 'normal', // 'tett' | 'normal' | 'luftig'
     pronunciations: [],
     lockHash: null, lockSalt: null,
     features: { autoHome: true, signSymbols: true, alarmSound: true },

@@ -394,3 +394,67 @@ input[type="range"] { width: 100%; height: 36px; }
 .slogan-word.out { opacity: 0; transform: translateY(-.35em); }
 @media (prefers-reduced-motion: reduce) { .es-animated .es-dot { animation: none; } .slogan-word { transition: none; } }
 .es-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+
+/* =====================================================================
+   v0.9: modernisert talebrett
+   - Like linjeikoner (SVG) i stedet for emoji, som ser ulike ut fra iOS-versjon til iOS-versjon.
+   - Større tekst i meldingsstripa (TD Snap, Grid 3 og Proloquo2Go viser setningen tydelig).
+   - Mørk bakgrunn som valg (anbefales ved CVI og gir mindre blending).
+   - Valgfri avstand mellom knapper (mer luft gjør symbolene raskere å finne).
+   - Synlig fokus for tastatur og bryterstyring.
+   ===================================================================== */
+.ico { flex: none; }
+svg.ico { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sbtn svg.ico { font-size: 30px; }
+.sbtn.speak svg.ico { font-size: 38px; stroke-width: 2.2; }
+.nbtn svg.ico { font-size: 24px; }
+.sbtn, .nbtn { transition: transform .08s ease, background-color .15s ease; }
+.sbtn { font-weight: 650; color: var(--ink); }
+.nbtn.current { background: var(--navy); }
+
+/* Meldingsstripe: setningen skal leses på avstand */
+.chip { background: transparent; padding: 2px 8px; }
+.chip span { font-size: clamp(15px, calc(var(--bar-h) * .2), 22px); font-weight: 700; }
+.strip-hint { font-size: 19px; }
+#strip.speaking { box-shadow: 0 0 0 3px var(--ok) inset; background: color-mix(in srgb, var(--ok) 7%, var(--surface)); }
+
+/* Synlig fokus (Bluetooth-tastatur, bryter, Full tastaturtilgang på iPad) */
+.sbtn:focus-visible, .nbtn:focus-visible, .cell:focus-visible, .btn:focus-visible, .seg-btn:focus-visible, .tile:focus-visible {
+  outline: 4px solid var(--accent); outline-offset: 2px;
+}
+
+/* Avstand mellom knapper */
+#app[data-spacing="tett"] { --gap: 5px; }
+#app[data-spacing="luftig"] { --gap: 14px; }
+#app[data-spacing="luftig"] #grid { padding: 12px; }
+
+/* Mørk bakgrunn: bare talebrettet. Voksenmenyen beholder lyst tema. */
+#app[data-theme="mork"] {
+  --bg: #0d1117; --surface: #1b222c; --ink: #f2f5f9; --muted: #a3afbd; --line: #333d4a; --navy: #3b82f6;
+  background: var(--bg); color: var(--ink);
+}
+body:has(#app[data-theme="mork"]) { background: #0d1117; }
+#app[data-theme="mork"] .sbtn:active { background: #252e3a; }
+#app[data-theme="mork"] #page-title { color: var(--ink); }
+#app[data-theme="mork"] .chip { background: transparent; }
+#app[data-theme="mork"] .chip img, #app[data-theme="mork"] .cell .sym { background: #fff; border-radius: 10px; }
+#app[data-theme="mork"] .cell.text-only .label { color: var(--ink); }
+#app[data-theme="mork"] .cell .label { color: var(--ink); }
+#app[data-theme="mork"] .cell.empty { background: transparent; }
+#app[data-theme="mork"] #grid[data-color="fyll"] .cell:not(.empty) { background: color-mix(in srgb, var(--wc) 32%, #1b222c); }
+#app[data-theme="mork"] #grid[data-highlight="fyll"] .cell.pressing { background: #8a7400; }
+#app[data-theme="mork"] .empty-note { background: var(--surface); color: var(--muted); }
+
+@media (max-width: 700px) {
+  .sbtn svg.ico { font-size: 22px; }
+  .sbtn.speak svg.ico { font-size: 28px; }
+  .nbtn svg.ico { font-size: 22px; }
+  .chip span { font-size: 13px; }
+  .chip img { height: calc(var(--bar-h) - 36px); width: calc(var(--bar-h) - 36px); }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .sbtn svg.ico { font-size: 19px; }
+  .sbtn.speak svg.ico { font-size: 24px; }
+  .nbtn svg.ico { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .sbtn, .nbtn, .cell { transition: none; } }
