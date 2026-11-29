@@ -44,6 +44,7 @@ export const LEVELS = {
 };
 export const HUB_ID = 'alle';
 export const DUTY_ID = 'pajobb';
+export const MY_PHRASES = 'mk-fraser'; // Mine kort → Mine fraser (egne fraser)
 // Standard ordklasse (farge) for brukerens egne kort
 export const CARD_DEFAULT_CLS = { 'mk-familie': 'person', 'mk-venner': 'person', 'mk-personale': 'person', 'mk-aktiviteter': 'verb', 'mk-steder': 'noun', 'mk-ting': 'noun' };
 export const CARD_NOUN = { 'mk-familie': 'familiemedlem', 'mk-venner': 'venn', 'mk-personale': 'ansatt', 'mk-aktiviteter': 'aktivitet', 'mk-steder': 'sted', 'mk-ting': 'ting' };
@@ -112,7 +113,9 @@ function categoryPages(c) {
   }
   out.push(page(c.id, c.label, c.subs.map((s) => folderCell(s.id, s.label, s)), { kind: 'category', cat: c.id }));
   for (const s of c.subs) {
-    if (c.id === 'minekort') {
+    if (s.id === MY_PHRASES) {
+      out.push(page(s.id, s.label, [], { kind: 'phrases', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne fraser (voksenmenyen → Rediger tavla → «＋ Egen frase»).' }));
+    } else if (c.id === 'minekort') {
       const cells = [];
       if (s.id === 'mk-personale') cells.push({ id: uid('c'), vocabId: 'mappe-pajobb', label: 'Hvem er på jobb i dag?', cls: 'folder', symbol: { src: 'auto', dagsplan: 'hjelper', mulberry: 'care_assistant_1a' }, action: { type: 'folder', target: DUTY_ID }, hidden: false });
       out.push(page(s.id, s.label, cells, { kind: 'cards', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne kort med bilde og navn (voksenmenyen → Rediger tavla).' }));

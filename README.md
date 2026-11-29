@@ -25,6 +25,7 @@ Felles innlogging med Dagsplan er **ikke** koblet på i v1.
 - **Hvem er på jobb i dag?**: personalkort kan hukes av som «på jobb i dag» (voksenmeny → «Hvem er på jobb i dag?», eller i redigering). Brukeren ser da store bilder + navn under Mine kort → Personale. Valget gjelder bare dagens dato og nullstilles av seg selv.
 - **Finn ord** (redigering): søker i hele tavla og viser hvor ordet ligger (f.eks. «Hjem › Folk › Yrker og hjelpere»), og hopper dit.
 - **Hurtigfraser** (egen knapp) inkl. «Ring etter hjelp!» med valgfri varsellyd, og **225 ferdige fraser i 14 situasjonsmapper** (Morgen, Måltid, Do og stell, Kropp og helse, Følelser, Hjelp og beskjeder, Prate sammen, Lek og fritid, Skole og jobb, Ute og på tur, Butikk og kafé, Kveld og natt, Folk jeg kjenner, Planer og tid).
+- **Legg til** (i Rediger tavla, høyre panel): snarveier til personale, familie, venner og favoritter med bilde, «Egen frase» (Mine kort → Mine fraser) og «Eget ord på denne siden».
 - **Ordformer**: «Ordform»-knappen i meldingsstripen bøyer siste ord (spise → spiser/spiste/spist, bil → bilen/biler/bilene, stor → stort/store/større/størst). Ca. 5 200 former, hentet fra Norsk ordbank og lest inn med samme stemme.
 - **Berøringsvern**: holdetid (0–2000 ms, med fremdriftsstrek), aktiver ved slipp, pause etter valg (ignorer gjentatte trykk), ignorer flere fingre, markering (kontur/fyll/invertert/av), klikklyd, testflate. Ingen sveip/zoom/kontekstmeny.
 - **Tale**: Web Speech nb-NO, stemmevalg, hastighet, uttaleordliste («sies som»). Prioritet: eget opptak → uttale → tekst.

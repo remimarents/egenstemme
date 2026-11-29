@@ -156,6 +156,10 @@ def main():
             subs[sid] = (c, sub)
         assert len(c['subs']) <= 30, cid
 
+    # Mine fraser: egen side under Mine kort der personalet skriver inn egne fraser
+    if not any(x['id'] == 'mk-fraser' for x in cats['minekort']['subs']):
+        cats['minekort']['subs'].append({'id': 'mk-fraser', 'label': 'Mine fraser', 'words': [], 'dagsplan': None, 'mulberry': 'talk_1_,_to'})
+
     # situasjonsfraser
     groups = []
     for gid, glabel, cls, sym, phrases in F.SITUASJONER:
