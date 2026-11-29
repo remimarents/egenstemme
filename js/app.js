@@ -8,8 +8,8 @@ import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './spe
 import { prefetchVoicePack } from './voice.js';
 import { symbolUrl } from './symbols.js';
 import { h, toast } from './ui.js';
-import { openAdultMenu, runSetupWizard, backupReminder, openPlannerView } from './adult.js';
-import { defaultProfile, saveProfile } from './state.js';
+import { openAdultMenu, runSetupWizard, backupReminder } from './adult.js';
+import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap } from './editor.js';
 import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
 import { formsFor, openForms } from './forms.js';
@@ -117,6 +117,9 @@ function renderAll() {
 }
 
 async function boot() {
+  // Planleggere har en egen side med innlogging. Gamle snarveier (?planlegger / #planlegger) sendes dit.
+  if (new URLSearchParams(location.search).has('planlegger') || location.hash === '#planlegger') { location.replace(plannerUrl()); return; }
+
   // Blokker sveip/zoom/kontekstmeny i tm-modus
   document.addEventListener('gesturestart', (e) => e.preventDefault());
   document.addEventListener('dblclick', (e) => e.preventDefault());
@@ -126,14 +129,7 @@ async function boot() {
 
   await loadVocab();
   await loadState();
-  const planner = new URLSearchParams(location.search).has('planlegger') || location.hash === '#planlegger';
-  if (!state.profile?.setupDone && planner) {
-    // Direkte til planleggervisningen: hopp over forside og veiviser (standardoppsett, ingen kode ennå)
-    state.profile = { ...defaultProfile(), setupDone: true };
-    await saveProfile();
-  } else if (!state.profile?.setupDone) {
-    await runSetupWizard();
-  }
+  if (!state.profile?.setupDone) await runSetupWizard();
   if (!state.board) {
     state.board = defaultBoard(state.profile.level);
     await saveBoard();
@@ -164,7 +160,6 @@ async function boot() {
   });
   render();
   startShare();
-  if (planner) openPlannerView();
 
   backupReminder();
 

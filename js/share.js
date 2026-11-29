@@ -7,7 +7,7 @@ import { state } from './state.js';
 import * as S from './sync.js';
 import { formatCode, normalizeCode } from './share-crypto.js';
 import { qrcode } from '../vendor/qrcode/qrcode.mjs';
-import { SHARING_ENABLED } from './config.js';
+import { sharingAvailable, plannerUrl } from './config.js';
 
 const css = h('link', { rel: 'stylesheet', href: new URL('../css/share.css', import.meta.url).href });
 document.head.append(css);
@@ -20,9 +20,9 @@ export const EXPLAIN = 'Kryptert sikkerhetskopi står på med vilje. Oppsettet k
 // ---------------- Oppstart ----------------
 // Returnerer { stop: true } når en egen skjerm (koble til / velg bruker) tar over.
 export async function shareBoot() {
-  if (!SHARING_ENABLED) return {};
   const hp = new URLSearchParams(location.hash.slice(1));
-  if (hp.get('pb')) { showJoin(hp.get('pb'), hp.get('api') || ''); return { stop: true }; }
+  // Eldre QR-koder pekte hit: kobling skjer nå i planleggerdelen (med innlogging)
+  if (hp.get('pb')) { location.replace(plannerUrl(location.hash.slice(1))); return { stop: true }; }
   const qp = new URLSearchParams(location.search);
   const helperId = qp.get('hjelper');
   if (helperId) {
@@ -31,22 +31,21 @@ export async function shareBoot() {
     return { helper: true };
   }
   if (!(await get('kv', 'profile'))) {
-    // Enhet som allerede hjelper noen: velg bruker eller sett opp. Helt ny enhet: liten knapp under oppsettet.
+    // Enhet som allerede brukes av en planlegger: velg bruker eller sett opp. Helt ny enhet: liten lenke til planleggerdelen.
     if (S.links().length) return new Promise((resolve) => showChooser(resolve));
-    document.body.append(h('button', { class: 'btn', id: 'share-join-fab', onclick: () => showJoin('', '') }, 'Koble til som hjelper'));
+    document.body.append(h('a', { class: 'btn', id: 'share-join-fab', href: plannerUrl() }, 'Er du planlegger? Logg inn her'));
   }
   return {};
 }
 
 export async function startShare() {
-  if (!SHARING_ENABLED) return;
   document.getElementById('share-join-fab')?.remove();
   if (S.isHelper()) { renderHelperBar(); S.onStatus(renderHelperBar); return; }
-  S.startOwner();
+  if (sharingAvailable()) S.startOwner();
 }
 
 const goHelper = (spaceId) => { const u = new URL('./', location.href); u.search = `?hjelper=${encodeURIComponent(spaceId)}`; u.hash = ''; location.href = u.href; };
-const goHome = () => { const u = new URL('./', location.href); u.search = ''; u.hash = ''; location.href = u.href; };
+const goHome = () => { location.href = plannerUrl(); }; // hjelpere/planleggere går tilbake til planleggerdelen
 
 function screen(...kids) {
   document.getElementById('share-screen')?.remove();
@@ -59,11 +58,11 @@ function showChooser(resolve) {
   const list = S.links();
   const el = screen(
     h('h1', {}, 'EgenStemme'),
-    list.length ? h('section', {}, h('h3', {}, 'Brukere du hjelper'),
+    list.length ? h('section', {}, h('h3', {}, 'Brukere du planlegger for'),
       ...list.map((l) => h('div', { class: 'share-dev' }, h('strong', {}, l.name || 'Bruker'), h('span', { class: 'muted' }, ROLE_NAME[l.role]),
         h('button', { class: 'btn primary', onclick: () => goHelper(l.spaceId) }, 'Åpne')))) : null,
     h('button', { class: 'btn primary big', onclick: () => { el.remove(); resolve({}); } }, 'Sett opp denne iPaden for en bruker'),
-    h('button', { class: 'btn big', onclick: () => showJoin('', '') }, 'Koble til som hjelper (QR-kode eller engangskode)'));
+    h('a', { class: 'btn big', href: plannerUrl() }, 'Gå til planleggerdelen'));
 }
 
 function showHelperProblem(reason) {
@@ -71,33 +70,32 @@ function showHelperProblem(reason) {
     : reason === 'missing' ? 'Denne enheten er ikke koblet til denne brukeren.'
       : 'Fikk ikke hentet brukerens oppsett. Sjekk nettet og prøv igjen.';
   screen(h('h1', {}, 'EgenStemme'), h('p', {}, msg),
-    h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', onclick: () => location.reload() }, 'Prøv igjen'), h('button', { class: 'btn', onclick: goHome }, 'Til start')));
+    h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', onclick: () => location.reload() }, 'Prøv igjen'), h('button', { class: 'btn', onclick: goHome }, 'Til planleggeren')));
 }
 
-// ---------------- Koble til som hjelper ----------------
-function showJoin(prefill, apiOverride) {
+// ---------------- Koble til en bruker (brukes av planleggerdelen) ----------------
+/** Skjema for engangskode fra brukerens iPad. onJoined(link) kalles når koblingen er laget. */
+export function joinForm({ prefill = '', apiOverride = '', deviceName = '', onJoined }) {
   const codeIn = h('input', { class: 'input big', value: prefill ? formatCode(normalizeCode(prefill) || prefill) : '', placeholder: 'XXXX-XXXX-XXXX-XXXX-XXXX', autocomplete: 'off', autocapitalize: 'characters', 'aria-label': 'Engangskode' });
-  const nameIn = h('input', { class: 'input big', placeholder: 'Enhetsnavn, f.eks. Kommunens PC', 'aria-label': 'Enhetsnavn' });
-  const msg = h('p', { class: 'muted' });
+  const nameIn = h('input', { class: 'input big', value: deviceName, placeholder: 'Enhetsnavn, f.eks. Kommunens PC', 'aria-label': 'Enhetsnavn' });
+  const msg = h('p', { class: 'muted', role: 'status' });
   const scanBox = h('div', {});
-  const go = async (btn) => {
+  const btn = h('button', { class: 'btn primary big', type: 'submit' }, 'Koble til');
+  return h('form', { class: 'join-form', onsubmit: async (e) => {
+    e.preventDefault();
     btn.disabled = true; msg.textContent = 'Kobler til …';
     try {
-      const link = await S.joinWithCode(codeIn.value, nameIn.value.trim() || 'Hjelper', apiOverride || undefined);
-      history.replaceState(null, '', location.pathname);
-      goHelper(link.spaceId);
-    } catch (e) { msg.textContent = e.message; btn.disabled = false; }
-  };
-  const btn = h('button', { class: 'btn primary big', onclick: (e) => go(e.currentTarget) }, 'Koble til');
-  screen(
-    h('h1', {}, 'Koble til som hjelper'),
-    h('p', {}, 'Du får tilgang til denne ene brukerens oppsett. Koden gjelder i 10 minutter og kan brukes én gang.'),
-    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Engangskode'), codeIn),
-    navigator.mediaDevices?.getUserMedia ? h('button', { class: 'btn', onclick: () => scan(scanBox, (code) => { codeIn.value = formatCode(code); }) }, '📷 Skann QR-kode') : null,
+      const link = await S.joinWithCode(codeIn.value, nameIn.value.trim() || 'Planlegger', apiOverride || undefined);
+      msg.textContent = '';
+      await onJoined(link);
+    } catch (err) { msg.textContent = err.message; }
+    btn.disabled = false;
+  } },
+    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Engangskode fra brukerens iPad'), codeIn),
+    navigator.mediaDevices?.getUserMedia ? h('button', { class: 'btn', type: 'button', onclick: () => scan(scanBox, (code) => { codeIn.value = formatCode(code); }) }, '📷 Skann QR-kode') : null,
     scanBox,
-    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn på denne enheten'), nameIn),
-    btn, msg,
-    h('button', { class: 'btn ghost', onclick: goHome }, 'Avbryt'));
+    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn på denne enheten (vises bare på brukerens iPad)'), nameIn),
+    btn, msg);
 }
 
 async function loadJsQR() {
@@ -145,11 +143,11 @@ function renderHelperBar() {
   if (!link) { if (S.getStatus().code === 'revoked') showHelperProblem('revoked'); old?.remove(); return; }
   const st = S.getStatus();
   const bar = h('div', { id: 'helper-bar' },
-    h('span', { class: 'grow' }, `Hjelper for ${state.profile?.displayName || link.name || 'bruker'} · ${ROLE_NAME[link.role]} · ${st.text || ''}`),
+    h('span', { class: 'grow' }, `Planlegger for ${state.profile?.displayName || link.name || 'bruker'} · ${ROLE_NAME[link.role]} · ${st.text || ''}`),
     link.role === 'edit'
       ? h('button', { class: 'btn', onclick: () => import('./adult.js').then((m) => m.openAdultMenu()) }, 'Meny')
       : h('button', { class: 'btn', onclick: () => import('./signs.js').then((m) => m.openSignList()) }, 'Tegnliste'),
-    h('button', { class: 'btn', onclick: goHome }, 'Bytt bruker'));
+    h('button', { class: 'btn', onclick: goHome }, 'Til planleggeren'));
   if (old) old.replaceWith(bar); else document.body.prepend(bar);
 }
 
@@ -159,7 +157,7 @@ export async function openAccess() {
   const statusEl = h('p', { class: 'share-status' });
   const devBox = h('div', {});
   const toggle = h('div', { class: 'seg' });
-  const giveBtn = h('button', { class: 'btn primary', onclick: openGive }, 'Gi tilgang');
+  const giveBtn = h('button', { class: 'btn primary', onclick: openGive }, 'Koble til planlegger');
   const paint = async () => {
     const cfg = await S.ownerConfig();
     const st = S.getStatus();
@@ -173,7 +171,7 @@ export async function openAccess() {
     giveBtn.disabled = !ready;
     const devs = ready ? await S.ownerDevices() : [];
     devBox.replaceChildren(...(devs.length ? devs.map((d) => h('div', { class: 'share-dev' },
-      h('strong', {}, d.name || 'Hjelper-enhet'),
+      h('strong', {}, d.name || 'Planlegger'),
       h('div', { class: 'seg small' }, ...['view', 'edit'].map((r) => h('button', { class: `seg-btn${d.role === r ? ' on' : ''}`, onclick: async () => {
         if (d.role === r) return;
         try { await S.setDeviceRole(d.id, r); toast(`${d.name || 'Enheten'}: ${ROLE_NAME[r]}`); paint(); } catch (e) { toast(e.message); }
@@ -184,12 +182,12 @@ export async function openAccess() {
       } }, 'Fjern tilgang'))) : [h('p', { class: 'muted' }, ready ? 'Ingen enheter har tilgang ennå.' : '')]));
   };
   const off = S.onStatus(() => paint());
-  openPanel('Tilgang', h('div', {},
+  openPanel('Planleggere', h('div', {},
     h('section', { class: 'set-sec' }, h('h3', {}, 'Kryptert sikkerhetskopi'),
       h('div', { class: 'row wrap' }, toggle, statusEl),
       h('div', { class: 'share-explain' }, EXPLAIN)),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Enheter med tilgang'), devBox, giveBtn,
-      h('p', { class: 'muted' }, 'Personalet kobler til her på brukerens iPad etter beskjed fra vergen. Trykk «Gi tilgang», velg tilgangsnivå og la hjelperen scanne QR-koden – eller skrive inn engangskoden på PC.'))),
+    h('section', { class: 'set-sec' }, h('h3', {}, 'Planleggere med tilgang'), devBox, giveBtn,
+      h('p', { class: 'muted' }, 'Planleggeren logger inn på egenstemme.no/planlegger med kontoen fra Min Dagsplan. Trykk «Koble til planlegger» her på brukerens iPad, velg tilgangsnivå og la planleggeren scanne QR-koden eller skrive inn engangskoden.'))),
   { onClose: off });
   paint();
 }
@@ -217,11 +215,11 @@ function openGive() {
       }, 1000);
       out.replaceChildren(h('div', { class: 'share-qr' }, qrEl,
         h('div', {}, h('p', {}, 'Engangskode'), h('p', { class: 'share-code', 'data-code': inv.code }, formatCode(inv.code)), h('p', { class: 'muted' }, left),
-          h('p', { class: 'muted' }, 'Scann med kameraet, eller åpne EgenStemme på PC-en, velg «Koble til som hjelper» og skriv inn koden.'))));
+          h('p', { class: 'muted' }, 'Scann med kameraet, eller logg inn på egenstemme.no/planlegger og skriv inn koden der.'))));
     } catch (e) { out.replaceChildren(h('p', {}, e.message)); }
     btn.disabled = false;
   };
-  openPanel('Gi tilgang', h('div', {},
+  openPanel('Koble til planlegger', h('div', {},
     h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Tilgangsnivå'), roleSeg),
     h('button', { class: 'btn primary big', onclick: (e) => make(e.currentTarget) }, 'Lag engangskode'),
     out),
@@ -231,7 +229,7 @@ function openGive() {
 function openHelperAccess() {
   const link = S.helperLink();
   openPanel('Tilgang', h('div', {},
-    h('p', {}, `Denne enheten er koblet til som hjelper (${ROLE_NAME[link.role]}).`),
+    h('p', {}, `Denne enheten er koblet til som planlegger (${ROLE_NAME[link.role]}).`),
     h('p', { class: 'share-status' }, S.getStatus().text || ''),
     h('div', { class: 'share-explain' }, EXPLAIN),
     h('button', { class: 'btn danger', onclick: async () => {

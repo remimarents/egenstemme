@@ -1,0 +1,25 @@
+/* Planleggerdelen: vanlig side som kan rulles (talebrettet låser rulling) */
+html, body.planner { height: auto; min-height: 100%; overflow: auto; position: static; -webkit-user-select: text; user-select: text; touch-action: auto; overscroll-behavior: auto; }
+body.planner { background: var(--bg); }
+#planner { max-width: 760px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 20px) 16px 40px; display: flex; flex-direction: column; gap: 18px; }
+.pl-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+.pl-head h1 { margin: 0; font-size: 26px; color: var(--navy); }
+.pl-head .who { color: var(--muted); font-size: 15px; }
+.pl-card { background: var(--surface); border-radius: var(--radius); padding: 18px; box-shadow: 0 0 0 1px var(--line) inset; display: flex; flex-direction: column; gap: 12px; }
+.pl-card h2 { margin: 0; font-size: 20px; }
+.pl-card p { margin: 0; line-height: 1.45; }
+.pl-user { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.pl-user:first-of-type { border-top: 0; }
+.pl-user .name { flex: 1; min-width: 160px; font-weight: 600; }
+.pl-user .role { color: var(--muted); font-size: 14px; }
+.pl-steps { margin: 0; padding-left: 22px; line-height: 1.6; }
+.account-form, .join-form { display: flex; flex-direction: column; gap: 12px; max-width: 420px; }
+.account-form label, .join-form .field { display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
+.input { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 17px; background: #fff; }
+.input.big { font-size: 18px; }
+.banner { border-radius: 12px; padding: 10px 14px; background: #eef5ff; }
+.banner.warn { background: #fff4e5; }
+a.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; color: inherit; }
+a.btn.primary { color: #fff; }
+.join-form video { width: 100%; max-width: 420px; border-radius: 12px; background: #000; }
+@media (max-width: 480px) { .pl-user .btn { flex: 1; } }

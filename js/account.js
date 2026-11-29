@@ -48,18 +48,19 @@ function showSignedIn(body, me) {
     h('p', { class: 'muted' }, 'Tavla, egne kort, bilder og opptak lagres fortsatt bare på denne iPaden.'));
 }
 
-function showLogin(body) {
+/** Innloggingsskjema med Min Dagsplan-kontoen. onSignedIn(me) kalles etter vellykket innlogging. */
+export function loginForm(onSignedIn) {
   const user = h('input', { class: 'input', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', maxlength: '64', 'aria-label': 'Brukernavn' });
   const pass = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', maxlength: '256', 'aria-label': 'Passord' });
   const status = h('p', { class: 'muted', role: 'status' });
   const submit = h('button', { class: 'btn primary', type: 'submit' }, 'Logg inn');
-  const form = h('form', { class: 'account-form', onsubmit: async (e) => {
+  return h('form', { class: 'account-form', onsubmit: async (e) => {
     e.preventDefault();
     submit.disabled = true; status.textContent = '';
     try {
       await api('login', { username: user.value, password: pass.value });
       pass.value = '';
-      showSignedIn(body, await api('me'));
+      onSignedIn(await api('me'));
     } catch (err) {
       status.textContent = err.message;
     } finally { submit.disabled = false; }
@@ -67,8 +68,11 @@ function showLogin(body) {
     h('label', {}, 'Brukernavn', user),
     h('label', {}, 'Passord', pass),
     submit, status);
+}
+
+function showLogin(body) {
   body.replaceChildren(
     h('p', {}, 'Logg inn med kontoen fra Min Dagsplan.'),
-    form,
+    loginForm((me) => showSignedIn(body, me)),
     h('p', {}, h('a', { href: '/konto/glemt-passord.html' }, 'Glemt passord?')));
 }

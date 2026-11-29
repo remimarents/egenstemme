@@ -266,8 +266,7 @@ export async function createInvite(role = 'edit') {
   if (!res.ok) throw new Error(res.data.error || 'Kunne ikke lage engangskode');
   cfg.devices.push({ id: deviceId, dk: C.b64u(dk), createdAt: new Date().toISOString() });
   await saveOwner(cfg);
-  const url = new URL('./', location.href);
-  url.search = '';
+  const url = new URL('../planlegger/', import.meta.url); // planleggeren logger inn og kobler til der
   let hash = `pb=${code}`;
   try { if (localStorage.getItem('pb-share-api')) hash += `&api=${encodeURIComponent(cfg.api)}`; } catch { /* */ }
   url.hash = hash;
