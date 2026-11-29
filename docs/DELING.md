@@ -5,7 +5,7 @@
 ## Kort fortalt
 - Arbeidskopien av oppsettet (tavle, dagsplaner, egne kort og bilder, tegnliste, innstillinger) ligger på **brukerens egen iPad**.
 - **Kryptert sikkerhetskopi står på som standard.** Oppsettet krypteres på iPaden og legges på serveren som uleselig chiffertekst.
-- Personalet gir en hjelper-enhet (PC, iPad, telefon) tilgang med en **engangs QR-kode eller engangskode** fra brukerens iPad. Hjelperen kan da jobbe med oppsettet, også når brukerens iPad er av. iPaden henter endringene neste gang den er på nett med PrateBoks åpen.
+- Personalet gir en hjelper-enhet (PC, iPad, telefon) tilgang med en **engangs QR-kode eller engangskode** fra brukerens iPad. Hjelperen kan da jobbe med oppsettet, også når brukerens iPad er av. iPaden henter endringene neste gang den er på nett med EgenStemme åpen.
 - Rettigheter per hjelper-enhet: **Kan se**, **Kan redigere** (standard) og **Fjern tilgang**.
 
 ## Dette er designet slik med vilje – og det er trygt og kryptert
@@ -24,8 +24,8 @@ Personalet kobler til på brukerens iPad etter muntlig beskjed fra vergen. Appen
 **På brukerens iPad:** Voksenmeny → **Tilgang** → **Gi tilgang** → velg *Kan redigere* eller *Kan se* → **Lag engangskode**.
 
 **På hjelperens enhet:**
-- Telefon/iPad: scann QR-koden med kameraet. Lenken åpner PrateBoks og kobler til.
-- PC: åpne PrateBoks, trykk «Kom i gang» på forsiden og så **Koble til som hjelper** nede til venstre, og skriv inn engangskoden (eller skann med webkamera).
+- Telefon/iPad: scann QR-koden med kameraet. Lenken åpner EgenStemme og kobler til.
+- PC: åpne EgenStemme, trykk «Kom i gang» på forsiden og så **Koble til som hjelper** nede til venstre, og skriv inn engangskoden (eller skann med webkamera).
 - Skriv et enhetsnavn (f.eks. «Kommunens PC»). Navnet lagres kryptert og vises bare på brukerens iPad.
 
 **Endre eller fjerne tilgang:** Voksenmeny → Tilgang → velg *Kan se* / *Kan redigere*, eller **Fjern tilgang**.
@@ -48,14 +48,14 @@ API-et er én PHP-fil uten avhengigheter: `server/index.php` (PHP 8.3, PDO SQLit
 6. Fortell appen hvor API-et er:
    - Ligger appen også på `ferdighet.no/pb/`, finner den API-et automatisk (`/pb/api/`).
    - Kjøres appen fra GitHub Pages, sett `export const SHARE_API = 'https://ferdighet.no/pb/api/';` i `js/config.js`, commit og push.
-7. Åpne PrateBoks på brukerens iPad → Voksenmeny → Tilgang. Statusen skal vise «Oppdatert …».
+7. Åpne EgenStemme på brukerens iPad → Voksenmeny → Tilgang. Statusen skal vise «Oppdatert …».
 
 Nginx: blokker nedlasting av `config.php` og databasefiler hvis databasen likevel ligger i webroten (`location ~ \.(sqlite|db)$ { deny all; }`).
 
 Inntil serveren er satt opp, viser appen «Ikke tilgjengelig ennå» og fortsetter å lagre alt på iPaden som før.
 
 ## Begrensninger
-- iPaden får hjelperens endringer først når den er på nett med PrateBoks åpen (Safari/hjemskjerm-apper kjører ikke i bakgrunnen).
+- iPaden får hjelperens endringer først når den er på nett med EgenStemme åpen (Safari/hjemskjerm-apper kjører ikke i bakgrunnen).
 - Hvis sikkerhetskopien slås av, kan hjelpere ikke jobbe med oppsettet.
 - På iPhone/iPad er Safari og en app lagt til på Hjem-skjermen to separate lagre. En hjelper som kobler til i Safari og senere legger appen til Hjem-skjermen, må koble til på nytt med ny kode.
 - Mister brukerens iPad både data og nøkkel (f.eks. «Slett alt»), kan ikke serveren gjenopprette noe – det er nettopp fordi den ikke har nøkkelen. Bruk også .prateboks-filen (Sikkerhetskopi) innimellom.

@@ -52,16 +52,16 @@ function showMenu() {
       tile('🔎', 'Finn et ord', 'Se hvor et ord står, så du kan modellere', openFindWord),
       tile('🤟', 'Tegn til tale', 'Tegnliste: lærer / kan / bruker', openSignList),
       tile('⚙️', 'Innstillinger', 'Tale, berøring, nivå og visning', openSettings),
-      tile('💾', 'Sikkerhetskopi', 'Kryptert .prateboks-fil', openBackup),
+      tile('💾', 'Sikkerhetskopi', 'Kryptert .egenstemme-fil', openBackup),
       SHARING_ENABLED && tile('🔗', 'Tilgang', 'Gi hjelpere tilgang · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
       tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
-      tile('💬', 'Om PrateBoks', 'Dette er brukerens stemme', openAboutPrateboks),
+      tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutPrateboks),
       tile('🖼️', 'Om symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
     ),
     h('p', { class: 'menu-slogan' }, SLOGAN),
-    h('p', { class: 'muted center' }, `PrateBoks ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
+    h('p', { class: 'muted center' }, `EgenStemme ${APP_VERSION} · ${SHARING_ENABLED ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
   openPanel('Voksenmeny', body);
 }
 
@@ -124,7 +124,7 @@ export function runSetupWizard() {
       () => h('div', {},
         h('h2', {}, 'Klart!'),
         h('ul', { class: 'checklist' },
-          h('li', {}, 'Legg PrateBoks til på Hjem-skjermen (Del-knappen i Safari → «Legg til på Hjem-skjerm»). Da beholdes dataene, og appen virker uten nett.'),
+          h('li', {}, 'Legg EgenStemme til på Hjem-skjermen (Del-knappen i Safari → «Legg til på Hjem-skjerm»). Da beholdes dataene, og appen virker uten nett.'),
           h('li', {}, 'Slå på Guidet tilgang (Innstillinger → Tilgjengelighet) så tm ikke går ut av appen ved et uhell.'),
           h('li', {}, 'Ta en kryptert sikkerhetskopi fra voksenmenyen når oppsettet er klart.')),
         h('p', { class: 'wiz-slogan' }, SLOGAN),
@@ -134,7 +134,7 @@ export function runSetupWizard() {
           state.board = defaultBoard(p.level);
           await saveProfile(); await saveBoard();
           wrap.remove(); resolve();
-        }, 'Start PrateBoks')),
+        }, 'Start EgenStemme')),
     ];
     const paint = () => wrap.replaceChildren(h('div', { class: 'wiz-card' }, h('div', { class: 'wiz-steps' }, ...[0, 1, 2, 3].map((i) => h('span', { class: i <= step ? 'on' : '' }))), steps[step]()));
     paint();
@@ -262,7 +262,7 @@ function openBackup() {
   const pass1 = h('input', { class: 'input', type: 'password', placeholder: 'Passord (minst 8 tegn)', autocomplete: 'new-password' });
   const pass2 = h('input', { class: 'input', type: 'password', placeholder: 'Gjenta passord', autocomplete: 'new-password' });
   const status = h('p', { class: 'muted' });
-  const fileIn = h('input', { type: 'file', accept: '.prateboks,application/octet-stream', class: 'input' });
+  const fileIn = h('input', { type: 'file', accept: '.egenstemme,.prateboks,application/octet-stream', class: 'input' });
   const passIn = h('input', { class: 'input', type: 'password', placeholder: 'Passordet filen ble laget med', autocomplete: 'off' });
   const preview = h('div', {});
 
@@ -272,10 +272,10 @@ function openBackup() {
     e.target.disabled = true; status.textContent = 'Krypterer …';
     try {
       const blob = await exportEncrypted(pass1.value, APP_VERSION);
-      const name = `prateboks-${new Date().toISOString().slice(0, 10)}.prateboks`;
+      const name = `egenstemme-${new Date().toISOString().slice(0, 10)}.egenstemme`;
       const file = new File([blob], name, { type: 'application/octet-stream' });
       if (navigator.canShare?.({ files: [file] })) {
-        try { await navigator.share({ files: [file], title: 'PrateBoks sikkerhetskopi' }); } catch { download(blob, name); }
+        try { await navigator.share({ files: [file], title: 'EgenStemme sikkerhetskopi' }); } catch { download(blob, name); }
       } else download(blob, name);
       p.lastBackupAt = new Date().toISOString(); await saveProfile();
       status.textContent = `Ferdig: ${name} (${Math.round(blob.size / 1024)} kB). Lagre den i Filer, ikke på e-post.`;
@@ -286,7 +286,7 @@ function openBackup() {
 
   const doDecrypt = async (e) => {
     const f = fileIn.files?.[0];
-    if (!f) return toast('Velg en .prateboks-fil først.');
+    if (!f) return toast('Velg en sikkerhetskopi (.egenstemme eller .prateboks) først.');
     e.target.disabled = true; preview.replaceChildren(h('p', { class: 'muted' }, 'Dekrypterer …'));
     try {
       const payload = await decryptFile(f, passIn.value);
@@ -308,7 +308,7 @@ function openBackup() {
     h('section', { class: 'set-sec' }, h('h3', {}, 'Lag kryptert sikkerhetskopi'),
       h('p', {}, 'Filen inneholder tavla, tegnlisten, foto, opptak og innstillinger, kryptert med passordet (AES-GCM). Voksenkoden følger ikke med. Uten passordet kan filen ikke åpnes – heller ikke av oss.'),
       h('p', { class: 'muted' }, p.lastBackupAt ? `Sist tatt: ${fmtDate(p.lastBackupAt)}` : 'Ingen sikkerhetskopi er tatt ennå.'),
-      h('div', { class: 'row wrap' }, pass1, pass2, h('button', { class: 'btn primary', onclick: doExport }, 'Lag .prateboks-fil')),
+      h('div', { class: 'row wrap' }, pass1, pass2, h('button', { class: 'btn primary', onclick: doExport }, 'Lag .egenstemme-fil')),
       status),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Hent inn sikkerhetskopi'),
       h('p', {}, 'Velg filen, skriv passordet, se innholdet og bekreft. Feil passord endrer ingenting.'),
@@ -343,16 +343,16 @@ function openAbout() {
   const body = h('div', { class: 'about' },
     h('section', { class: 'set-sec' }, h('h3', {}, 'Dagsplan-symboler'),
       h('img', { class: 'about-logo', src: dagsplanUrl('spise'), alt: '' }),
-      h('p', {}, 'Symbolene fra Dagsplan (ferdighet.no/dagsplan) er egne illustrasjoner laget for Dagsplan, og brukes i PrateBoks med samme navn på norsk.')),
+      h('p', {}, 'Symbolene fra Dagsplan (ferdighet.no/dagsplan) er egne illustrasjoner laget for Dagsplan, og brukes i EgenStemme med samme navn på norsk.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Mulberry Symbols'),
       h('img', { class: 'about-logo', src: mulberryUrl('drink_,_to'), alt: '' }),
       h('p', {}, 'Mulberry Symbols © 2018–2026 Steve Lee (mulberrysymbols.org), versjon 3.6.1. Lisens: Creative Commons Navngivelse-DelPåSammeVilkår 4.0 (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/.'),
-      h('p', { class: 'muted' }, 'Symbolene er ikke endret. De norske navnene er PrateBoks sin egen oversettelse (fil: data/mulberry/NorwegianSymbolNames.csv, samme format som Mulberrys finske oversettelse) og deles under samme lisens.')),
+      h('p', { class: 'muted' }, 'Symbolene er ikke endret. De norske navnene er EgenStemme sin egen oversettelse (fil: data/mulberry/NorwegianSymbolNames.csv, samme format som Mulberrys finske oversettelse) og deles under samme lisens.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Egne tegnsymboler (tegn til tale)'),
       h('div', { class: 'row wrap' }, ...Object.entries(SIGN_SYMBOLS).map(([k, src]) => h('figure', { class: 'about-sign' }, h('img', { src, alt: k }), h('figcaption', {}, k.toUpperCase())))),
-      h('p', {}, 'Tegningene av FERDIG, HJELP, MER og VIL er tegnet for PrateBoks i egen stil (FERDIG med Remis eget foto som referanse). De er ikke kopier av Statpeds tegninger eller video.')),
+      h('p', {}, 'Tegningene av FERDIG, HJELP, MER og VIL er tegnet for EgenStemme i egen stil (FERDIG med Remis eget foto som referanse). De er ikke kopier av Statpeds tegninger eller video.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Statped – Tegnordbok'),
-      h('p', {}, 'Knappen «Åpne i Tegnordbok» lenker til Statpeds Tegnordbok (tegnordbok.no / minetegn.no). Statped tillater lenking, men ikke innbygging eller kopiering. PrateBoks lagrer derfor ingen video eller tegninger fra Statped – bare ordet og statusen i tegnlisten.')),
+      h('p', {}, 'Knappen «Åpne i Tegnordbok» lenker til Statpeds Tegnordbok (tegnordbok.no / minetegn.no). Statped tillater lenking, men ikke innbygging eller kopiering. EgenStemme lagrer derfor ingen video eller tegninger fra Statped – bare ordet og statusen i tegnlisten.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Egne foto'),
       h('p', {}, 'Foto du legger inn selv (Mine kort, og egne symboler), også bilder av personale, lagres bare på denne iPaden og i den krypterte sikkerhetskopien. Ingenting sendes til noen server. Be om lov før du tar bilde av en person, og slett kortet når personen slutter – da fjernes bildet også.')));
   openPanel('Om symboler', body);
@@ -362,16 +362,16 @@ function openAbout() {
 function openHelp() {
   const body = h('div', { class: 'about' },
     h('section', { class: 'set-sec' }, h('h3', {}, 'Legg til på Hjem-skjermen'),
-      h('ol', {}, h('li', {}, 'Åpne PrateBoks i Safari.'), h('li', {}, 'Trykk Del-knappen (firkant med pil).'), h('li', {}, 'Velg «Legg til på Hjem-skjerm».')),
+      h('ol', {}, h('li', {}, 'Åpne EgenStemme i Safari.'), h('li', {}, 'Trykk Del-knappen (firkant med pil).'), h('li', {}, 'Velg «Legg til på Hjem-skjerm».')),
       h('p', { class: 'muted' }, 'Viktig: Safari kan slette data for nettsider som ikke er brukt på 7 dager, men ikke for apper på Hjem-skjermen.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Guidet tilgang'),
-      h('p', {}, 'Innstillinger → Tilgjengelighet → Guidet tilgang → slå på og velg kode. Åpne PrateBoks og trippelklikk sideknappen for å starte.')),
+      h('p', {}, 'Innstillinger → Tilgjengelighet → Guidet tilgang → slå på og velg kode. Åpne EgenStemme og trippelklikk sideknappen for å starte.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Voksenmenyen'),
       h('p', {}, 'Hold fingeren i 2 sekunder øverst til venstre på knappelinjen (til venstre for Hjem-knappen), og skriv koden. Fem feil gir 30 sekunders pause. Det finnes ingen hovedkode: har dere glemt koden, må appen slettes og sikkerhetskopien hentes inn.')),
     h('section', { class: 'set-sec' }, h('h3', {}, 'Gode vaner'),
       h('ul', {}, h('li', {}, 'Modeller: pek på ordene selv når du snakker med tm.'), h('li', {}, 'Vent: gi tm god tid til å svare, og ikke spør på nytt med en gang.'), h('li', {}, 'Ny hjelper? Bruk «Finn et ord» i voksenmenyen for å se hvor ordene står.'), h('li', {}, 'Ikke flytt ord som tm allerede har lært plasseringen til.'), h('li', {}, 'Ta sikkerhetskopi etter større endringer.'),
         h('li', {}, 'Gratis kurs fra Statped: «Innføring og bruk av tegn-til-tale».'))),
-    h('p', { class: 'muted' }, 'PrateBoks kan brukes alene eller sammen med en talemaskin fra NAV.'));
+    h('p', { class: 'muted' }, 'EgenStemme kan brukes alene eller sammen med en talemaskin fra NAV.'));
   openPanel('Hjelp og oppsett', body);
 }
 

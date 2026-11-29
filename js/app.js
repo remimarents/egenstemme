@@ -1,4 +1,4 @@
-// PrateBoks v1 – hovedmodul (tm-modus)
+// EgenStemme v1 – hovedmodul (tm-modus)
 import { requestPersistence } from './store.js';
 import { loadVocab, defaultBoard, upgradeBoard, refreshAutoSymbols, BOARD_VERSION, DUTY_ID } from './vocab.js';
 import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION, snapshot } from './state.js';
@@ -159,7 +159,7 @@ async function boot() {
 
 boot().catch((err) => {
   console.error(err);
-  document.body.append(h('pre', { class: 'fatal' }, `PrateBoks kunne ikke starte: ${err.message}`));
+  document.body.append(h('pre', { class: 'fatal' }, `EgenStemme kunne ikke starte: ${err.message}`));
 });
 
 export { goHome, renderStrip };

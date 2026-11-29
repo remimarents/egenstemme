@@ -1,0 +1,1708 @@
+{
+ "blocks": [
+  {
+   "t": "h2",
+   "text": "Innledning og visjon"
+  },
+  {
+   "t": "lead",
+   "text": "EgenStemme er et gratis talemaskinsystem for iPad. Det er 100 prosent brukerfokusert."
+  },
+  {
+   "t": "lead",
+   "text": "Dette er ikke et verktøy for miljøterapeuter og lærere. Dette er brukerens egen kommunikasjon. Hjelperne – foreldre, lærere, miljøterapeuter, spesialpedagoger og andre – blir invitert inn."
+  },
+  {
+   "t": "body",
+   "text": "Vi er et langt steg forbi den gammeldagse leverandørmodellen. Vi har fjernet behovet for unødvendige kurs, omfattende installasjoner av proprietær programvare, og dyre lisenser hver eneste måned. For en brukergruppe som ofte har lite penger, skal det ikke koste å kunne snakke."
+  },
+  {
+   "t": "quote",
+   "text": "Det burde være gratis å snakke. Og det burde være så enkelt at man lærer språket naturlig, ved å bruke det selv."
+  },
+  {
+   "t": "body",
+   "text": "Denne rapporten går gjennom 99 ting brukere, pårørende og fagfolk kritiserer ved etablerte talemaskiner, med kilder, og viser hvordan EgenStemme løser hvert av dem. Der vi ikke er helt i mål, sier vi det rett ut."
+  },
+  {
+   "t": "h2",
+   "text": "Slik løser EgenStemme lista"
+  },
+  {
+   "t": "body",
+   "text": "Vi har gått gjennom alle de 99 punktene, og hvert av dem har fått en løsning i EgenStemme. Under hvert punkt står problemet først, og så hvordan EgenStemme gjør det bedre, med status. Der vi ikke er helt i mål, sier vi det rett ut."
+  },
+  {
+   "t": "stats"
+  },
+  {
+   "t": "body",
+   "text": "Nytt i versjon 0.3.3: «Finn et ord» i voksenmenyen viser hvor et ord står, så en ny hjelper kan modellere fra første minutt. «Lag NAV-søknad» lager et ferdig norsk søknadsutkast fra tavla, som du kopierer eller skriver ut, og ingenting lagres noe sted. Hjelpen har fått råd om å vente og gi tm tid. Filformatet er dokumentert åpent, og appen virker nå også i eldre Safari-versjoner."
+  },
+  {
+   "t": "callout",
+   "text": "Det som gjenstår. De delvise punktene handler stort sett om tre ting. Levende deling og kryptert kopi på server er bygd, men skjult til serveren er satt i drift. Vi har ikke testet over lang tid på fysiske iPader ennå. Og noe styres av Apple, som utvalget av norske stemmer. Resten er hverdagsvaner som bare mennesker kan eie, som lading, tid og holdninger."
+  },
+  {
+   "t": "h2",
+   "text": "Et ærlig ord til bransjen"
+  },
+  {
+   "t": "body",
+   "text": "I mange år har talemaskiner i stor grad vært vanlige, kommersielle nettbrett, iPader eller enkle Android-brett, solgt til en mangedoblet pris med leverandørens egen programvare lagt inn. Selve maskinen kunne brukeren ofte ha kjøpt i en vanlig butikk."
+  },
+  {
+   "t": "body",
+   "text": "EgenStemme snur dette. De aller fleste har allerede en iPad, eller vil heller kjøpe en selv til en brøkdel av prisen og få den med en gang, enn å vente på den som hjelpemiddel gjennom langsomme systemer. Vi legger programvaren på, gratis."
+  },
+  {
+   "t": "body",
+   "text": "Vårt fremste fortrinn er ikke at vi har færre muligheter, men at vi er så mye mer moderne og tar ny teknologi i bruk som gjør at nesten alt faktisk er veldig mye enklere enn bare for tre år siden. Dette handler om forretningsmodellen, ikke om fagfolkene rundt brukerne, som gjør en viktig jobb hver dag."
+  },
+  {
+   "t": "h2",
+   "text": "De ti største problemene"
+  },
+  {
+   "t": "body",
+   "text": "Dette er de klagene som går igjen oftest, og som treffer hardest i en norsk bolig- og tjenestekontekst. Hele lista under er lengre, og hvert punkt har kilder."
+  },
+  {
+   "t": "li",
+   "text": "Pris og abonnement: dyre engangskjøp eller løpende abonnement som i enkelte tilfeller har slått av stemmen etter en oppdatering."
+  },
+  {
+   "t": "li",
+   "text": "Norsk er en reell mangel: flere av de mest anbefalte appene finnes ikke på norsk, og de som gjør det, er dyre eller på vei ut."
+  },
+  {
+   "t": "li",
+   "text": "Oppsett og redigering er for vanskelig for foreldre og personale uten spesialist, så appen blir liggende ubrukt."
+  },
+  {
+   "t": "li",
+   "text": "Opplæring og modellering mangler etter utlevering; kommunikasjonspartnerne lærer ikke systemet."
+  },
+  {
+   "t": "li",
+   "text": "Personalutskiftning i bolig og skole gjør at kompetansen forsvinner, og hjelpemiddelet følger ikke med i overganger."
+  },
+  {
+   "t": "li",
+   "text": "Oppsett og data går tapt ved bytte av enhet, sletting av appen eller svak sikkerhetskopi."
+  },
+  {
+   "t": "li",
+   "text": "Vokabularet er låst i proprietære formater og kan nesten ikke tas med til en annen app."
+  },
+  {
+   "t": "li",
+   "text": "Design og ordforråd er ofte laget for barn, og passer dårlig for voksne og tenåringer i bolig."
+  },
+  {
+   "t": "li",
+   "text": "Motorisk planlegging ødelegges når knapper flyttes, sider er ulike, eller personalet «fikser» oppsettet."
+  },
+  {
+   "t": "li",
+   "text": "NAV-løpet, med kartlegging, papirutprøving og lang klagevei, forsinker tilgangen til en digital stemme."
+  },
+  {
+   "t": "h2",
+   "text": "Slik lista er laget"
+  },
+  {
+   "t": "callout",
+   "text": "Kilder og forbehold. Lista bygger på App Store-anmeldelser (USA og andre land), innlegg fra logopeder og brukere på Reddit, ASK-blogger og bransjerapporter, forskningsartikler om fravalg, og norske kilder som ISAAC Norge, Statped, Helsedirektoratet, NAV og Kunnskapsbanken. Norske Facebook-grupper er ikke nådd, og er derfor ikke brukt. Sitater er ikke funnet på. Enkelte prisoversikter kommer fra andre utgivere som selv selger ASK-verktøy; det er merket. Punkt med bare én anmeldelse eller tynn dekning er merket som svak kilde. Dette er en klage- og svakhetsliste, ikke en påstand om at de etablerte systemene er uten verdi."
+  },
+  {
+   "t": "body",
+   "text": "Med etablerte systemer menes her TD Snap (Core First og Motor Plan), Grid for iPad og Grid 3, Proloquo2Go og nye Proloquo, LAMP Words for Life, TouchChat med WordPower, Avaz, Rolltalk fra Abilia, Cboard, Pictalk, eldre apper som LetMeTalk, og dedikerte maskiner som Tobii Dynavox I-series og Accent. Under hvert punkt står problemet med kilder, og deretter hvordan EgenStemme løser det, med status: Løst (fantes allerede), Løst nå (løst i versjon 0.3.3) eller Delvis (godt på vei, med en ærlig merknad om hva som gjenstår)."
+  },
+  {
+   "t": "h2",
+   "text": "Pris, abonnement og lisens"
+  },
+  {
+   "t": "body",
+   "text": "Prisene under er sjekket i oktober 2026, i det norske App Store ifølge Pictalk (en konkurrent) og i amerikanske butikker ifølge tapaac.com (også en annen utgiver). Sjekk alltid prisen på kjøpsdagen."
+  },
+  {
+   "t": "table",
+   "rows": [
+    [
+     "APP",
+     "PRIS",
+     "NORSK"
+    ],
+    [
+     "TD Snap",
+     "199 kr/mnd i Norge, pluss 49 kr/mnd per modul; i USA ca. 10 USD/mnd eller 119,88 USD/år",
+     "Ja"
+    ],
+    [
+     "Grid for iPad",
+     "115 kr/mnd eller 4 990 kr engang; Grid 3 ca. 550 pund eks. mva.",
+     "Ja, bokmål"
+    ],
+    [
+     "Proloquo2Go",
+     "249,99 USD engang (USA)",
+     "Nei"
+    ],
+    [
+     "Proloquo (ny app)",
+     "9,99 USD/mnd eller 99,99 USD/år",
+     "Nei"
+    ],
+    [
+     "LAMP Words for Life",
+     "299,99 USD engang",
+     "Ikke funnet på norsk"
+    ],
+    [
+     "TouchChat med WordPower",
+     "Typisk 299,99 USD engang for full pakke",
+     "Ikke funnet på norsk"
+    ],
+    [
+     "Avaz",
+     "199,99 USD livstid eller 99,99 USD/år",
+     "Nei (har dansk og svensk)"
+    ],
+    [
+     "Rolltalk",
+     "Via NAV-rammeavtale; Designer-programvaren er utgått",
+     "Ja, bokmål og nynorsk"
+    ]
+   ]
+  },
+  {
+   "t": "item",
+   "n": "1",
+   "title": "Dyre engangskjøp uten å kunne prøve skikkelig",
+   "badge": "LØST",
+   "problem": [
+    "De mest kjente kliniske appene koster typisk 250–300 USD å eie. Foreldre beskriver prisen som en hard pille å svelge, og enkelte klager over at det ikke finnes en reell prøveperiode på dyre engangskjøp. Gjelder: Proloquo2Go, LAMP, TouchChat, Speak for Yourself. Kilder: https://tapaac.com/aac-app-prices/ og App Store-anmeldelser av Proloquo2Go, https://apps.apple.com/us/app/proloquo2go-aac/id308368164?see-all=reviews"
+   ],
+   "solution": [
+    "Helt gratis, uten lisens og uten prøveperiode som går ut. Du kan prøve alt så lenge du vil, før du bestemmer deg for noe som helst."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "2",
+   "title": "Abonnement som erstatter engangskjøp",
+   "badge": "LØST",
+   "problem": [
+    "TD Snap lå tidligere rundt 50 USD som engangskjøp. I 2024 gikk iPad-versjonen over til abonnement. I Norge koster stemmen 199 kr i måneden, pluss 49 kr per modul, altså 2 388 kr i året uten tillegg. OpenAAC noterte at endringen i praksis hevet prisen for mange, og at TD Snap senere falt noe i popularitet. Gjelder: TD Snap, nye Proloquo, Grid som månedlig alternativ. Kilder: https://www.openaac.org/2025/03/03/state-of-aac-2025.html , https://www.openaac.org/2026/03/31/state-of-aac-2026.html , https://www.pictalk.org/no/article/ask-apper-sammenligning-2026/ (konkurrent, priser sjekket i norsk App Store oktober 2026)."
+   ],
+   "solution": [
+    "Ingen abonnement, ingen månedspris og ingen moduler. Stemmen koster null kroner, i dag og neste år."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "3",
+   "title": "Stemmen forsvinner etter oppdatering, og abonnementet dyttes fram",
+   "badge": "LØST",
+   "problem": [
+    "Flere TD Snap-anmeldelser fra 2024 beskriver at tale ble slått av etter oppdatering, også for dem som hadde kjøpt appen som engangskjøp, og også på en dedikert maskin som skal ha vært dekket. Gjelder: TD Snap på iPad og dedikert enhet. Kilde: https://apps.apple.com/us/app/td-snap/id1072799231?see-all=reviews (anmeldelse «Voice disappears with every update», 4. desember 2024)."
+   ],
+   "solution": [
+    "Talen virker uten konto, uten innlogging og uten fornyelse. Ingen oppdatering kan låse stemmen bak en betalingsmur, for det finnes ingen betalingsmur."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "4",
+   "title": "Livstidskjøp som plutselig oppføres som utløpt",
+   "badge": "LØST",
+   "problem": [
+    "Grid-anmeldere i flere land beskriver at de har betalt, også for «lifetime», og likevel får melding om at abonnementet er utløpt og at appen ikke kan brukes. For en person som bare har denne stemmen, er det kritisk. Gjelder: Grid for iPad. Kilde: sammendrag av anmeldelser på https://apppricer.com/app/1064332378"
+   ],
+   "solution": [
+    "Det finnes ingen lisensserver som kan si at kjøpet ditt er utløpt. Appen ligger på iPaden og virker også uten nett."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "5",
+   "title": "Tillegg koster ekstra, på toppen av grunnlisensen",
+   "badge": "LØST",
+   "problem": [
+    "PODD, Gateway og tilsvarende vokabularer selges som egne moduler i TD Snap og som tillegg i Grid. Brukere har også klaget over å måtte betale for hele pakken når de bare vil ha én del. Gjelder: TD Snap, Grid. Kilder: Pictalk-sammenligningen over, og Grid-anmeldelser om Alpha Core."
+   ],
+   "solution": [
+    "Alt er med fra start: over 1 000 ord i 20 kategorier, Mine kort, Personale, tegn til tale, egne foto og egne lydopptak. Ingen tilleggspakker."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "6",
+   "title": "Dårlig verdi når vokabularet oppleves som tynt",
+   "badge": "LØST",
+   "problem": [
+    "En ASK-bruker skrev at det er urimelig at Snap tar samme månedlige pris som nye Proloquo, når Motor Plan etter vedkommendes syn mangler nyanser og abstrakte begrep, og at prisendringen kom uten varsel til dem som hadde budsjettert med den gamle prisen. Gjelder: TD Snap. Kilde: anmeldelsen «Extremely poor value as a subscription», 24. mai 2024, samme App Store-side som over."
+   ],
+   "solution": [
+    "Prisen er null, og innholdet er gjennomarbeidet: over 1 000 norske ord i Statpeds ordklasserekkefølge med Fitzgerald-farger, og Mulberry- og Dagsplan-symboler."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "NAV-prosess og ventetid"
+  },
+  {
+   "t": "body",
+   "text": "EgenStemme kan tas i bruk i dag, uten søknad. Trenger dere likevel en NAV-søknad, lager «Lag NAV-søknad» i voksenmenyen et ferdig norsk utkast fra tavla. Du kopierer eller skriver ut, fyller inn det som står i klammer, og ingenting lagres noe sted."
+  },
+  {
+   "t": "item",
+   "n": "7",
+   "title": "Tung søknad som krever fagperson og dokumentasjon",
+   "badge": "LØST NÅ",
+   "problem": [
+    "Digitale kommunikasjonshjelpemidler søkes via NAV Hjelpemiddelsentral. En fagperson skal beskrive behov, hva som er prøvd, og hvilken pedagogisk, digital og teknisk kompetanse som finnes i støttemiljøet. Noen må ha tatt på seg opplærings- og oppfølgingsansvar. Gjelder: alle NAV-finansierte talemaskiner og apper på utlånt utstyr. Kilde: https://www.nav.no/digitale-kommunikasjonshjelpemidler (oppdatert 14. oktober 2026)."
+   ],
+   "solution": [
+    "Start i dag på brukerens egen iPad, uten søknad. Trengs en NAV-søknad likevel, lager «Lag NAV-søknad» et ferdig norsk utkast fylt ut fra tavla, med nivå, antall ord og kategorier og hva som er prøvd. Kopier eller skriv ut; ingenting lagres."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "8",
+   "title": "Papirløsninger bør ofte prøves først",
+   "badge": "LØST",
+   "problem": [
+    "NAV skriver at det er en fordel at papirbaserte løsninger er prøvd ut før man søker om digitale hjelpemidler, og at digital bruk stiller høyere krav til kognitive funksjoner. I internasjonal ASK-fagdebatt betraktes slike rekkefølgekrav ofte som portvakt, ikke som et nødvendig ferdighetskrav. Gjelder: NAV-løpet i Norge. Kilder: NAV-siden over, og https://speakforyourself.org/myth-augmentative-alternative-communication-aac-pre-requisite-skills/"
+   ],
+   "solution": [
+    "Ingen trenger å «bestå papir» først. Den digitale stemmen er klar fra første minutt, og papir kan gjerne brukes ved siden av."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "9",
+   "title": "Varighetskrav og ventetid etter vedtak",
+   "badge": "LØST",
+   "problem": [
+    "Vanskene må være varige, det vil si over to år. Forventet saksbehandling er 17 dager for dagligliv. Levering kommer i tillegg: inntil tre uker hvis utstyret er på lager, inntil fem uker hvis det må bestilles eller spesialtilpasses. Først går det til kommunalt lager. Gjelder: NAV-utlån. Kilde: samme NAV-side."
+   ],
+   "solution": [
+    "Fra beslutning til første ord tar det minutter. Åpne nettsiden, velg nivå, og tm har en stemme. Ingen vedtak, ingen kø."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "10",
+   "title": "Klageveien er svært lang",
+   "badge": "LØST",
+   "problem": [
+    "NAV oppgir 17 uker for klage til NAV-enheten og fem måneder for klage til NAV klageinstans. I den perioden står personen uten det aktuelle hjelpemiddelet hvis søknaden er avslått. Kilde: samme NAV-side."
+   ],
+   "solution": [
+    "Mens en NAV-sak eller klage pågår, har tm en fullverdig stemme. Søknadsutkastet dokumenterer samtidig at et digitalt hjelpemiddel faktisk er prøvd."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "11",
+   "title": "Reparasjon og bytte går via kommunen og hjelpemiddelsentralen",
+   "badge": "LØST",
+   "problem": [
+    "NAV advarer mot å sende utstyret til et vanlig verksted, og krever at reparasjon avklares med hjelpemiddelsentralen. Ved bytte til noe annet enn tilsvarende utstyr må man søke på nytt. På reise anbefaler NAV selv å ha en reserve for kommunikasjon. Kilde: samme NAV-side."
+   ],
+   "solution": [
+    "Går iPaden i stykker, legger du sikkerhetskopien inn på en annen iPad, og tm snakker igjen samme dag, med samme tavle og samme plasseringer."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "12",
+   "title": "Store geografiske forskjeller i tilgang",
+   "badge": "LØST",
+   "problem": [
+    "ISAAC Norge skriver at manglende tilgang til ASK er mer normen enn avviket, og at tilgangen til et ASK-språklig miljø varierer sterkt med hvor man bor og om tjenesteyterne har kompetanse. Gjelder: hele det norske tjenestesystemet, ikke én app. Kilde: https://isaac.no/wp-content/uploads/2025/01/240110Horingssvar-PA-HOY-TID-v1.pdf (høringssvar 10. januar 2024)."
+   ],
+   "solution": [
+    "Like tilgjengelig i Finnmark som i Oslo. Alt som trengs er en iPad og en nettleser."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Oppsett og programmering"
+  },
+  {
+   "t": "item",
+   "n": "13",
+   "title": "Foreldre får ikke til å sette opp appen",
+   "badge": "LØST",
+   "problem": [
+    "Negative Proloquo2Go-anmeldelser beskriver at appen er svært vanskelig å legge opp for et småbarn, at spesialistbistand ikke løste det, og at en familie etter måneder fortsatt ikke fikk brukt det de hadde betalt for. En annen skriver at det er for komplisert å tilpasse til noen få valg per side. Gjelder: særlig Proloquo2Go, men oppsettbyrden finnes i alle store systemer. Kilde: negative anmeldelser samlet på https://appsupports.co/308368164/proloquo2go-aac/negative-reviews (enkeltanmeldelser, varierende styrke)."
+   ],
+   "solution": [
+    "Oppsettsveiviseren gir et ferdig, fungerende oppsett på et par minutter. Velg ett av tre nivåer, skriv navn hvis du vil, og test stemmen. Egne kort legger du til med noen få trykk."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "14",
+   "title": "Tilpasning tar mer tid enn personalet har",
+   "badge": "LØST",
+   "problem": [
+    "I bolig pekes tid, trygghet og praktisk opplæring ut som avgjørende for om ASK-hjelpemiddelet faktisk brukes. Et system som krever timevis med programmering før det er brukbart i hverdagen, taper. Gjelder: alle systemer med høy redigeringskostnad, særlig i turnus. Kilde: Dahl (2015), Stiftelsen SOR, https://stiftelsensor.no/images/tidsskriftarkiv/2015/3/Alternativ%20og%20supplerende%20kommunikasjon.pdf (ett bofellesskap, 24 svar – begrenset utvalg)."
+   ],
+   "solution": [
+    "Alt er ferdig fra start, så tilpasning kan skje litt og litt, som et nytt kort i kaffepausen eller et bilde av en ny ansatt den dagen hun begynner."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "15",
+   "title": "Oppsettet blir «fikset» til det ugjenkjennelige",
+   "badge": "LØST",
+   "problem": [
+    "En logoped beskrev en elev som hadde hatt Proloquo2Go i årevis, der tavla var så sterkt ombygd at verb, adjektiv og pronomen nesten var borte, og der det ikke lenger var motorisk konsistens mellom sidene. Teamet var allerede overveldet. Gjelder: sterkt tilpassede oppsett i Proloquo2Go og andre åpne tavlesystemer. Kilde: https://www.reddit.com/r/slp/comments/1j8qi9s/aba_school_aac/ (mars 2025)."
+   ],
+   "solution": [
+    "Kjerneordene står fast, og egne kort havner i egne mapper. Redigering krever voksenkode, og under Versjoner kan du alltid gå tilbake til et tidligere oppsett."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "16",
+   "title": "Ferdigoppsettet passer sjelden rett ut av esken",
+   "badge": "LØST",
+   "problem": [
+    "NAV selv skriver at de fleste talemaskiner leveres med et eksempeloppsett som må tilpasses. OpenAAC-undersøkelsen viser at det som oftest må legges inn er personlige navn og steder, men også slang, teknologi, medisinske ord, skoleord, anatomi og selvadvokatord. Gjelder: alle ferdige vokabularer. Kilder: NAV-siden over, og https://www.openaac.org/2025/03/03/state-of-aac-2025.html"
+   ],
+   "solution": [
+    "Mine kort for familie, personale, steder og ting fylles raskt ut med foto og navn. Det personlige kommer på plass uten at du må kunne hele editoren."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Komplisert redigering"
+  },
+  {
+   "t": "item",
+   "n": "17",
+   "title": "For lett å komme inn i redigering og ødelegge tavla",
+   "badge": "LØST",
+   "problem": [
+    "Både anmeldelsen over og andre brukere beskriver at barn eller brukeren selv kommer inn i redigering og sletter eller legger til tull. Flere systemer har koder og restriksjoner, men de er ikke alltid slått på, eller de er vanskelige å finne. Gjelder: Proloquo2Go, og mer allment systemer med redigering på samme enhet som brukeren snakker fra. Kilde: https://pmc.ncbi.nlm.nih.gov/articles/PMC8817219/"
+   ],
+   "solution": [
+    "Redigering ligger bak en firesifret voksenkode som alltid er på. Fem feil gir en pause, og voksenmenyen åpnes bare med et langt trykk i hjørnet."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "18",
+   "title": "En endring treffer feil knapp på en annen side",
+   "badge": "LØST",
+   "problem": [
+    "En TouchChat-anmeldelse, sitert i samme forskningsartikkel, beskriver at redigering av en knapp på én side også endret en helt annen knapp et annet sted. Det undergraver tilliten til å rette småfeil. Gjelder: TouchChat (rapportert som feil). Kilde: samme PMC-artikkel."
+   ],
+   "solution": [
+    "En endring gjelder bare kortet du redigerer. Ingen skjulte koblinger endrer knapper på andre sider."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "19",
+   "title": "Smårettinger er lette, stor ombygging er tung",
+   "badge": "LØST",
+   "problem": [
+    "En TD Snap-anmeldelse fra 2019 roste enkel redigering av småting, men kalte det tungvint å bygge om kjerneordsystemet for å rette det anmelderen så som grunnleggende svakheter. Gjelder: TD Snap Core First. Kilde: anmeldelsen «A poor option in AAC for those seeking a research supported app», 6. desember 2019, https://apps.apple.com/us/app/td-snap/id1072799231?see-all=reviews"
+   ],
+   "solution": [
+    "Smått og stort er like trygt. Appen tar vare på opptil 20 tidligere versjoner, så også en stor ombygging kan angres."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "20",
+   "title": "Personalet tør ikke røre systemet",
+   "badge": "LØST",
+   "problem": [
+    "Partnere lar være å bruke eller tilpasse hjelpemiddelet fordi de føler seg inkompetente, ifølge både internasjonal faglitteratur og den norske boligstudien. Gjelder: alle avanserte systemer i miljø med liten opplæring. Kilder: Dahl (2015) over, som også viser til Beukelman og Mirenda."
+   ],
+   "solution": [
+    "Få, tydelige knapper på norsk, og Versjoner som angreknapp. Det er trygt å prøve seg fram; ingenting blir ødelagt for godt."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Gammeldags og klumpete grensesnitt"
+  },
+  {
+   "t": "item",
+   "n": "21",
+   "title": "Ujevn rutenettstørrelse og layout mellom sider",
+   "badge": "LØST",
+   "problem": [
+    "Logopeder har pekt på at Snap Core First har for stor variasjon i knapp- og feltstørrelse fra side til side, og at det derfor er vanskelig å få en stabil motorisk plan. Gjelder: TD Snap Core First mer enn Motor Plan. Kilde: https://www.reddit.com/r/slp/comments/d4kbp8/snap_core_app/ (2019)."
+   ],
+   "solution": [
+    "Samme rutenett og samme faste plasser for kjerneordene på alle sider og nivåer, så fingeren lærer veien én gang."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "22",
+   "title": "For mange lag og for mange trykk til fringe-ord",
+   "badge": "LØST",
+   "problem": [
+    "Samme diskusjon beskriver at visse ord krever scrolling over flere sider, og at alfabetisk organisering kan tvinge fram mange «neste side»-trykk før man vet om ordet i det hele tatt finnes. Gjelder: Snap Core First, særlig på mindre rutenett og med øyestyring. Kilde: samme Reddit-tråd."
+   ],
+   "solution": [
+    "Alle kategorier ligger samlet ett trykk fra Hjem, med tydelige undermapper, og Hurtigfraser ligger også ett trykk unna."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "23",
+   "title": "For mange lag for voksne med kognitive vansker",
+   "badge": "LØST",
+   "problem": [
+    "En logoped som brukte Snap med slagpasienter, opplevde systemet som mer rettet mot barn, uten en enkel måte å skjule alt barneinnhold på, og med så mange lag at eldre brukere trengte sterk støtte. Gjelder: Snap Core First. Kilde: samme tråd (enkeltstående klinisk erfaring)."
+   ],
+   "solution": [
+    "Nivå 1 har store knapper og bare de viktigste ordene, og voksent ordforråd er standard. Du kan gå opp et nivå uten at noe flytter seg."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "24",
+   "title": "Appen ser forvirrende ut ved første øyekast",
+   "badge": "LØST",
+   "problem": [
+    "Selv positive Proloquo2Go-anmeldere skriver at appen virker forvirrende først, og at barnet i en periode ikke visste hvor ting var. Gjelder: Proloquo2Go og andre rike systemer. Kilde: anmeldelse 30. november 2023, https://apps.apple.com/us/app/proloquo2go-aac/id308368164?see-all=reviews"
+   ],
+   "solution": [
+    "Første skjerm er en ren tavle med store, fargekodede ord og symboler. En ny vikar ser med en gang hva som er hva."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "25",
+   "title": "Foreldrekontroll og barneaktig førsteinntrykk som standard",
+   "badge": "LØST",
+   "problem": [
+    "Voksne autistiske brukere beskriver apper som åpner med barneaktige avatarer, søt design og foreldrekontroll slått på. Det spiller inn i stereotypen om den evige barnet. Gjelder: flere forbrukerapper, ikke bare én merkevare. Kilder: https://spokenaac.com/blog/aac-for-adults/ (konkurrent som siterer en anmeldelse av en annen app), og https://www.reddit.com/r/AutisticAdults/comments/12hhph0/aac_apps_that_are_made_for_adults/"
+   ],
+   "solution": [
+    "Ingen barneunivers, ingen maskoter og ingen foreldrekontroll på forsiden. Voksenverktøyene ligger skjult bak koden."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Barnslig grafikk og vokabular for voksne"
+  },
+  {
+   "t": "item",
+   "n": "26",
+   "title": "Tegneseriesymboler og «søt» visuell stil",
+   "badge": "LØST",
+   "problem": [
+    "Voksne og tenåringer rapporterer at mange tavleapper føles infantiliserende. Statped minner samtidig om at vokabularet skal tilpasses alder, interesser og motivasjon, og at voksne er opptatt av andre tema enn barn. Gjelder: mange symbolapper, inkludert systemer med PCS og lignende barneaktig strek. Kilder: Statped, https://www.statped.no/tiltak-og-tilrettelegging/alternativ-og-supplerende-kommunikasjon/voksne-og-ask/ , og kildene i avsnittet over."
+   ],
+   "solution": [
+    "Mulberry-symbolene passer for voksne, og du kan bruke egne foto av ekte ting, steder og folk. Symbolkilden velger du selv."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "27",
+   "title": "Forhåndsdefinerte barnesetninger og tema-sider",
+   "badge": "LØST",
+   "problem": [
+    "En Snap-anmeldelse kritiserte temasider der en ferdig setning er knyttet til ett symbol, ofte det samme symbolet som ellers betyr ett ord, og der setningene ikke ser ut til å bygge på reelle språkprøver. Anmeldere advarer om at slike knapper kan erstatte det å bygge egne ytringer. Gjelder: TD Snap Core First. Kilde: anmeldelsen fra 6. desember 2019, sitert over."
+   ],
+   "solution": [
+    "Hurtigfraser er et tillegg på egen side. Kjerneordene bærer språket, så tm sier det han selv vil, ikke bare det noen har skrevet på forhånd."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "28",
+   "title": "Utdatert slang, populærkultur og manglende voksenord",
+   "badge": "LØST",
+   "problem": [
+    "OpenAAC-undersøkelsen i 2025 pekte på at eldre vokabularer føles gammeldagse et stykke ned i mappene, og at anatomi, religion, selvadvokatord, medisinske termer og skoleord ofte mangler eller er svake. Gjelder: flere etablerte vokabularer, ikke bare ett. Kilde: https://www.openaac.org/2025/03/03/state-of-aac-2025.html"
+   ],
+   "solution": [
+    "Ordforrådet dekker voksenlivet, med kropp og helse og symptomer, yrker og hjelpere, steder, transport, arbeid og følelser. Egne ord og uttrykk legger du til under Mine kort."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Norsk språk, stemmer og bøyning"
+  },
+  {
+   "t": "item",
+   "n": "29",
+   "title": "Flere av de mest anbefalte appene finnes ikke på norsk",
+   "badge": "LØST",
+   "problem": [
+    "Proloquo2Go har vokabular på engelsk, spansk, fransk og nederlandsk, ikke norsk. Avaz har blant annet dansk og svensk, men ikke norsk. LAMP og TouchChat er i praksis engelskspråklige i denne gjennomgangen. LetMeTalk, som fortsatt ligger i norsk App Store, har ifølge Pictalk ikke norsk og er ikke oppdatert siden 2018. Gjelder: Proloquo2Go, Avaz, LAMP, TouchChat, LetMeTalk. Kilder: https://www.assistiveware.com/products/proloquo2go og Pictalk-sammenligningen (konkurrent, oktober 2026)."
+   ],
+   "solution": [
+    "Laget på norsk fra første linje, med norske ord, norsk ordklasserekkefølge, norsk hjelp og norsk uttale."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "30",
+   "title": "De norske valgene er dyre, komplekse eller på vei ut",
+   "badge": "LØST",
+   "problem": [
+    "I praksis står norske brukere igjen med TD Snap og Grid på iPad, pluss Rolltalk i NAV-løpet. Rolltalk Designer er utgått og støttes bare til 15. september 2027. Gjelder: det norske markedet. Kilder: Pictalk-prisene over, og https://www.abilia.com/nb/our-products/utgatte-modeller/utgatte-modeller-kommunikasjon/rolltalk-designer-utgatt"
+   ],
+   "solution": [
+    "Et levende, gratis norsk alternativ som oppdateres som en nettside, uten en produktsyklus som kan ende med at appen trekkes."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "31",
+   "title": "Automatisk norsk bøyning er ujevnt dokumentert",
+   "badge": "DELVIS",
+   "problem": [
+    "Proloquo2Go har ordformer, men ikke for norsk. TD Snap har grammatikkverktøy der språket støttes. Grid har Smart Grammar, men det er ikke klart dokumentert i åpne kilder hvor fullstendig den norske verb- og substantivbøyningen er; dette punktet er derfor merket som svakt. Gjelder: Grid, og delvis Snap. Kilde: Grid-dokumentasjon og release notes, ikke en uavhengig språktest."
+   ],
+   "solution": [
+    "Lover ikke mer enn den holder. Bøyde former kan legges inn som egne kort, og uttaleordlisten retter ord som leses feil."
+   ],
+   "note": [
+    "Merknad. automatisk norsk bøyning er ikke laget."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "32",
+   "title": "Få alderspassende norske stemmer",
+   "badge": "DELVIS",
+   "problem": [
+    "Acapela har norske voksenstemmer som Kari, Olav og Bente, og barnestemmene Elias og Emilie, ifølge Kunnskapsbanken. Historisk har mangel på norsk barnestemme vært et eget utviklingsprosjekt. Uttale av navn, tall og fagord må likevel prøves. Gjelder: alle norske talesynteser i talemaskiner. Kilder: https://www.kunnskapsbanken.net/acapella-tts-voices/ og https://no.tobiidynavox.com/pages/discover-aac-voice-options"
+   ],
+   "solution": [
+    "Velger automatisk den beste norske stemmen på iPaden og viser alle variantene, også Nora og Henrik. Du kan i tillegg ta opp en ekte stemme på hver knapp."
+   ],
+   "note": [
+    "Merknad. utvalget av norske stemmer bestemmes av Apple."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "33",
+   "title": "Støtte, kurs og dokumentasjon er ofte på engelsk",
+   "badge": "LØST",
+   "problem": [
+    "For apper uten norsk vokabular er også hjelpen typisk på engelsk. For personale i en norsk bolig er det en reell terskel. Gjelder: Proloquo2Go, LAMP, TouchChat og internasjonale leverandørportaler mer allment. Kilde: observasjon av leverandørsidene; enkeltstående, men konsistent med språkbegrensningen over."
+   ],
+   "solution": [
+    "All hjelp i appen er på norsk, kort og konkret, om Hjem-skjerm, Guidet tilgang, voksenmeny og gode vaner, med lenke til Statpeds gratis kurs i tegn til tale."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Tynt eller låst ordforråd"
+  },
+  {
+   "t": "item",
+   "n": "34",
+   "title": "For få nyanser og abstrakte begrep, også i «robuste» vokabularer",
+   "badge": "DELVIS",
+   "problem": [
+    "Sitatet over kommer fra en voksen ASK-bruker som har brukt både Snap og nye Proloquo. En eldre anmeldelse av Core First hevdet at kjerneordene var svakere enn tilleggsfunksjoner som atferdsstøtte. Gjelder: TD Snap Motor Plan og Core First. Kilder: App Store-anmeldelsene sitert over."
+   ],
+   "solution": [
+    "Over 1 000 ord i 20 kategorier, også følelser, beskrivelser, tid og abstrakte ord, og nye ord kan legges til uten å flytte noe."
+   ],
+   "note": [
+    "Merknad. rundt 230 ord mangler fortsatt eget symbol og vises med tekst."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "35",
+   "title": "Ferdige setninger i stedet for generativt språk",
+   "badge": "LØST",
+   "problem": [
+    "Samme Core First-anmeldelse argumenterte for at lange, ferdige setningsknapper bør være forbeholdt nød og raske sosiale situasjoner, og at de ellers kan la brukeren si noe de ikke mener. Gjelder: Core First og andre temaside-systemer. Kilde: anmeldelsen fra 6. desember 2019."
+   ],
+   "solution": [
+    "Kjerneordene bærer språket, og hurtigfrasene er få og ligger på egen side. tm bygger sine egne setninger, ord for ord."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "36",
+   "title": "For mye «jeg vil ha», for lite øvrig språk",
+   "badge": "LØST",
+   "problem": [
+    "Når tavler blir tungt tilpasset til forespørsel, forsvinner verb, beskrivende ord og pronomen. Det er både en klinisk klage og et typisk resultat av et «ryddet» oppsett. Gjelder: sterkt tilpassede tavler, beskrevet for Proloquo2Go i r/slp-tråden fra mars 2025. Kilde: https://www.reddit.com/r/slp/comments/1j8qi9s/aba_school_aac/"
+   ],
+   "solution": [
+    "Ja, nei, mer, ferdig, vil, hjelp, spørreord, pronomen, verb og adjektiver ligger klare på Hjem, sortert og fargekodet etter ordklasse."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "37",
+   "title": "Personlige ord finnes aldri ferdig",
+   "badge": "LØST",
+   "problem": [
+    "Ingen ferdig vokabular inneholder familiemedlemmer, personale, favorittsteder og egne uttrykk. Å legge dem inn er likevel ofte tungt. OpenAAC fikk nettopp slike ord øverst når de spurte hva som måtte legges til. Gjelder: alle ferdige systemer. Kilde: OpenAAC 2025, sitert over."
+   ],
+   "solution": [
+    "Mine kort med egne underkategorier og Personale med foto er kjernefunksjoner. Du kan også velge hvem som er på jobb i dag, så tm ser akkurat dem."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "38",
+   "title": "Filter og skjule-funksjoner kan gjøre språket fattigere",
+   "badge": "LØST",
+   "problem": [
+    "Vocabulary Filter i Motor Plan og tilsvarende verktøy er laget for å vokse språket gradvis. I praksis kan de også brukes til å holde igjen ord. OpenAAC advarer mer allment mot svært små rutenett og få knapper. Gjelder: TD Snap Motor Plan, LAMP Vocabulary Builder, og små startsett mer allment. Kilder: TD Snap-manualen og OpenAAC 2025."
+   ],
+   "solution": [
+    "Nivåene skjuler, men flytter aldri. Ordene står på samme plass på nivå 2 og 3, så tm kan vokse uten å lære plasseringene på nytt."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Motorisk planlegging ødelegges"
+  },
+  {
+   "t": "item",
+   "n": "39",
+   "title": "Oppdateringer og redigering flytter knapper folk allerede kan",
+   "badge": "LØST",
+   "problem": [
+    "En innholdsanalyse av App Store-anmeldelser trakk fram oppdateringer som endret knappenes plassering etter at de var innlært. Motor Plan og LAMP bygger tvert imot på at ordet står på samme sted hver gang. Gjelder: flere apper ved oppdatering eller «opprydding», i strid med motorisk-plan-filosofien i LAMP og Snap Motor Plan. Kilde: https://pmc.ncbi.nlm.nih.gov/articles/PMC8817219/"
+   ],
+   "solution": [
+    "Kjerneordene har faste plasser som ikke flyttes i oppdateringer, og hjelpen minner personalet om ikke å flytte ord tm har lært."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "40",
+   "title": "Ulike sider gir ulike treffpunkter",
+   "badge": "LØST",
+   "problem": [
+    "Når rutenett og knappestørrelse endres fra hjem til tema, må brukeren treffe et nytt sted for samme type valg. Det ble pekt på som en hovedsvakhet ved Snap Core First. Gjelder: Core First mer enn rene motor-plan-vokabularer. Kilde: Reddit-tråden om Snap + Core, 2019."
+   ],
+   "solution": [
+    "Samme rutenett på alle sider gir samme treffpunkter, også når innholdet i en mappe endres."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "41",
+   "title": "Bytte av app tvinger fram ny læring",
+   "badge": "LØST",
+   "problem": [
+    "Når skole, bolig eller leverandør bytter system, står ikke ordene lenger på samme sted. Pictalk (konkurrent) viser til Beukelman og Light, som fraråder å bytte både bosted og ASK-system samtidig. Gjelder: alle bytter mellom proprietære systemer. Kilde: https://www.pictalk.org/no/article/ask-apper-sammenligning-2026/"
+   ],
+   "solution": [
+    "Gratis og tvinger ingen til å bytte. Den kan brukes alene, eller sammen med en talemaskin fra NAV, for eksempel som reserve."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "42",
+   "title": "Nye fagfolk ber familien legge vekk det som virket",
+   "badge": "LØST",
+   "problem": [
+    "Foreldre i Moorcroft og kollegers intervjuer fortalte at en ny logoped eller en ny skole frarådet det eksisterende systemet, for eksempel fordi det skulle «hemme talen» eller bare passet til skolearbeid. Gjelder: alle systemer ved bytte av tjenesteyter. Kilde: https://doi.org/10.1111/1460-6984.12502"
+   ],
+   "solution": [
+    "Oppsettet ligger i én fil og i Versjoner, og hjelpen sier rett ut at ord tm har lært ikke skal flyttes. Med «Finn et ord» finner nye fagfolk ordene uten å bygge om."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "43",
+   "title": "Plattformen kan fjerne eller endre stemmen",
+   "badge": "DELVIS",
+   "problem": [
+    "I 2012 fjernet Apple appen Speak for Yourself fra App Store i en patentkonflikt, og barn mistet midlertidig tilgangen til appen de kommuniserte med. Saken er gammel, men den viser risikoen ved å legge en stemme i en butikk man ikke styrer. Gjelder: iOS-apper mer allment. Kilde: https://arstechnica.com/tech-policy/2012/06/app-store-enigma-the-patent-holder-the-developer-and-the-voiceless-child/"
+   ],
+   "solution": [
+    "En nettapp på egen adresse kan ikke trekkes fra en appbutikk, og den virker uten nett."
+   ],
+   "note": [
+    "Merknad. stemmene og Safari kommer fortsatt fra Apple, så risikoen er mindre, men ikke borte."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Synk, sikkerhetskopi og tapt data"
+  },
+  {
+   "t": "item",
+   "n": "44",
+   "title": "Oppsettet forsvinner ved gjenoppretting eller sletting",
+   "badge": "LØST",
+   "problem": [
+    "Proloquo2Go-brukere har klaget over tapt innhold etter gjenoppretting av enheten. AssistiveWares egen hjelpetekst sier at interne sikkerhetskopier bare ligger i appen, bare de åtte siste beholdes, og at de er borte hvis appen slettes eller enheten ødelegges. Gjelder: Proloquo2Go, og lignende intern-backup i andre apper. Kilder: https://appinsider.io/app/proloquo2go-aac-308368164 og https://www.assistiveware.com/support/proloquo2go/troubleshooting/undo-changes"
+   ],
+   "solution": [
+    "Ett trykk lager en kryptert .prateboks-fil som du kan lagre i Filer, sende med AirDrop eller legge på en minnepinne. Appen minner deg på det etter 30 dager, og Versjoner tar vare på 20 tidligere oppsett."
+   ],
+   "note": [
+    "Merknad. kopien på server er skrudd av til serveren er satt i drift."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "45",
+   "title": "Skybackup krever Dropbox eller Google-konto og lagrer få versjoner",
+   "badge": "LØST",
+   "problem": [
+    "Automatisk opplasting i Proloquo2Go går til Dropbox eller Google Drive, og bare de tre siste automatiske kopiene beholdes der. TouchChat fikk senere lignende automatikk til iCloud, Google Drive eller Dropbox. Det forutsetter konto, og det er lett å tro at man er sikret når man ikke er det. Gjelder: Proloquo2Go, TouchChat, og flere som bruker samme mønster. Kilder: AssistiveWare-hjelpen over, og https://prc-saltillo.com/blog/app-update-2025-5"
+   ],
+   "solution": [
+    "Ingen Dropbox og ingen Google-konto trengs. Sikkerhetskopien er en vanlig fil, kryptert med AES-256, som du lagrer der du vil."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "46",
+   "title": "Lisens og import stenger flytting mellom enheter",
+   "badge": "LØST",
+   "problem": [
+    "En Grid-anmelder beskrev at tavler fra PC ikke lot seg importere til iPad på grunn av lisens, og at støtten ikke løste det etter at familien hadde kjøpt iPad for å erstatte en tung PC. Gjelder: Grid (enkeltanmeldelse, men typisk for lisenslåste økosystemer). Kilde: https://apppricer.com/app/1064332378"
+   ],
+   "solution": [
+    "Én .prateboks-fil åpnes på hvilken som helst iPad med EgenStemme. Ingen lisens, ingen importsperre, og filformatet er dokumentert."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "47",
+   "title": "Medfølgende iPad-aktiveringer som ikke virker",
+   "badge": "LØST",
+   "problem": [
+    "TD Snap-anmeldelsen fra desember 2024 hevdet at en dyr dedikert maskin skulle inkludere to iPad-aktiveringer, og at de likevel ikke virket, samtidig som en oppdatering slo av talen på alle enhetene. Dette er én detaljert anmeldelse. Gjelder: TD Snap og tilhørende maskinvare. Kilde: App Store-anmeldelsen «Voice disappears with every update»."
+   ],
+   "solution": [
+    "Det finnes ingen aktiveringer å holde regnskap med. Åpne nettsiden, så virker det."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Deling mellom hjem, skole og bolig"
+  },
+  {
+   "t": "item",
+   "n": "48",
+   "title": "Hjelpemiddelet og kompetansen følger ikke automatisk med",
+   "badge": "LØST",
+   "problem": [
+    "Kunnskapsbanken understreker at hjelpemidler er personlige utlån, og at både utstyret og kunnskapen om hvordan personen kommuniserer må overføres ved bytte av barnehage, skole eller bolig. I praksis skjer det ofte ikke. Gjelder: hele kjeden rundt NAV-utlånte systemer. Kilde: https://www.kunnskapsbanken.net/kommunikasjon/overganger-for-ask-brukere/"
+   ],
+   "solution": [
+    "Oppsettet følger personen i én fil, ikke institusjonens lisens. Ny skole eller ny bolig: legg inn filen, og alt er som før."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "49",
+   "title": "Ulike tavler hjemme, på skolen og i boligen",
+   "badge": "DELVIS",
+   "problem": [
+    "Når tre steder vedlikeholder hvert sitt oppsett, lærer personen tre ulike løyper, eller én tavle blir liggende etter. Helsedirektoratet krever at ASK skal kunne brukes på alle arenaer personen oppholder seg. Gjelder: alle systemer uten enkel, kontrollert deling. Kilde: https://www.helsedirektoratet.no/veiledere/gode-helse-og-omsorgstjenester-til-personer-med-utviklingshemming/samarbeid-og-kompetanse/kommunen-skal-legge-til-rette-for-bruk-av-ask-hos-personer-med-utviklingshemming"
+   ],
+   "solution": [
+    "Samme fil kan brukes hjemme, på skolen og i boligen, så alle har samme tavle."
+   ],
+   "note": [
+    "Merknad. levende deling med QR-kode er bygd, men skjult til serveren er satt i drift."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "50",
+   "title": "Ingen enkel måte å gi en ny hjelper akkurat nok tilgang",
+   "badge": "DELVIS",
+   "problem": [
+    "Etablerte apper tilbyr typisk full sky-synk, filkopiering eller ingenting. Det passer dårlig når en miljøterapeut, en forelder og en lærer skal inn på samme oppsett, men ikke på alt annet. Gjelder: de fleste proprietære apper. Kilde: dette er et mønster i produktmodellen, mer enn én enkelt anmeldelse."
+   ],
+   "solution": [
+    "Tilgang med QR-kode eller engangskode er bygd, med valgene «Kan se», «Kan redigere» og «Fjern tilgang»."
+   ],
+   "note": [
+    "Merknad. skjult i testversjonen til serveren er satt i drift."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Konto, innlogging og sky"
+  },
+  {
+   "t": "item",
+   "n": "51",
+   "title": "Innlogging stenger stemmen",
+   "badge": "LØST",
+   "problem": [
+    "Grid-anmeldere beskriver at de ikke kommer inn etter betaling, får lisensfeil, eller at appen sier at abonnementet er utløpt. Når innloggingen feiler, er personen uten stemme. Gjelder: Grid for iPad, og mer allment apper som sjekker lisens ved oppstart. Kilde: https://apppricer.com/app/1064332378"
+   ],
+   "solution": [
+    "Tavla åpnes uten konto og uten innlogging. Stemmen kan aldri stenges av et glemt passord."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "52",
+   "title": "Leverandørkontoer på toppen av appen",
+   "badge": "LØST",
+   "problem": [
+    "TD Snap er knyttet til myTobiiDynavox. LAMP og andre PRC-systemer kan logge bruk til Realize Language. Det gir synk og rapporter, men også enda en konto, et passord og et avtalevilkår. Gjelder: TD Snap, LAMP og lignende skyportaler. Kilder: produkt- og personvernsider hos leverandørene, blant annet https://us.tobiidynavox.com/pages/privacy-notice"
+   ],
+   "solution": [
+    "Ingen leverandørkonto, ingen e-post og ingen kjøp på Apple-ID trengs for å snakke."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "53",
+   "title": "Kommunale lisenser og Apple-ID er en egen terskel",
+   "badge": "LØST",
+   "problem": [
+    "Skoler og kommuner kjøper ofte via Volume Purchase Program. Det kan gjøre lisensen til institusjonens, ikke personens, og det krever IT-rutiner som boliger sjelden har. Gjelder: iPad-apper kjøpt av kommune eller skole. Kilde: at VPP-utgaver finnes, for eksempel https://apps.apple.com/us/app/grid-for-ipad-vpp/id1339153708 ; selve eierskapsproblemet er mer kjent praksis enn én undersøkelse."
+   ],
+   "solution": [
+    "Appen er brukerens, ikke kommunens. Ingen kommunal lisens og ingen Apple-ID-terskel; en nettleser holder."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Ytelse, krasj og batteri"
+  },
+  {
+   "t": "item",
+   "n": "54",
+   "title": "Krasj akkurat når personen skal snakke",
+   "badge": "DELVIS",
+   "problem": [
+    "En Grid VPP-anmeldelse fra desember 2024 beskriver at appen lukker seg når man trykker for å snakke, og fryser når man prøver å skrive, samtidig som kundestøtten var stengt i 11 dager i jula. Gjelder: Grid for iPad. Kilde: https://apps.apple.com/us/app/grid-for-ipad-vpp/id1339153708 (få anmeldelser på den utgaven, men konkret)."
+   ],
+   "solution": [
+    "Tavla og stemmen virker uten nett og uten server, og det er få deler som kan svikte."
+   ],
+   "note": [
+    "Merknad. ikke testet over lang tid på fysisk iPad ennå."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "55",
+   "title": "Frys og reinstallering",
+   "badge": "DELVIS",
+   "problem": [
+    "Proloquo2Go-anmeldere har beskrevet at appen fryser og må installeres på nytt for å virke. Gjelder: Proloquo2Go (enkeltanmeldelser). Kilde: https://appsupports.co/308368164/proloquo2go-aac/negative-reviews"
+   ],
+   "solution": [
+    "Lukk og åpne, så er den tilbake på sekunder med alt på plass. Ingen reinstallering og ikke noe tapt oppsett."
+   ],
+   "note": [
+    "Merknad. ikke testet over tid på fysisk iPad."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "56",
+   "title": "Batteriet tappes etter oppdatering",
+   "badge": "DELVIS",
+   "problem": [
+    "Minst én Proloquo2Go-anmeldelse rapporterer merkbart økt batteribruk etter en oppdatering. Dette er en svak, enkeltstående kilde, men typisk for tunge apper som kjører tale hele dagen. Gjelder: Proloquo2Go, usikkert hvor utbredt. Kilde: samme negative-anmeldelsesside."
+   ],
+   "solution": [
+    "En lett nettapp uten tunge animasjoner og uten bakgrunnsjobber."
+   ],
+   "note": [
+    "Merknad. batteribruken er ikke målt på iPad ennå."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "57",
+   "title": "Store apper og gamle iPader som plutselig ikke støttes",
+   "badge": "DELVIS",
+   "problem": [
+    "Grid for iPad er rundt 1,5 GB. Foreldre har skrevet at de har betalt dyrt, og at appen deretter ikke lot seg laste på en eldre iPad. Gjelder: Grid, Proloquo2Go og andre apper med høye systemkrav. Kilder: App Store-oppføringer og negative Proloquo2Go-anmeldelser."
+   ],
+   "solution": [
+    "Liten og lett, og koden er nå skrevet så den også virker i eldre Safari-versjoner."
+   ],
+   "note": [
+    "Merknad. ikke prøvd på en fysisk eldre iPad ennå."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "58",
+   "title": "En oppdatering kan ta stemmen fra alle enhetene samtidig",
+   "badge": "LØST",
+   "problem": [
+    "TD Snap-anmeldelsen fra desember 2024 beskriver at en tvungen oppdatering slo av talen på både iPad-er og den dedikerte maskinen på samme dag. Gjelder: TD Snap. Kilde: App Store-anmeldelsen sitert under pris."
+   ],
+   "solution": [
+    "Det finnes ingen betalingsmur å stenge talen bak, og sikkerhetskopi og Versjoner gir trygghet ved hver ny versjon."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Tung og dyr maskinvare"
+  },
+  {
+   "t": "body",
+   "text": "Talemaskiner har lenge betydd dyre spesialmaskiner og like dyre spesialfester. Med EgenStemme holder det for de fleste med en vanlig iPad i et rimelig deksel, i neopren, silikon eller skum. Ferdige festeløsninger finnes billig, for eksempel hos Biltema, i stedet for å betale mange ganger så mye gjennom NAV."
+  },
+  {
+   "t": "body",
+   "text": "Trengs det noe helt spesielt, samarbeider EgenStemme med en norsk produsent som lager små adaptere, klips eller spesialdeler etter nøyaktige behov og mål, i mange kvaliteter av plast og kompositt, til en brøkdel av prisen. Bestiller du før klokka 12, lages delen samme dag. Den kan hentes ved Tyrifjorden etter noen timer, sendes i posten, eller komme med budbil samme dag hvis det haster."
+  },
+  {
+   "t": "item",
+   "n": "59",
+   "title": "Dedikerte maskiner er tunge og svært dyre",
+   "badge": "LØST NÅ",
+   "problem": [
+    "TD I-13 veier omkring 2,4 kg og I-16 omkring 2,7 kg. Prisnivået for slike øyestyringsmaskiner ligger typisk rundt 12 000 USD i amerikanske oversikter, mens for eksempel Accent 1000 oppgis til rundt 7 900 USD. Gjelder: Tobii Dynavox I-series, Accent og tilsvarende. Kilder: produsent- og finansieringsguider, blant annet https://store.prc-saltillo.com/accent-1000"
+   ],
+   "solution": [
+    "Gjør en vanlig iPad til en fullverdig talemaskin. Den veier en brøkdel av en dedikert maskin, koster en brøkdel, og mange har den allerede."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "60",
+   "title": "Høy pris for det som oppleves som en vanlig tavle-PC i et tykt deksel",
+   "badge": "LØST NÅ",
+   "problem": [
+    "Brukeranmeldelsen av TD Snap beskrev den dyre dedikerte maskinen som en lavdrevet Windows 11-tavle med solid deksel og høyttalere, og kalte forretningsmodellen dårlig. Dette er én families opplevelse, men den treffer en kjent skepsis. Gjelder: enkelte dedikerte Windows-talemaskiner. Kilde: App Store-anmeldelsen «Voice disappears with every update», desember 2024."
+   ],
+   "solution": [
+    "Vi selger ikke maskinvare med påslag. Bruk iPaden dere har, eller kjøp en selv til vanlig butikkpris og få den med en gang. Rimelige deksler i neopren, silikon og skum finnes overalt."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "61",
+   "title": "Folk vil ikke bære dem, og de er ikke med ut",
+   "badge": "LØST NÅ",
+   "problem": [
+    "En kjent praktisk klage er at enheten blir igjen fordi den er tung, upraktisk eller pinlig å ha med. NAV anbefaler selv reserve for kommunikasjon på reise. En Grid-bruker ønsket iPhone- og klokkeversjon for nødsituasjoner. Gjelder: store dedikerte maskiner, og iPad-apper som ikke finnes på telefon. Kilder: NAV-siden om digitale hjelpemidler, og Grid-anmeldelser på https://apppricer.com/app/1064332378"
+   ],
+   "solution": [
+    "En iPad i et lett deksel er enkel å ta med. Rimelige ferdige fester finnes for eksempel hos Biltema, og vår norske produksjonspartner lager det som mangler, samme dag ved bestilling før klokka 12."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "62",
+   "title": "Reparasjon tar stemmen ut av hverdagen",
+   "badge": "LØST",
+   "problem": [
+    "NAV krever at feil avklares med hjelpemiddelsentralen og utføres av fagfolk. I mellomtiden må personen ha en annen måte å kommunisere på. Gjelder: utlånt utstyr. Kilde: https://www.nav.no/digitale-kommunikasjonshjelpemidler"
+   ],
+   "solution": [
+    "En reparasjon tar ikke stemmen. Legg sikkerhetskopien inn på en lånt eller ny iPad, så snakker tm igjen samme dag."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Tilgjengelighet og berøring"
+  },
+  {
+   "t": "item",
+   "n": "63",
+   "title": "For følsomme knapper og utilsiktede trykk",
+   "badge": "LØST",
+   "problem": [
+    "Scrolling som utløser tilfeldige knapper er en konkret og gjentatt klage, også knyttet til en oppdatering. Gjelder: Proloquo2Go, og mer allment tette rutenett uten treffvern. Kilder: PMC-artikkelen og negative Proloquo2Go-anmeldelser."
+   ],
+   "solution": [
+    "Berøringsvernet er innebygd, med holdetid, aktivering ved slipp, pause etter valg og ignorering av flere fingre, og en testflate for å finne riktig innstilling."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "64",
+   "title": "Samme knapp kan ikke trykkes to ganger",
+   "badge": "LØST",
+   "problem": [
+    "Samme anmelder skrev at man etter en oppdatering måtte trykke en annen knapp før man kunne velge den samme igjen. Dette er én anmeldelse og merkes som svak kilde. Gjelder: Proloquo2Go, rapportert på en enkelt versjon. Kilde: samme anmeldelse som sitatet over."
+   ],
+   "solution": [
+    "Gjentatt trykk virker som standard, så «mer mer» går fint. Pause etter valg kan skrus på for den som trenger det."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "65",
+   "title": "For lavt volum i støy, og for høy talehastighet",
+   "badge": "DELVIS",
+   "problem": [
+    "App Store-analysen trakk fram at volumet ikke lot seg øke nok i støyfulle miljøer, og at ferdig programmert talehastighet kunne være for rask. Gjelder: flere ASK-apper i den studien, blant dem TouchChat og Proloquo2Go. Kilde: https://pmc.ncbi.nlm.nih.gov/articles/PMC8817219/"
+   ],
+   "solution": [
+    "Talehastigheten stilles fra 50 til 150 prosent bak voksenkoden."
+   ],
+   "note": [
+    "Merknad. volumet er iPadens eget, så i mye støy trengs en ekstern høyttaler."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "66",
+   "title": "Ujevnt berøringsvern mellom systemene",
+   "badge": "LØST",
+   "problem": [
+    "Noen apper har egne innstillinger for holdetid og slipp for å velge. Andre henviser til iOS-funksjoner for tilpasset berøring, som må settes utenfor appen og gjelder hele iPaden. Gjelder: blant annet Grid, som i tidligere gjennomgang er beskrevet å lene seg på iOS. Kilde: tidligere EgenStemme-spesifikasjon, merket som leverandørdokumentasjon, ikke brukertest."
+   ],
+   "solution": [
+    "Vernet ligger i appen og gjelder bare tavla, så resten av iPaden virker som normalt for personalet."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Stemmekvalitet"
+  },
+  {
+   "t": "item",
+   "n": "67",
+   "title": "Stemmer som ikke ligner brukeren",
+   "badge": "DELVIS",
+   "problem": [
+    "Anmeldelser av TouchChat og Speak for Yourself, analysert i 2022-studien, etterlyste større mangfold i stemmebanken, blant annet barnestemmer og stemmer som får brukeren til å føle seg representert. Gjelder: TouchChat, Speak for Yourself, og talesyntese mer allment. Kilde: https://pmc.ncbi.nlm.nih.gov/articles/PMC8817219/"
+   ],
+   "solution": [
+    "Familien kan ta opp sin egen stemme på hver knapp, og du velger fritt blant de norske stemmene på iPaden."
+   ],
+   "note": [
+    "Merknad. en personlig syntetisk stemme er ikke laget ennå."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "68",
+   "title": "Robotaktig tale med lite følelse",
+   "badge": "DELVIS",
+   "problem": [
+    "Voksne brukere og forskningsoppsummeringer beskriver talesyntese som mekanisk, vanskelig å høre, og fattig på intonasjon. Det er en gammel og fortsatt levende klage, ikke knyttet til én merkevare. Kilder: blant annet brukerforskning oppsummert i https://arxiv.org/html/2404.17730v1"
+   ],
+   "solution": [
+    "Velger automatisk den beste norske stemmen, og den forbedrede Nora eller Henrik kan lastes ned gratis."
+   ],
+   "note": [
+    "Merknad. kvaliteten bestemmes av stemmene Apple leverer."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "69",
+   "title": "En oppdatering kan endre hvordan stemmen høres ut",
+   "badge": "LØST",
+   "problem": [
+    "I nyere Proloquo2Go-omtaler nevnes at en stemmeoppdatering lød merkelig. Når stemmen er personens egen røst utad, er slike skifter mer enn et estetisk irritasjonsmoment. Gjelder: Proloquo2Go (svak, ny kilde). Kilde: sammendrag av nyere anmeldelser på https://appinsider.io/app/proloquo2go-aac-308368164"
+   ],
+   "solution": [
+    "Stemmevalget lagres og byttes aldri stille av appen. Det du har valgt, er det tm hører."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Mangel på modellering og opplæring"
+  },
+  {
+   "t": "item",
+   "n": "70",
+   "title": "Systemet blir levert, og så slutter oppfølgingen",
+   "badge": "LØST NÅ",
+   "problem": [
+    "Foreldre som hadde lagt vekk et ASK-system, beskrev at fagfolk og skolemiljøet ikke sto ved innføringen. Johnson mfl. (2006) pekte på manglende opplæring, manglende støtte og at systemet ikke ble vedlikeholdt som sentrale årsaker til at det ble lagt vekk. Gjelder: alle systemer etter utlevering. Kilder: https://doi.org/10.1111/1460-6984.12502 og https://www.tandfonline.com/doi/full/10.1080/07434610500483588"
+   ],
+   "solution": [
+    "Hjelpen ligger alltid i appen, med konkrete råd: modeller, vent, ikke flytt ord, og bruk «Finn et ord» når du er ny."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "71",
+   "title": "Personalet modellerer ikke fordi de ikke finner ordene",
+   "badge": "LØST NÅ",
+   "problem": [
+    "OpenAAC rapporterte i 2025 at ansatte i skolen ofte unngår modellering og hjulpet språkstimulering fordi det er vanskelig å finne ordene. Gjelder: systemer med dyp eller uoversiktlig navigasjon. Kilde: https://www.openaac.org/2025/03/03/state-of-aac-2025.html"
+   ],
+   "solution": [
+    "Nytt er «Finn et ord» i voksenmenyen. Den viser med en gang hvor et ord står, og ett trykk åpner riktig side, så en vikar kan modellere fra første minutt."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "72",
+   "title": "Høy læringsterskel gir høyt fravalg, særlig for LAMP",
+   "badge": "LØST",
+   "problem": [
+    "Flere logopeder på Reddit beskriver LAMP som sterkt på motorisk planlegging, men som det systemet de oftest ser bli liggende, fordi personale, foreldre og andre partnere ikke kommer over den første lærekurven. TouchChat trekkes fram som lettere å få et helt fylke med på. Gjelder: LAMP Words for Life, og andre systemer med bratt innlæring. Kilde: https://www.reddit.com/r/slp/comments/1hglros/thoughts_on_lamp/ (desember 2024)."
+   ],
+   "solution": [
+    "Ordene står der en ny hjelper venter å finne dem, sortert og fargekodet, og nivå 1 og 2 er enkle nok til å modellere på dag én."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "73",
+   "title": "ASK blir en spesialpedagogisk time, ikke et språk i hverdagen",
+   "badge": "LØST",
+   "problem": [
+    "ISAAC Norge erfarer at mange møtes med at ASK hører hjemme i spesialpedagogiske timer, og at det ikke legges til rette i andre timer eller når spesialpedagogen ikke er der. Pårørende står i daglige kamper for at barnet skal få bruke språket sitt. Gjelder: norsk skole mer enn én app. Kilde: ISAAC Norges høringssvar, 10. januar 2024, https://isaac.no/wp-content/uploads/2025/01/240110Horingssvar-PA-HOY-TID-v1.pdf"
+   ],
+   "solution": [
+    "Laget for å ligge framme hele dagen. Den åpner rett på tavla, virker uten nett og kan låses med Guidet tilgang."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "74",
+   "title": "Opplæring er ofte kurs, ikke veiledning i hverdagen",
+   "badge": "LØST NÅ",
+   "problem": [
+    "PrAACtical AAC og implementeringsforskning peker på at det ikke holder å informere. Familier og ansatte trenger øving, tilbakemelding og støtte i de faktiske rutinene. Leverandørkurs dekker sjelden turnusen i en bolig. Gjelder: hele feltet. Kilder: https://praacticalaac.org/praactical/how-we-do-it-coaching-aac-use-in-the-natural-environment/ og Moorcroft mfl. (2019), https://www.tandfonline.com/doi/full/10.1080/07434618.2019.1609577"
+   ],
+   "solution": [
+    "Veiledningen ligger i hverdagen, ikke på et kurs: korte råd i appen, «Finn et ord» når du skal modellere, og lenke til Statpeds gratis kurs når dere vil lære mer."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Personalutskiftning og kompetanse"
+  },
+  {
+   "t": "item",
+   "n": "75",
+   "title": "Når ildsjelen slutter, stopper språket",
+   "badge": "LØST NÅ",
+   "problem": [
+    "Helsedirektoratet skriver at når tjenesteyterne ikke får opplæring i ASK, synker kvaliteten på tjenestene og personens kommunikasjonsferdigheter svekkes. Virksomhetsledere skal sørge for både grunnkompetanse og kompetanse på den enkeltes system. Gjelder: kommunale helse- og omsorgstjenester. Kilde: Helsedirektoratets veileder, sitert under deling."
+   ],
+   "solution": [
+    "Oppsettet bor i appen og i én fil, ikke i hodet til ildsjelen. Med «Finn et ord» og korte råd i hjelpen kan en ny vikar ta over samme dag."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "76",
+   "title": "Trygghet, tid og holdninger avgjør mer enn appen",
+   "badge": "DELVIS",
+   "problem": [
+    "I en norsk boligstudie med 24 ansatte i étt bofellesskap pekte personalet på egen trygghet (kunnskap, praktisk opplæring og erfaring), tid, motivasjon og holdninger til selvbestemmelse som det som avgjorde om ASK-hjelpemiddelet ble lagt til rette. Utvalget er lite, men treffer erfaringen fra feltet. Kilde: Dahl (2015), https://stiftelsensor.no/images/tidsskriftarkiv/2015/3/Alternativ%20og%20supplerende%20kommunikasjon.pdf"
+   ],
+   "solution": [
+    "Gjør terskelen så lav som mulig, med ferdig oppsett, norsk hjelp og ingen fare for å ødelegge noe."
+   ],
+   "note": [
+    "Merknad. holdninger og tid i personalgruppa må fortsatt mennesker jobbe med."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "77",
+   "title": "Voksne i bolig, dagsenter og sykehjem står uten ASK",
+   "badge": "LØST",
+   "problem": [
+    "ISAAC Norge skriver at organisasjonen kjenner til mange voksne i dagsenter, tilrettelagt arbeid, bolig og sykehjem uten tilgang til ASK, og at det svekker kognitiv og fysisk helse. Statped beskriver overgangen til voksenlivet som krevende når miljøet rundt mangler kompetanse. Gjelder: norsk voksenomsorg mer enn én leverandør. Kilder: ISAAC-høringssvaret og https://www.statped.no/tiltak-og-tilrettelegging/alternativ-og-supplerende-kommunikasjon/voksne-og-ask/"
+   ],
+   "solution": [
+    "Voksne i bolig, dagsenter og sykehjem er kjernemålgruppen, med voksent ordforråd, Personale og «Hvem er på jobb i dag?»."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "78",
+   "title": "Kompetansen overføres dårlig mellom trinn og tjenester",
+   "badge": "DELVIS",
+   "problem": [
+    "Kunnskapsbanken understreker at det må oppnevnes en ny ansvarlig, og at nytt personell må få opplæring, også mellom klassetrinn. ISAAC peker på mangel på fagpersoner med ASK-kompetanse i skolen. Gjelder: overganger i hele tjenestekjeden. Kilder: Kunnskapsbanken og ISAAC, sitert over."
+   ],
+   "solution": [
+    "Oppsettet flyttes mellom trinn og tjenester i én fil, og «Lag NAV-søknad» og hjelpen gjør overgangen enklere."
+   ],
+   "note": [
+    "Merknad. levende deling til nye hjelpere er skjult til serveren er satt i drift."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Fravalg og abandonment"
+  },
+  {
+   "t": "item",
+   "n": "79",
+   "title": "En stor andel systemer blir lagt vekk mens behovet er der",
+   "badge": "DELVIS",
+   "problem": [
+    "Johnson, Inglebret, Dudgeon og Rohwitz (2006) undersøkte hva logopeder mente førte til at ASK-systemer lyktes eller ble lagt vekk på feil grunnlag. Senere arbeider siterer at 28,68 prosent av brukerne i det materialet hadde lagt vekk systemet uten at behovet var borte. Jeg har ikke hatt fullteksten oppe, så andelen er merket som sitert via sekundærkilder. Kjernefunnet i sammendraget er at manglende vedlikehold, holdninger, manglende opplæring, manglende støtte og dårlig treff mellom system og bruker henger sammen med fravalg. Kilder: https://www.tandfonline.com/doi/full/10.1080/07434610500483588 og senere siteringer, blant annet https://red.mnstate.edu/cgi/viewcontent.cgi?article=1691&context=thesis"
+   ],
+   "solution": [
+    "Gratis, ferdig oppsett, voksen stil og ingen fare for å ødelegge fjerner mange av grunnene til at talemaskiner legges vekk."
+   ],
+   "note": [
+    "Merknad. om tavla faktisk brukes, avgjøres i hverdagen."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "80",
+   "title": "Hjelpemiddelet blir liggende ubrukt",
+   "badge": "LØST",
+   "problem": [
+    "Den norske boligstudien viser til at ASK-hjelpemidler ofte blir liggende ubrukt, og peker både på brukerens frykt for å skille seg ut, dårlig tilpasning til situasjonen, og partnere som ser på hjelpemiddelet som en opplæringsmetode eller føler seg inkompetente. Gjelder: ASK i norske boliger mer allment. Kilder: Dahl (2015), som viser til Mjøen (2006) og Beukelman og Mirenda."
+   ],
+   "solution": [
+    "Ligger på Hjem-skjermen, åpner rett på tavla og har ingen lisens som går ut og ingen konto som låses. Tavla holdes i orden med Versjoner."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "81",
+   "title": "Foreldre får ikke familiecentret støtte, og møter sorg og motstridende råd",
+   "badge": "LØST",
+   "problem": [
+    "Moorcroft mfl. fant at fravalg henger sammen med foreldres syn på barnet og på ASK, støttenettverk, kapasitet, tjenestene fra logopeden, og egenskaper ved selve systemet, inkludert sorg og tap. Gjelder: innføring av ASK hos barn mer allment. Kilde: https://www.tandfonline.com/doi/full/10.1080/07434618.2019.1609577"
+   ],
+   "solution": [
+    "Familien trenger ikke bli prosjektledere. Ferdig oppsett, ingen søknad, ingen konto og hjelp på norsk."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "82",
+   "title": "Noen familier opplever appen som umulig for nettopp deres barn",
+   "badge": "LØST",
+   "problem": [
+    "Enkeltanmeldelser av Proloquo2Go beskriver appen som for komplisert for barn med omfattende autisme, og at refusjon ble avslått. Dette er enkeltstående og sterkt formulert, og merkes som svak kilde, men det er en reell type klage. Gjelder: Proloquo2Go, slik noen foreldre har møtt den. Kilde: https://appsupports.co/308368164/proloquo2go-aac/negative-reviews"
+   ],
+   "solution": [
+    "Nivå 1 er lite og oversiktlig med store knapper, og kjerneordene beholder plassen når tm vokser til nivå 2 og 3."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Personvern og datalogging"
+  },
+  {
+   "t": "item",
+   "n": "83",
+   "title": "Datalogging kan registrere alle trykk, også partnerens",
+   "badge": "LØST",
+   "problem": [
+    "Tjenester som Realize Language samler bruksdata fra talemaskinen. En faglig gjennomgang peker på at loggen også kan inneholde trykk gjort av logoped eller pårørende, og derfor ikke nødvendigvis viser brukerens egen kommunikasjon. AAC Institute har lenge understreket samtykke, av-knapp og sletterett. Gjelder: LAMP og andre systemer med bruksanalyse i skyen. Kilder: https://realizelanguage.com/info/faqs , https://aacinstitute.org/wp-content/uploads/2015/04/150521-Rights-and-Privacy-Handout.pdf , og en studentgjennomgang ved University of Delaware: https://www.udel.edu/content/dam/udelImages/chs/Documents/CSCD/CHS_CSCD-Grubbs-Allison-REVISED-A-Critique-of-Realize-Language-A-High-Tech-AAC-Data-Logging-Service.pdf"
+   ],
+   "solution": [
+    "Logger ingenting av hva tm sier. Ingen trykkregistrering og ingen statistikk."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "84",
+   "title": "Sky og tredjepart uten at personvernet er vurdert",
+   "badge": "LØST",
+   "problem": [
+    "Kunnskapsbanken skriver uttrykkelig at Grid for iPad ikke er vurdert med tanke på personvern og datasikkerhet, og viser til butikkens egne omtaler. Mange apper lagrer sikkerhetskopier hos Dropbox, Google eller produsenten, ofte utenfor Norge. Gjelder: Grid og de fleste skybaserte løsninger. Kilde: https://www.kunnskapsbanken.net/grid-for-ipad/"
+   ],
+   "solution": [
+    "Alt ligger på iPaden. Sikkerhetskopien er kryptert med AES-256 og et passord bare dere kjenner, og navn og helseopplysninger sendes aldri til noen server."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "85",
+   "title": "Brukeren kan sjelden selv styre samtykke og sletting",
+   "badge": "LØST",
+   "problem": [
+    "Personvernforutsetninger om at kontoinnehaveren kan slå av logging og slette data, passer dårlig når brukeren ikke selv administrerer e-post, Apple-ID eller leverandørkonto. Gjelder: alle kontobaserte systemer i bolig og skole. Kilde: følger av modellene over, mer enn av én klage."
+   ],
+   "solution": [
+    "Ingen konto i brukerens navn. Brukeren og verge bestemmer selv over sikkerhetskopien, og sletter dere appen og filen, er alt borte."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Låst økosystem og eksport"
+  },
+  {
+   "t": "item",
+   "n": "86",
+   "title": "Vokabularet kan nesten ikke flyttes til en annen app",
+   "badge": "DELVIS",
+   "problem": [
+    "OpenAAC skriver at vokabularer ofte er app-spesifikke fordi leverandøren har valgt å holde dem slik, ikke fordi de teknisk må være det, og at brukerne derfor ikke kan kombinere den appen og det ordforrådet som passer best. Proprietære formater må i praksis bygges opp igjen. Gjelder: TD Snap, Grid, Proloquo2Go, LAMP, TouchChat, Avaz og de fleste betalte systemer. Åpne unntak finnes, som OBZ i enkelte nyere apper. Kilder: https://www.openaac.org/2025/03/03/state-of-aac-2025.html og Pictalk-sammenligningen (konkurrent)."
+   ],
+   "solution": [
+    "Nytt er at filformatet er dokumentert åpent, så hvem som helst kan lese eller konvertere en tavle: https://github.com/remimarents/prateboks/blob/main/docs/FILFORMAT.md"
+   ],
+   "note": [
+    "Merknad. direkte import til andre ASK-apper, for eksempel OBZ, finnes ikke ennå."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "87",
+   "title": "Symbolene er lisensiert og følger ikke nødvendigvis med",
+   "badge": "LØST",
+   "problem": [
+    "PCS, Widgit og SymbolStix er proprietære. Et oppsett i én app kan ikke bare kopieres til en annen uten ny avtale. I Norge er PCS utbredt, og Statped bruker det med tillatelse i enkelte materialer, men det gir ikke fri flyt mellom apper. Gjelder: Boardmaker, TD Snap, Grid og andre med lisensierte symbolsett. Kilde: tidligere gjennomgang i EgenStemme-spesifikasjonen, basert på leverandørenes lisensvilkår."
+   ],
+   "solution": [
+    "Symbolene er Mulberry, med åpen lisens, og Dagsplan, og egne foto er deres egne. Ingenting er låst til en betalt symbollisens."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "88",
+   "title": "Leverandøren slutter, og brukeren står igjen",
+   "badge": "LØST NÅ",
+   "problem": [
+    "Rolltalk Designer er utgått, med støtte til 15. september 2027. LetMeTalk skal ifølge Pictalk ikke ha vært oppdatert siden 2018, og Android-versjonen er fjernet fra Google Play. Åtte av 40 mye brukte ASK-apper i en amerikansk prisoversikt hadde ikke vært oppdatert på over to år. Gjelder: Rolltalk, LetMeTalk, og eldre lavprisapper mer allment. Kilder: Abilia-siden sitert under norsk, Pictalk-sammenligningen, og https://tapaac.com/aac-app-prices/"
+   ],
+   "solution": [
+    "Koden ligger åpent på GitHub, og filformatet er nå dokumentert, så tavlene kan leve videre uansett hva som skjer med oss."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "89",
+   "title": "De mest anbefalte appene finnes bare på Apple",
+   "badge": "DELVIS",
+   "problem": [
+    "Proloquo2Go, TD Snap, TouchChat, LAMP og Speak for Yourself er i amerikanske butikker iPad- og iPhone-apper uten Google Play-utgave. Det låser valg av maskinvare, og det treffer familier og tjenester som ikke sitter i et Apple-miljø. Gjelder: de fem mest omtalte kliniske appene. Kilde: https://tapaac.com/aac-app-prices/ (data fra 30. oktober 2026; utgiveren selger selv en Android-app)."
+   ],
+   "solution": [
+    "En nettapp laget for iPad, som de fleste har eller raskt kan kjøpe selv."
+   ],
+   "note": [
+    "Merknad. Android og PC er ikke testet."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Kundestøtte"
+  },
+  {
+   "t": "item",
+   "n": "90",
+   "title": "Lang ventetid når stemmen er nede",
+   "badge": "DELVIS",
+   "problem": [
+    "En Proloquo2Go-anmelder skrev at de fikk beskjed om svar innen fem virkedager, og at det gikk tre måneder. En Grid-anmelder mistet appen i jula fordi støtten var stengt i 11 dager. Dette er enkeltanmeldelser, men de viser hva som står på spill når støtten er stengt. Gjelder: Proloquo2Go og Grid, som rapportert. Kilder: negative Proloquo2Go-anmeldelser, og Grid VPP-anmeldelsen fra 23. desember 2024."
+   ],
+   "solution": [
+    "Laget for å klare seg uten supportkø. Ingen innlogging som kan svikte, den virker uten nett, og hjelpen på norsk ligger i appen."
+   ],
+   "note": [
+    "Merknad. det finnes ingen bemannet kundestøtte."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "91",
+   "title": "Fakturering og kampanjepriser som ikke stemmer",
+   "badge": "LØST",
+   "problem": [
+    "Det finnes anmeldelser om full pris tross kampanje, og om uventede trekk. AppInsider oppsummerer at pris, abonnement og enkeltstående fakturaklager går igjen i de svakeste Proloquo2Go-omtalene. Gjelder: Proloquo2Go og andre butikkjøp, enkeltstående saker. Kilder: https://appinsider.io/app/proloquo2go-aac-308368164 og https://appsupports.co/308368164/proloquo2go-aac/negative-reviews"
+   ],
+   "solution": [
+    "Ingen pris, ingen faktura og ingen kampanjepris som kan bli feil."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "92",
+   "title": "Støtte på engelsk, og kommunal IT som mellomledd",
+   "badge": "LØST",
+   "problem": [
+    "NAV ber brukere kontakte IT ved skole eller barnehage først, deretter hjelpemiddelsentral eller leverandør. For en bolig i en vakt kan det være tre ledd før noen som kan appen, svarer, ofte på engelsk. Gjelder: NAV-utlånte systemer. Kilde: https://www.nav.no/digitale-kommunikasjonshjelpemidler"
+   ],
+   "solution": [
+    "All hjelp er på norsk, og det trengs ingen kommunal IT for å komme i gang."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Portvakt og forsinket tilgang"
+  },
+  {
+   "t": "item",
+   "n": "93",
+   "title": "Krav om ferdigheter før man får en robust stemme",
+   "badge": "LØST",
+   "problem": [
+    "Myten om at barnet må mestre PECS, peke, eller vise visse kognitive ferdigheter før høyteknologisk ASK, er imøtegått i fagfeltet i lang tid. Likevel lever den i henvisnings- og finansieringsløp, og NAV skriver at det er en fordel at papirløsninger er prøvd først. Gjelder: henvisningspraksis og NAV mer enn én app. Kilder: https://speakforyourself.org/myth-augmentative-alternative-communication-aac-pre-requisite-skills/ og NAV-siden om digitale hjelpemidler."
+   ],
+   "solution": [
+    "Ingen ferdighetskrav. Alle kan starte i dag, og nivå 1 er laget for de første ordene."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "94",
+   "title": "For små startsett som begrenser språket",
+   "badge": "LØST",
+   "problem": [
+    "OpenAAC advarer mot å velge rutenett med svært få knapper, og peker på at overpromptering, korte ventetider og manglende leseopplæring fortsatt er vanlige problemer. Gjelder: praksis rundt mange systemer, ikke bare én merkevare. Kilde: https://www.openaac.org/2025/03/03/state-of-aac-2025.html"
+   ],
+   "solution": [
+    "Alle nivåer når hele ordforrådet gjennom Alle kategorier, og det er lett å gå opp et nivå uten at noe flytter seg."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "95",
+   "title": "Personen må «bevise» at det er noen der",
+   "badge": "LØST",
+   "problem": [
+    "OpenAAC peker på at ASK-brukere fortsatt for ofte må bevise evne før de får opplæring på rett nivå, og at et flertall av de spurte i 2025 opplevde aldersadekvat opplæring bare halvparten av tiden eller sjeldnere. Gjelder: skole og tjenester mer enn appen selv. Kilde: samme OpenAAC-rapport."
+   ],
+   "solution": [
+    "Tar for gitt at tm har mye å si, og gir et fullt voksent ordforråd fra dag én."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Hverdagsbruk og holdninger"
+  },
+  {
+   "t": "item",
+   "n": "96",
+   "title": "Talemaskinen brukes til film og spill, og er ikke klar når den trengs",
+   "badge": "LØST",
+   "problem": [
+    "En logoped beskrev en «dedikert» enhet der eleven jevnlig så YouTube, angivelig for å gjøre ASK mer fristende, mens selve språksystemet sjelden ble brukt selvstendig. Gjelder: iPad- og Windows-enheter uten tydelig skjermlås, enkeltstående praksisfortelling. Kilde: https://www.reddit.com/r/slp/comments/1j8qi9s/aba_school_aac/"
+   ],
+   "solution": [
+    "Hjelpen viser hvordan du låser iPaden til EgenStemme med Guidet tilgang, så tavla er der når den trengs, og ikke en film eller et spill."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "97",
+   "title": "Enheten er ikke ladet, ikke med, eller ligger i veska",
+   "badge": "DELVIS",
+   "problem": [
+    "At hjelpemiddelet blir liggende, er den praktiske formen for fravalg. Årsakene er ofte de samme som over: vekt, usikkerhet, tomt batteri, og at kommunikasjonspartneren klarer seg uten. Gjelder: alle systemer. Kilder: Dahl (2015) og Johnson mfl. (2006), sitert under fravalg."
+   ],
+   "solution": [
+    "Virker uten nett, åpner rett på tavla fra Hjem-skjermen og passer på en vanlig iPad i et lett deksel."
+   ],
+   "note": [
+    "Merknad. lading og å ha den med er fortsatt en hverdagsvane."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "98",
+   "title": "For kort ventetid og for mye prompting",
+   "badge": "LØST NÅ",
+   "problem": [
+    "OpenAAC noterte at overpromptering og for korte ventetider fortsatt er et problem, og at ASK fortsatt behandles som mindreverdig i forhold til tale. Gjelder: kommunikasjonspartnere mer enn programvaren. Kilde: OpenAAC 2025."
+   ],
+   "solution": [
+    "Nytt i hjelpen er rådet om å vente, gi tm god tid til å svare og ikke spørre på nytt med en gang. Kort, konkret og der personalet faktisk leser."
+   ]
+  },
+  {
+   "t": "item",
+   "n": "99",
+   "title": "ASK tar lengre tid, og omgivelsene gir ikke den tiden",
+   "badge": "LØST",
+   "problem": [
+    "ISAAC Norge skriver at der andre får ti minutter, kan en ASK-talende trenge en time for å bli hørt likeverdig, og at dette gjelder alt fra hverdagsvalg til demokratiske prosesser. Gjelder: samfunnet rundt systemet, ikke appen alene. Kilde: ISAAC Norges høringssvar, 10. januar 2024."
+   ],
+   "solution": [
+    "Kjerneordene på Hjem gjør vanlige ytringer raske, og Hurtigfraser ligger ett trykk unna for det som må sies fort."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Hovedkilder"
+  },
+  {
+   "t": "body",
+   "text": "Utvalgte kilder som er brukt mer enn én gang, eller som bærer et helt tema. Enkeltanmeldelser og svake kilder står ved punktene over, ikke her."
+  },
+  {
+   "t": "srctitle",
+   "text": "ISAAC Norge: høringssvar til NOU 2023:13"
+  },
+  {
+   "t": "srcmeta",
+   "text": "isaac.no · 10. januar 2024"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://isaac.no/wp-content/uploads/2025/01/240110Horingssvar-PA-HOY-TID-v1.pdf"
+  },
+  {
+   "t": "srctitle",
+   "text": "NAV: Digitale kommunikasjonshjelpemidler"
+  },
+  {
+   "t": "srcmeta",
+   "text": "nav.no · 14. oktober 2026"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.nav.no/digitale-kommunikasjonshjelpemidler"
+  },
+  {
+   "t": "srctitle",
+   "text": "Helsedirektoratet: Kommunen skal legge til rette for ASK"
+  },
+  {
+   "t": "srcmeta",
+   "text": "helsedirektoratet.no · 2. juni 2021"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.helsedirektoratet.no/veiledere/gode-helse-og-omsorgstjenester-til-personer-med-utviklingshemming/samarbeid-og-kompetanse/kommunen-skal-legge-til-rette-for-bruk-av-ask-hos-personer-med-utviklingshemming"
+  },
+  {
+   "t": "srctitle",
+   "text": "Statped: Voksne og ASK"
+  },
+  {
+   "t": "srcmeta",
+   "text": "statped.no · 12. juni 2026"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.statped.no/tiltak-og-tilrettelegging/alternativ-og-supplerende-kommunikasjon/voksne-og-ask/"
+  },
+  {
+   "t": "srctitle",
+   "text": "Dahl: ASK i bolig for utviklingshemmede"
+  },
+  {
+   "t": "srcmeta",
+   "text": "stiftelsensor.no · 2015"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://stiftelsensor.no/images/tidsskriftarkiv/2015/3/Alternativ%20og%20supplerende%20kommunikasjon.pdf"
+  },
+  {
+   "t": "srctitle",
+   "text": "Johnson mfl.: success versus abandonment of AAC"
+  },
+  {
+   "t": "srcmeta",
+   "text": "Taylor & Francis · 2006"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.tandfonline.com/doi/full/10.1080/07434610500483588"
+  },
+  {
+   "t": "srctitle",
+   "text": "Moorcroft mfl.: parent rejection or abandonment of AAC"
+  },
+  {
+   "t": "srcmeta",
+   "text": "Taylor & Francis · 2019"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.tandfonline.com/doi/full/10.1080/07434618.2019.1609577"
+  },
+  {
+   "t": "srctitle",
+   "text": "Moorcroft mfl.: handed it and then it was smoke bombed"
+  },
+  {
+   "t": "srcmeta",
+   "text": "International Journal of Language & Communication Disorders · 2020"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://doi.org/10.1111/1460-6984.12502"
+  },
+  {
+   "t": "srctitle",
+   "text": "Moya-Galé mfl.: innholdsanalyse av App Store-anmeldelser"
+  },
+  {
+   "t": "srcmeta",
+   "text": "PMC · 2022"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8817219/"
+  },
+  {
+   "t": "srctitle",
+   "text": "OpenAAC: State of AAC 2025"
+  },
+  {
+   "t": "srcmeta",
+   "text": "openaac.org · 3. mars 2025"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.openaac.org/2025/03/03/state-of-aac-2025.html"
+  },
+  {
+   "t": "srctitle",
+   "text": "Logopeder om LAMP og fravalg"
+  },
+  {
+   "t": "srcmeta",
+   "text": "Reddit r/slp · 17. desember 2024"
+  },
+  {
+   "t": "srcurl",
+   "text": "https://www.reddit.com/r/slp/comments/1hglros/thoughts_on_lamp/"
+  }
+ ],
+ "sections": [
+  "Innledning og visjon",
+  "Slik løser EgenStemme lista",
+  "Et ærlig ord til bransjen",
+  "De ti største problemene",
+  "Slik lista er laget",
+  "Pris, abonnement og lisens",
+  "NAV-prosess og ventetid",
+  "Oppsett og programmering",
+  "Komplisert redigering",
+  "Gammeldags og klumpete grensesnitt",
+  "Barnslig grafikk og vokabular for voksne",
+  "Norsk språk, stemmer og bøyning",
+  "Tynt eller låst ordforråd",
+  "Motorisk planlegging ødelegges",
+  "Synk, sikkerhetskopi og tapt data",
+  "Deling mellom hjem, skole og bolig",
+  "Konto, innlogging og sky",
+  "Ytelse, krasj og batteri",
+  "Tung og dyr maskinvare",
+  "Tilgjengelighet og berøring",
+  "Stemmekvalitet",
+  "Mangel på modellering og opplæring",
+  "Personalutskiftning og kompetanse",
+  "Fravalg og abandonment",
+  "Personvern og datalogging",
+  "Låst økosystem og eksport",
+  "Kundestøtte",
+  "Portvakt og forsinket tilgang",
+  "Hverdagsbruk og holdninger",
+  "Hovedkilder"
+ ]
+}

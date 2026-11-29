@@ -1,6 +1,6 @@
-// PrateBoks service worker: appskall + symbolfiler i cache (virker uten nett). Ingen tm-data passerer her.
+// EgenStemme service worker: appskall + symbolfiler i cache (virker uten nett). Ingen tm-data passerer her.
 importScripts('precache-symbols.js'); // self.PB_SYMBOLS: Dagsplan-symboler + Mulberry-symboler i ordlisten
-const VERSION = 'pb-v0.3.7';
+const VERSION = 'pb-v0.4.0';
 const SHELL = `${VERSION}-shell`;
 const SYMBOLS = 'pb-symbols-v1';
 const ASSETS = [

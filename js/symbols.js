@@ -8,7 +8,7 @@ export const mulberryUrl = (file) => `vendor/mulberry/EN/${encodeURIComponent(fi
 export const SOURCES = {
   dagsplan: { name: 'Dagsplan', credit: 'Dagsplan-symboler (egne illustrasjoner)' },
   mulberry: { name: 'Mulberry', credit: 'Mulberry Symbols © Steve Lee, CC BY-SA 4.0' },
-  sign: { name: 'Tegnsymbol', credit: 'Egne tegnsymboler for PrateBoks' },
+  sign: { name: 'Tegnsymbol', credit: 'Egne tegnsymboler for EgenStemme' },
   photo: { name: 'Eget foto', credit: '' },
 };
 

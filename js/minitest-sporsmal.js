@@ -10,7 +10,7 @@ export const MINITEST = {
 
   intro: {
     eyebrow: 'MINITEST · ET ØYEBLIKK',
-    tittel: 'Er PrateBoks noe for deg?',
+    tittel: 'Er EgenStemme noe for deg?',
     tekst: 'Noen korte spørsmål, og så får du en anbefaling. Det tar vanligvis under ett minutt.',
     personvern: 'Vi samler ikke inn navn, e-post eller andre opplysninger. Svarene slettes når du lukker boksen.',
   },
@@ -68,14 +68,14 @@ export const MINITEST = {
 
   sterk: {
     tittel: 'Dette bør du definitivt se på',
-    tekst: 'Det du kjenner deg igjen i, er nettopp det PrateBoks er laget for å gjøre annerledes. Den er gratis, norsk og laget for iPad – uten kurs, uten installasjon og uten månedlig lisens. Dette er brukerens egen kommunikasjon, ikke et verktøy for personalet. Du kan prøve den uforpliktende, her og nå.',
+    tekst: 'Det du kjenner deg igjen i, er nettopp det EgenStemme er laget for å gjøre annerledes. Den er gratis, norsk og laget for iPad – uten kurs, uten installasjon og uten månedlig lisens. Dette er brukerens egen kommunikasjon, ikke et verktøy for personalet. Du kan prøve den uforpliktende, her og nå.',
     knapp: 'Start en uforpliktende, gratis prøve',
   },
 
   myk: {
     tittel: 'Ta gjerne en titt likevel',
-    tekst: 'Det høres ikke ut som du står midt i dette akkurat nå. PrateBoks er likevel gratis å prøve, uten lisens og uten å registrere deg. Hvis du senere møter noen som trenger en stemme, vet du hvor du finner den.',
-    knapp: 'Prøv PrateBoks',
+    tekst: 'Det høres ikke ut som du står midt i dette akkurat nå. EgenStemme er likevel gratis å prøve, uten lisens og uten å registrere deg. Hvis du senere møter noen som trenger en stemme, vet du hvor du finner den.',
+    knapp: 'Prøv EgenStemme',
   },
 
   intervju: {
@@ -85,15 +85,15 @@ export const MINITEST = {
     sporsmal: 'Kan vi ta en uforpliktende prat med deg?',
     mailTekst: 'Ja, send en e-post',
     mail: 'prateboks@ferdighet.no',
-    emne: 'Intervju om talemaskin – PrateBoks',
-    kropp: 'Hei!\n\nJeg tok minitesten på PrateBoks og kan være åpen for en uforpliktende samtale om hvordan jeg bruker dagens talemaskiner.\n\n',
-    mer: 'Uansett anbefaler vi at du tar en uforpliktende, gratis titt på PrateBoks. Det koster ingenting, og du binder deg ikke til noe.',
-    knapp: 'Prøv PrateBoks uforpliktende og gratis',
+    emne: 'Intervju om talemaskin – EgenStemme',
+    kropp: 'Hei!\n\nJeg tok minitesten på EgenStemme og kan være åpen for en uforpliktende samtale om hvordan jeg bruker dagens talemaskiner.\n\n',
+    mer: 'Uansett anbefaler vi at du tar en uforpliktende, gratis titt på EgenStemme. Det koster ingenting, og du binder deg ikke til noe.',
+    knapp: 'Prøv EgenStemme uforpliktende og gratis',
   },
 
   reco: {
     eyebrow: 'UFORPLIKTENDE OG GRATIS',
-    tittel: 'PrateBoks er gratis å prøve',
+    tittel: 'EgenStemme er gratis å prøve',
     tekst: 'Ingen lisens, ingen installasjon og ingen registrering. Du kan starte på denne iPaden med en gang.',
   },
 

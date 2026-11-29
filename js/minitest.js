@@ -34,7 +34,7 @@ const privacy = `<p class="mini-privacy"><span class="mini-lock" aria-hidden="tr
 
 /**
  * Knytt minitesten til forsiden for besøkende (før oppsettet er ferdig).
- * Skal ikke kalles fra tavla eller fra «Om PrateBoks» hos en bruker som allerede er i gang.
+ * Skal ikke kalles fra tavla eller fra «Om EgenStemme» hos en bruker som allerede er i gang.
  */
 export function attachMinitest({ landing, auto = false, onStart } = {}) {
   if (!C || !window.HTMLDialogElement || !landing) return;

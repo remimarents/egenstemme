@@ -2,8 +2,8 @@
 
 *Det burde være gratis å snakke.*
 
-PrateBoks låser ikke brukerens oppsett inne. Sikkerhetskopifilen har et åpent, dokumentert format,
-så hvem som helst kan lese den ut igjen med passordet – også uten PrateBoks.
+EgenStemme låser ikke brukerens oppsett inne. Sikkerhetskopifilen har et åpent, dokumentert format,
+så hvem som helst kan lese den ut igjen med passordet – også uten EgenStemme.
 
 ## Oppbygging (binær)
 

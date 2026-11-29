@@ -1,4 +1,4 @@
-// Adressen til PrateBoks sitt deling-API (kryptert sikkerhetskopi).
+// Adressen til EgenStemme sitt deling-API (kryptert sikkerhetskopi).
 // Når appen ligger på ferdighet.no (f.eks. ferdighet.no/pb/ med API-et i ferdighet.no/pb/api/),
 // finnes adressen automatisk. Når appen kjøres fra GitHub Pages, må adressen settes her:
 //   export const SHARE_API = 'https://ferdighet.no/pb/api/';

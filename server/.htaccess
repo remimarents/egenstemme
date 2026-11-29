@@ -1,4 +1,4 @@
-# PrateBoks deling-API (Apache). Database og konfigurasjon skal aldri kunne lastes ned.
+# EgenStemme deling-API (Apache). Database og konfigurasjon skal aldri kunne lastes ned.
 Options -Indexes
 DirectoryIndex index.php
 <FilesMatch "\.(sqlite|sqlite3|db|db-wal|db-shm|sqlite-wal|sqlite-shm)$|^config\.php$|^config\.example\.php$">

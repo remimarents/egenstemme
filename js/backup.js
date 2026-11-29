@@ -54,7 +54,7 @@ export async function exportEncrypted(pass, appVersion) {
 export async function decryptFile(file, pass) {
   const buf = new Uint8Array(await file.arrayBuffer());
   const h = enc.encode(MAGIC).length;
-  if (dec.decode(buf.slice(0, h)) !== MAGIC) throw new Error('Dette er ikke en .prateboks-fil.');
+  if (dec.decode(buf.slice(0, h)) !== MAGIC) throw new Error('Dette er ikke en sikkerhetskopi fra EgenStemme.');
   const gz = buf[h] === 1;
   const salt = buf.slice(h + 1, h + 17); const iv = buf.slice(h + 17, h + 29); const ct = buf.slice(h + 29);
   const key = await deriveKey(pass, salt);

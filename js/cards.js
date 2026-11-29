@@ -1,5 +1,5 @@
 // Egne kort (Mine kort): nytt kort med foto + navn, og «Hvem er på jobb i dag?».
-// Alt lagres lokalt (IndexedDB) og følger med i den krypterte .prateboks-filen. Ingenting sendes til noen server.
+// Alt lagres lokalt (IndexedDB) og følger med i den krypterte sikkerhetskopien. Ingenting sendes til noen server.
 import { state, saveBoard, render } from './state.js';
 import { h, openPanel, closePanel, toast } from './ui.js';
 import { downscaleSquare, symbolUrl } from './symbols.js';

@@ -58,7 +58,7 @@ function screen(...kids) {
 function showChooser(resolve) {
   const list = S.links();
   const el = screen(
-    h('h1', {}, 'PrateBoks'),
+    h('h1', {}, 'EgenStemme'),
     list.length ? h('section', {}, h('h3', {}, 'Brukere du hjelper'),
       ...list.map((l) => h('div', { class: 'share-dev' }, h('strong', {}, l.name || 'Bruker'), h('span', { class: 'muted' }, ROLE_NAME[l.role]),
         h('button', { class: 'btn primary', onclick: () => goHelper(l.spaceId) }, 'Åpne')))) : null,
@@ -70,7 +70,7 @@ function showHelperProblem(reason) {
   const msg = reason === 'revoked' ? 'Tilgangen er fjernet. Kopien på denne enheten er slettet.'
     : reason === 'missing' ? 'Denne enheten er ikke koblet til denne brukeren.'
       : 'Fikk ikke hentet brukerens oppsett. Sjekk nettet og prøv igjen.';
-  screen(h('h1', {}, 'PrateBoks'), h('p', {}, msg),
+  screen(h('h1', {}, 'EgenStemme'), h('p', {}, msg),
     h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', onclick: () => location.reload() }, 'Prøv igjen'), h('button', { class: 'btn', onclick: goHome }, 'Til start')));
 }
 
@@ -217,7 +217,7 @@ function openGive() {
       }, 1000);
       out.replaceChildren(h('div', { class: 'share-qr' }, qrEl,
         h('div', {}, h('p', {}, 'Engangskode'), h('p', { class: 'share-code', 'data-code': inv.code }, formatCode(inv.code)), h('p', { class: 'muted' }, left),
-          h('p', { class: 'muted' }, 'Scann med kameraet, eller åpne PrateBoks på PC-en, velg «Koble til som hjelper» og skriv inn koden.'))));
+          h('p', { class: 'muted' }, 'Scann med kameraet, eller åpne EgenStemme på PC-en, velg «Koble til som hjelper» og skriv inn koden.'))));
     } catch (e) { out.replaceChildren(h('p', {}, e.message)); }
     btn.disabled = false;
   };

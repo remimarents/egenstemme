@@ -1,4 +1,4 @@
-// Forside og «Om PrateBoks». Felles visning for første skjerm i veiviseren og for voksenmenyen.
+// Forside og «Om EgenStemme». Felles visning for første skjerm i veiviseren og for voksenmenyen.
 import { h, closePanel } from './ui.js';
 import { speakBest, stopAll } from './speech.js';
 import { attachMinitest } from './minitest.js';
@@ -23,10 +23,10 @@ export function landingBody() {
     h('div', { class: 'landing-intro' },
       h('p', { class: 'landing-brand' },
         h('img', { class: 'landing-mark', src: 'icons/icon-192.png', alt: '', width: '36', height: '36' }),
-        'PrateBoks'),
+        'EgenStemme'),
       h('h1', { id: 'landing-title', class: 'landing-title-speak' },
         'Dette er', h('br'), 'brukerens stemme.'),
-      h('p', { class: 'landing-lead' }, 'PrateBoks er et gratis talemaskinsystem for iPad. Det er 100 prosent brukerfokusert.'),
+      h('p', { class: 'landing-lead' }, 'EgenStemme er et gratis talemaskinsystem for iPad. Det er 100 prosent brukerfokusert.'),
       h('p', { class: 'landing-lead' }, 'Dette er ikke et verktøy for miljøterapeuter og lærere. Dette er brukerens egen kommunikasjon.'),
       h('p', { class: 'landing-slogan' }, SLOGAN),
     ),
@@ -60,7 +60,7 @@ function unlockScreen(onUnlock) {
     h('div', { class: 'landing-unlock-inner' },
       h('p', { class: 'landing-brand' },
         h('img', { class: 'landing-mark', src: 'icons/icon-192.png', alt: '', width: '36', height: '36' }),
-        'PrateBoks'),
+        'EgenStemme'),
       h('button', {
         type: 'button',
         class: 'landing-unlock-btn',
@@ -88,7 +88,7 @@ function mountLanding({ primaryLabel, onPrimary }) {
   const root = h('div', { class: 'landing', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'landing-title' },
     h('div', { class: 'landing-scroll' }, landingBody()),
     h('div', { class: 'landing-foot' },
-      h('a', { class: 'landing-rapport', href: 'rapport/prateboks-rapport.pdf', target: '_blank', rel: 'noopener' }, 'Last ned rapporten (PDF, gratis)'),
+      h('a', { class: 'landing-rapport', href: 'rapport/egenstemme-rapport.pdf', target: '_blank', rel: 'noopener' }, 'Last ned rapporten (PDF, gratis)'),
       h('button', { class: 'btn primary big landing-cta', type: 'button', onclick: done }, primaryLabel),
     ),
   );
@@ -107,7 +107,7 @@ export function showWelcome() {
   return new Promise((resolve) => {
     withSound(() => {
       const root = mountLanding({ primaryLabel: 'Kom i gang', onPrimary: resolve });
-      // Bare for besøkende på forsiden, før oppsettet er ferdig. Ikke på tavla eller i «Om PrateBoks».
+      // Bare for besøkende på forsiden, før oppsettet er ferdig. Ikke på tavla eller i «Om EgenStemme».
       attachMinitest({
         landing: root,
         auto: true,

@@ -1,5 +1,5 @@
 <?php
-// PrateBoks – kryptert sikkerhetskopi og deling (PHP 8.3 + SQLite).
+// EgenStemme – kryptert sikkerhetskopi og deling (PHP 8.3 + SQLite).
 // Serveren lagrer BARE: tilfeldig rom-id, versjonsnummer, nøkkelepoke, chiffertekst,
 // innpakkede nøkler (også chiffertekst) og hasher av engangskoder og tokens.
 // Ingen navn, ingen klartekst, ingen kontoer. Innholdet krypteres på enheten før det sendes.

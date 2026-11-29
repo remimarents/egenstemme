@@ -1,4 +1,4 @@
-# PrateBoks (pb) – v0.3 prototype
+# EgenStemme (pb) – v0.3 prototype
 
 > **Det burde være gratis å snakke.**
 
