@@ -21,13 +21,15 @@ EgenStemme er brukerens talemaskin på iPad. Planleggere (foreldre, lærere, mil
 I Min Dagsplan lager planleggeren koden, og brukerens enhet skriver den inn. Der eier serveren innholdet. I EgenStemme er oppsettet **ende-til-ende-kryptert**: nøkkelen finnes bare på brukerens iPad og enhetene den har koblet til. Derfor må iPaden lage koden, slik at nøkkelen kan pakkes inn for planleggeren uten å passere serveren. Se [DELING.md](DELING.md).
 
 ## Felles innlogging og delte ressurser med Min Dagsplan
-- **Kontoer:** én felles kontodatabase. egenstemme.no og ferdighet.no er ulike nettsteder, så cookien kan ikke deles. Hvert domene har sitt eget konto-API mot samme database (`/api/` på egenstemme.no). Kontoserveren ligger utenfor dette repoet.
+- **Hosting:** EgenStemme (egenstemme.no) og Min Dagsplan (mindagsplan.no) ligger på samme Gigahost-VPS, med hvert sitt domene.
+- **Kontoer:** fordi de ligger på samme server, kan de dele **én kontodatabase og én konto-backend** direkte: samme PHP-kode og samme SQLite-fil, servert under `/api/` på begge domenene. Ingen synk eller kopi av brukere trengs. Innloggingscookien kan ikke deles mellom to ulike domener, så planleggeren logger inn én gang per domene, men med samme brukernavn og passord. Kontoserveren ligger utenfor dette repoet.
+- **Ett domene i stedet?** Vil du ha én innlogging som gjelder begge, må appene ligge under samme domene (for eksempel `mindagsplan.no/egenstemme/`) eller bruke en innloggingsside med videresending (SSO). Det er ikke nødvendig nå.
 - **Symboler:** Dagsplan-symbolene og symbolsøket er allerede delt (`symbols/dagsplan/`, `js/symbols.js` bruker samme normalisering som Dagsplans `symbol-search.js`).
 - **Kontosider:** `/konto/admin.html` og `/konto/glemt-passord.html` brukes fra både voksenmenyen og planleggerdelen.
 
 ## Slå det på
 Planleggerdelen og flisen **Planleggere** på iPaden vises først når deling-API-et har en adresse:
-- Sett `SHARE_API` i `js/config.js` (f.eks. `'https://egenstemme.no/share-api/'`), eller legg appen på ferdighet.no, der adressen finnes automatisk.
+- Legg `server/` ut på VPS-en som `https://egenstemme.no/share-api/` og sett `SHARE_API = 'https://egenstemme.no/share-api/'` i `js/config.js`.
 - Oppsett av serveren: [DELING.md](DELING.md), avsnittet «Sette opp serveren».
 
 Før det: talebrettet oppfører seg som før, og planleggerdelen viser at kobling ikke er slått på ennå. Innloggingen virker uansett.

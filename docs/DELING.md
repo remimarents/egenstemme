@@ -38,7 +38,8 @@ Hjelpere kalles nå **planleggere** og har en egen side: `planlegger/`. Se [PLAN
 ## Sammenslåing (når flere endrer)
 Oppsettet deles opp i biter: hver side på tavla, hver innstilling og hvert bilde. Endrer bare én enhet en bit, brukes den endringen. Endrer to enheter samme bit før de har synket, beholder enheten som synker sist sin egen versjon. På brukerens iPad legges forrige oppsett alltid i **Versjoner** før endringer fra hjelpere tas inn.
 
-## Sette opp serveren på ferdighet.no (Remi)
+## Sette opp serveren på VPS-en (Remi)
+EgenStemme og Min Dagsplan ligger på samme Gigahost-VPS, med hvert sitt domene. Anbefalt adresse for deling-API-et er `https://egenstemme.no/share-api/` (samme domene som appen, så ingen CORS trengs). Stegene under bruker den gamle eksempeladressen på ferdighet.no; bytt den ut med egenstemme.no.
 API-et er én PHP-fil uten avhengigheter: `server/index.php` (PHP 8.3, PDO SQLite). Det rører ikke Dagsplan.
 
 1. Kopier mappen `server/` til webserveren som `…/pb/api/`, slik at `https://ferdighet.no/pb/api/index.php` finnes.

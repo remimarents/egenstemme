@@ -9,7 +9,7 @@ export const SHARE_API = '';
 export const SLOGAN = 'Det burde være gratis å snakke.';
 
 // Planleggere og kryptert sikkerhetskopi. Slås på av seg selv når deling-API-et har en adresse
-// (SHARE_API over, eller automatisk på ferdighet.no). Sett til false for å skjule det helt.
+// (SHARE_API over, f.eks. 'https://egenstemme.no/share-api/'). Sett til false for å skjule det helt.
 export const SHARING_ENABLED = true;
 
 export function shareApiBase() {
