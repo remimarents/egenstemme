@@ -11,14 +11,8 @@ Leser tools/voice/texts.json (fra collect.py). Skriver voice/<stemme>/<hash>.mp3
 og tools/voice/qc-<stemme>.json. Hopper over filer som finnes (kan gjenopptas).
 Kvalitetskontroll: Whisper-transkripsjon og lengde. Opptil 3 forsøk per tekst; beste forsøk beholdes.
 """
-import argparse, difflib, fcntl, os, hashlib, json, re, subprocess, sys, tempfile, time, unicodedata
+import argparse, difflib, fcntl, os, hashlib, json, math, re, subprocess, sys, tempfile, time, unicodedata
 from pathlib import Path
-
-import mlx.core as mx
-import numpy as np
-import soundfile as sf
-from mlx_audio.tts.utils import load_model
-from mlx_audio.utils import load_audio
 
 ROOT = Path(__file__).resolve().parents[2]
 p = argparse.ArgumentParser()
@@ -27,17 +21,31 @@ p.add_argument('--ref-text', required=True)
 p.add_argument('--voice', required=True)
 p.add_argument('--limit', type=int, default=0)
 p.add_argument('--tries', type=int, default=3)
-p.add_argument('--shard', default='', help='k/n: denne prosessen tar hver n-te manglende tekst (flere prosesser samtidig). Slå sammen med finalize.py.')
-p.add_argument('--allow-parallel', action='store_true', help='Tillat flere generate.py samtidig på samme maskin. Hver prosess bruker ~12 GB; to-tre stykker fylte swap og ga kernel panic på MMpro 29.11.2026.')
-p.add_argument('--mem-limit-gb', type=float, default=16, help='Grense for MLX-minne per prosess (GB).')
+p.add_argument('--shard', default='', help='k/n: denne prosessen tar hver n-te manglende tekst. Kjør delene sekvensielt eller på separate maskiner; slå sammen med finalize.py.')
+p.add_argument('--allow-parallel', action='store_true', help=argparse.SUPPRESS)
+p.add_argument('--mem-limit-gb', type=float, default=16, help='MLX-minnebudsjett i GiB, større enn 0 og høyst 16 (ikke en hard prosessgrense).')
 a = p.parse_args()
 
-_lock = open(Path(tempfile.gettempdir()) / 'egenstemme-generate.lock', 'w')
-if not a.allow_parallel:
-    try:
-        fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    except BlockingIOError:
-        sys.exit('En annen generate.py kjører allerede på denne maskinen. Bruk --allow-parallel om du virkelig vil kjøre flere.')
+if a.allow_parallel:
+    p.error('Parallelle stemmemodeller på samme maskin er deaktivert etter minneutløst kernel panic. Bruk separate maskiner eller kjør delene sekvensielt.')
+if not math.isfinite(a.mem_limit_gb) or not 0 < a.mem_limit_gb <= 16:
+    p.error('--mem-limit-gb må være større enn 0 og høyst 16.')
+
+# One inode across users, checkouts and TMPDIR values. Never unlink this file:
+# the kernel releases the lock on exit, including after a failed generation.
+_lock = os.fdopen(os.open('/tmp/egenstemme-generate.lock',
+                         os.O_CREAT | os.O_RDONLY | os.O_NOFOLLOW, 0o644), 'r')
+try:
+    fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+except BlockingIOError:
+    sys.exit('En annen generate.py kjører allerede på denne maskinen. Vent til den er ferdig, eller bruk en annen maskin.')
+
+import mlx.core as mx
+import numpy as np
+import soundfile as sf
+from mlx_audio.tts.utils import load_model
+from mlx_audio.utils import load_audio
+
 mx.set_memory_limit(int(a.mem_limit_gb * 2**30))
 mx.set_cache_limit(2 * 2**30)
 

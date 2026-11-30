@@ -54,7 +54,7 @@ Ord fra ordlisten har `symbol.src = 'auto'` med både Dagsplan- og Mulberry-valg
 ## Ordforråd v4 (utvidelse)
 - `tools/vocab/utvid.py` bygger `data/vocab-nb.json` (v4) fra `data/vocab-nb.v3.json`: nye sider og ord fra `tools/vocab/utvidelse_ord.py`, situasjonsfraser fra `tools/vocab/utvidelse_fraser.py` og ordformer fra Norsk ordbank (bokmål, Språkbanken, CC BY 4.0; lastes ned separat, se `tools/vocab/ordbank.py`). Rettinger av enkeltformer står i `FORMER_RETT` i `utvid.py`.
 - Eksisterende tavler (v3) flettes ved start (`mergeV4` i `js/vocab.js`): nye sider og mapper kommer inn, nye ord legges på ledige plasser, og ingenting brukeren har laget eller flyttet, endres. Hjem-siden er uendret. Følelser, Klær, Drikke, Transport og Fest har fått undersider; den gamle siden blir første underside.
-- Lyd: `tools/voice/collect.py` → `generate.py` (kan kjøres i flere prosesser med `--shard k/n`) → `finalize.py` (slår sammen delfiler). Ord og fraser lages før ordformene.
+- Lyd: `tools/voice/collect.py` → `generate.py` → `finalize.py` (slår sammen delfiler). `--shard k/n` kjøres sekvensielt eller på separate maskiner. Bare én generator kan kjøre per maskin, også på tvers av arbeidskopier og brukere. MLX-budsjettet er 16 GiB og cachegrensen 2 GiB; budsjettet er ikke en hard prosessgrense. Ord og fraser lages før ordformene.
 
 ## Kategoristruktur (v3)
 - **Hjem**: kolonner venstre→høyre følger Statpeds Peikeprate: spørreord | pronomen | hjelpeverb | handlingsverb | **substantiv (mapper)** | adjektiv/adverb/svar (ikke, mer, ferdig, ja, nei, hjelp) | beskrivelser (stopp, bra, dårlig, stor, liten, vondt) | tid og småord. Mapper på Hjem: Mat, Drikke, Følelser, Kropp og helse, Folk, Alle kategorier. Mine kort har egen knapp ved siden av Fraser (v4).
