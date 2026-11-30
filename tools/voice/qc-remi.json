@@ -1025,11 +1025,8 @@
  },
  "tunge": {
   "text": "tunge",
-  "heard": "Søgne.",
-  "ratio": 0.4,
-  "dur": 0.51,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "tann": {
   "text": "tann",
@@ -1145,19 +1142,13 @@
  },
  "tå": {
   "text": "tå",
-  "heard": "Så.",
-  "ratio": 0.5,
-  "dur": 0.6,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hud": {
   "text": "hud",
-  "heard": "ut.",
-  "ratio": 0.4,
-  "dur": 0.46,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hjerte": {
   "text": "hjerte",
@@ -1289,11 +1280,8 @@
  },
  "kløe": {
   "text": "kløe",
-  "heard": "Flør.",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "blør": {
   "text": "blør",
@@ -2577,11 +2565,8 @@
  },
  "prøve": {
   "text": "prøve",
-  "heard": "Tjøver?",
-  "ratio": 0.55,
-  "dur": 0.74,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "velge": {
   "text": "velge",
@@ -3601,11 +3586,8 @@
  },
  "kiwi": {
   "text": "kiwi",
-  "heard": "Hivy.",
-  "ratio": 0.25,
-  "dur": 0.79,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kirsebær": {
   "text": "kirsebær",
@@ -3817,11 +3799,8 @@
  },
  "kjeks": {
   "text": "kjeks",
-  "heard": "Sex.",
-  "ratio": 0.25,
-  "dur": 0.79,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sjokolade": {
   "text": "sjokolade",
@@ -3905,11 +3884,8 @@
  },
  "tyggegummi": {
   "text": "tyggegummi",
-  "heard": "Tiddi gømme.",
-  "ratio": 0.38,
-  "dur": 1.11,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "dessert": {
   "text": "dessert",
@@ -4097,11 +4073,8 @@
  },
  "juice": {
   "text": "juice",
-  "heard": "Jus.",
-  "ratio": 0.5,
-  "dur": 0.84,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "eplejuice": {
   "text": "eplejuice",
@@ -4233,19 +4206,13 @@
  },
  "t-skjorte": {
   "text": "t-skjorte",
-  "heard": "sjutte.",
-  "ratio": 0.43,
-  "dur": 1.07,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "skjorte": {
   "text": "skjorte",
-  "heard": "Skål.",
-  "ratio": 0.36,
-  "dur": 0.88,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kjole": {
   "text": "kjole",
@@ -4369,11 +4336,8 @@
  },
  "pyjamas": {
   "text": "pyjamas",
-  "heard": "i amass.",
-  "ratio": 0.57,
-  "dur": 0.84,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "badetøy": {
   "text": "badetøy",
@@ -5641,11 +5605,8 @@
  },
  "sfo": {
   "text": "sfo",
-  "heard": "Så.",
-  "ratio": 0.4,
-  "dur": 0.65,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "jobb": {
   "text": "jobb",
@@ -6321,11 +6282,8 @@
  },
  "ku": {
   "text": "ku",
-  "heard": "skew.",
-  "ratio": 0.33,
-  "dur": 0.7,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "gris": {
   "text": "gris",
@@ -6441,11 +6399,8 @@
  },
  "mus": {
   "text": "mus",
-  "heard": "Miss",
-  "ratio": 0.57,
-  "dur": 0.7,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hare": {
   "text": "hare",
@@ -7353,11 +7308,8 @@
  },
  "tjue": {
   "text": "tjue",
-  "heard": "Tjør.",
-  "ratio": 0.5,
-  "dur": 0.42,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "femti": {
   "text": "femti",
@@ -7865,11 +7817,8 @@
  },
  "ung": {
   "text": "ung",
-  "heard": "en.",
-  "ratio": 0.4,
-  "dur": 0.51,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "ren": {
   "text": "ren",
@@ -8473,11 +8422,8 @@
  },
  "gelé": {
   "text": "gelé",
-  "heard": "Gjellet.",
-  "ratio": 0.55,
-  "dur": 0.84,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "marsipan": {
   "text": "marsipan",
@@ -9721,11 +9667,8 @@
  },
  "niese": {
   "text": "niese",
-  "heard": "Nys.",
-  "ratio": 0.5,
-  "dur": 0.79,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "svigerinne": {
   "text": "svigerinne",
@@ -10217,19 +10160,13 @@
  },
  "grue seg": {
   "text": "grue seg",
-  "heard": "Grüße.",
-  "ratio": 0.46,
-  "dur": 0.84,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "krangle": {
   "text": "krangle",
-  "heard": "Kjeranggir.",
-  "ratio": 0.59,
-  "dur": 0.84,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "være venner": {
   "text": "være venner",
@@ -10809,11 +10746,8 @@
  },
  "hæl": {
   "text": "hæl",
-  "heard": "Hell",
-  "ratio": 0.57,
-  "dur": 0.6,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "ribbein": {
   "text": "ribbein",
@@ -10977,11 +10911,8 @@
  },
  "hårgelé": {
   "text": "hårgelé",
-  "heard": "Hård glede.",
-  "ratio": 0.59,
-  "dur": 0.98,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "fotkrem": {
   "text": "fotkrem",
@@ -11081,11 +11012,8 @@
  },
  "æsj": {
   "text": "æsj",
-  "heard": "Eish.",
-  "ratio": 0.29,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hurra": {
   "text": "hurra",
@@ -11481,11 +11409,8 @@
  },
  "bæsj": {
   "text": "bæsj",
-  "heard": "Beis.",
-  "ratio": 0.5,
-  "dur": 0.79,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "vondt i brystet": {
   "text": "vondt i brystet",
@@ -11729,11 +11654,8 @@
  },
  "hysj": {
   "text": "hysj",
-  "heard": "Sjeer.",
-  "ratio": 0.44,
-  "dur": 0.98,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hva gjør du": {
   "text": "hva gjør du",
@@ -12161,11 +12083,8 @@
  },
  "klø": {
   "text": "klø",
-  "heard": "Sittilet.",
-  "ratio": 0.18,
-  "dur": 0.98,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kile": {
   "text": "kile",
@@ -12865,11 +12784,8 @@
  },
  "noe": {
   "text": "noe",
-  "heard": "Nå.",
-  "ratio": 0.4,
-  "dur": 0.51,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "noen andre": {
   "text": "noen andre",
@@ -13233,11 +13149,8 @@
  },
  "croissant": {
   "text": "croissant",
-  "heard": "Kyrkossam.",
-  "ratio": 0.56,
-  "dur": 0.88,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "pita": {
   "text": "pita",
@@ -14873,11 +14786,8 @@
  },
  "hyssing": {
   "text": "hyssing",
-  "heard": "Du seng.",
-  "ratio": 0.43,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "plastpose": {
   "text": "plastpose",
@@ -15297,11 +15207,8 @@
  },
  "port": {
   "text": "port",
-  "heard": "Hurt.",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "plen": {
   "text": "plen",
@@ -15448,12 +15355,9 @@
   "ok": true
  },
  "nav": {
-  "text": "NAV",
-  "heard": "Nå!",
-  "ratio": 0.4,
-  "dur": 0.74,
-  "tries": 1,
-  "ok": false
+  "text": "nav",
+  "kilde": "opptak",
+  "ok": true
  },
  "kommunen": {
   "text": "kommunen",
@@ -16289,11 +16193,8 @@
  },
  "kø": {
   "text": "kø",
-  "heard": "Ja.",
-  "ratio": 0.0,
-  "dur": 0.6,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "rundkjøring": {
   "text": "rundkjøring",
@@ -17281,11 +17182,8 @@
  },
  "togtur": {
   "text": "togtur",
-  "heard": "tog kjøl.",
-  "ratio": 0.43,
-  "dur": 0.93,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "flytur": {
   "text": "flytur",
@@ -17337,11 +17235,8 @@
  },
  "sy": {
   "text": "sy",
-  "heard": "Si",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hekle": {
   "text": "hekle",
@@ -17665,11 +17560,8 @@
  },
  "kryssord": {
   "text": "kryssord",
-  "heard": "Kristur.",
-  "ratio": 0.53,
-  "dur": 0.98,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sudoku": {
   "text": "sudoku",
@@ -18737,11 +18629,8 @@
  },
  "plukke": {
   "text": "plukke",
-  "heard": "skykke.",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "klatre i trær": {
   "text": "klatre i trær",
@@ -19529,11 +19418,8 @@
  },
  "fjerde": {
   "text": "fjerde",
-  "heard": "Fjære.",
-  "ratio": 0.55,
-  "dur": 0.74,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "femte": {
   "text": "femte",
@@ -19777,11 +19663,8 @@
  },
  "dåp": {
   "text": "dåp",
-  "heard": "Dopp.",
-  "ratio": 0.57,
-  "dur": 0.7,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "begravelse": {
   "text": "begravelse",
@@ -19865,11 +19748,8 @@
  },
  "kjip": {
   "text": "kjip",
-  "heard": "Heap.",
-  "ratio": 0.25,
-  "dur": 0.65,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hyggelig": {
   "text": "hyggelig",
@@ -23009,11 +22889,8 @@
  },
  "sjåføren": {
   "text": "sjåføren",
-  "heard": "Soften.",
-  "ratio": 0.57,
-  "dur": 0.98,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sjåfører": {
   "text": "sjåfører",
@@ -23649,11 +23526,8 @@
  },
  "sykt": {
   "text": "sykt",
-  "heard": "Fygt.",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "syke": {
   "text": "syke",
@@ -23977,11 +23851,8 @@
  },
  "tunga": {
   "text": "tunga",
-  "heard": "bringing",
-  "ratio": 0.31,
-  "dur": 0.65,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "tunger": {
   "text": "tunger",
@@ -24281,11 +24152,8 @@
  },
  "kneet": {
   "text": "kneet",
-  "heard": "Nei.",
-  "ratio": 0.5,
-  "dur": 0.79,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "knær": {
   "text": "knær",
@@ -24361,11 +24229,8 @@
  },
  "huder": {
   "text": "huder",
-  "heard": "uten.",
-  "ratio": 0.44,
-  "dur": 0.51,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hudene": {
   "text": "hudene",
@@ -26225,11 +26090,8 @@
  },
  "skjøvet": {
   "text": "skjøvet",
-  "heard": "server",
-  "ratio": 0.46,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "bærer": {
   "text": "bærer",
@@ -28953,11 +28815,8 @@
  },
  "desserten": {
   "text": "desserten",
-  "heard": "Det er særken.",
-  "ratio": 0.55,
-  "dur": 1.02,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "desserter": {
   "text": "desserter",
@@ -29753,11 +29612,8 @@
  },
  "pyjamasen": {
   "text": "pyjamasen",
-  "heard": "kriermassen.",
-  "ratio": 0.5,
-  "dur": 1.02,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "pyjamaser": {
   "text": "pyjamaser",
@@ -30009,19 +29865,13 @@
  },
  "sofaen": {
   "text": "sofaen",
-  "heard": "Så far",
-  "ratio": 0.5,
-  "dur": 0.98,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sofaer": {
   "text": "sofaer",
-  "heard": "så fær.",
-  "ratio": 0.5,
-  "dur": 0.84,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sofaene": {
   "text": "sofaene",
@@ -30121,11 +29971,8 @@
  },
  "puta": {
   "text": "puta",
-  "heard": "Fyta.",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "puter": {
   "text": "puter",
@@ -30161,11 +30008,8 @@
  },
  "dynene": {
   "text": "dynene",
-  "heard": "dinne.",
-  "ratio": 0.55,
-  "dur": 0.88,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "lakenet": {
   "text": "lakenet",
@@ -31569,11 +31413,8 @@
  },
  "museet": {
   "text": "museet",
-  "heard": "Mysse.",
-  "ratio": 0.55,
-  "dur": 0.7,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "museer": {
   "text": "museer",
@@ -33897,11 +33738,8 @@
  },
  "perlet": {
   "text": "perlet",
-  "heard": "herre.",
-  "ratio": 0.55,
-  "dur": 0.7,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "strikker": {
   "text": "strikker",
@@ -34441,11 +34279,8 @@
  },
  "hunden": {
   "text": "hunden",
-  "heard": "Fy knotten.",
-  "ratio": 0.38,
-  "dur": 0.51,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "hunder": {
   "text": "hunder",
@@ -35457,11 +35292,8 @@
  },
  "flua": {
   "text": "flua",
-  "heard": "flø",
-  "ratio": 0.57,
-  "dur": 0.65,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "fluer": {
   "text": "fluer",
@@ -35601,11 +35433,8 @@
  },
  "tordenen": {
   "text": "tordenen",
-  "heard": "Totten.",
-  "ratio": 0.57,
-  "dur": 0.79,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "lynet": {
   "text": "lynet",
@@ -37841,11 +37670,8 @@
  },
  "purrer": {
   "text": "purrer",
-  "heard": "Hyre.",
-  "ratio": 0.4,
-  "dur": 0.56,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "purrene": {
   "text": "purrene",
@@ -38833,11 +38659,8 @@
  },
  "kurver": {
   "text": "kurver",
-  "heard": "Hurvall.",
-  "ratio": 0.46,
-  "dur": 0.79,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kurvene": {
   "text": "kurvene",
@@ -40737,11 +40560,8 @@
  },
  "kattungen": {
   "text": "kattungen",
-  "heard": "avtomne.",
-  "ratio": 0.5,
-  "dur": 0.79,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kattunger": {
   "text": "kattunger",
@@ -41529,19 +41349,13 @@
  },
  "furua": {
   "text": "furua",
-  "heard": "flere hva.",
-  "ratio": 0.43,
-  "dur": 0.84,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "furuer": {
   "text": "furuer",
-  "heard": "sører.",
-  "ratio": 0.55,
-  "dur": 0.79,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "furuene": {
   "text": "furuene",
@@ -41617,11 +41431,8 @@
  },
  "rognene": {
   "text": "rognene",
-  "heard": "Kromna.",
-  "ratio": 0.46,
-  "dur": 0.65,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "lyngen": {
   "text": "lyngen",
@@ -42609,11 +42420,8 @@
  },
  "konene": {
   "text": "konene",
-  "heard": "Honna.",
-  "ratio": 0.55,
-  "dur": 0.65,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "samboeren": {
   "text": "samboeren",
@@ -43809,19 +43617,13 @@
  },
  "cowboyer": {
   "text": "cowboyer",
-  "heard": "Hål boyer.",
-  "ratio": 0.59,
-  "dur": 0.93,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "cowboyene": {
   "text": "cowboyene",
-  "heard": "Hålbojene.",
-  "ratio": 0.56,
-  "dur": 1.11,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "indianeren": {
   "text": "indianeren",
@@ -45089,19 +44891,13 @@
  },
  "neglene": {
   "text": "neglene",
-  "heard": "Næg løn.",
-  "ratio": 0.57,
-  "dur": 0.84,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "ribbeinet": {
   "text": "ribbeinet",
-  "heard": "i bdynne.",
-  "ratio": 0.47,
-  "dur": 0.84,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "ribbeinene": {
   "text": "ribbeinene",
@@ -48897,11 +48693,8 @@
  },
  "loffen": {
   "text": "loffen",
-  "heard": "Låten.",
-  "ratio": 0.55,
-  "dur": 0.84,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "loffer": {
   "text": "loffer",
@@ -49273,11 +49066,8 @@
  },
  "verge": {
   "text": "verge",
-  "heard": "Varig er.",
-  "ratio": 0.46,
-  "dur": 0.79,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "nakke": {
   "text": "nakke",
@@ -49729,11 +49519,8 @@
  },
  "oppgave": {
   "text": "oppgave",
-  "heard": "Kupkaave.",
-  "ratio": 0.53,
-  "dur": 0.79,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "vakt": {
   "text": "vakt",
@@ -49841,11 +49628,8 @@
  },
  "korps": {
   "text": "korps",
-  "heard": "Hvor...",
-  "ratio": 0.44,
-  "dur": 0.56,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sang": {
   "text": "sang",
@@ -50017,11 +49801,8 @@
  },
  "kattunge": {
   "text": "kattunge",
-  "heard": "Tot dinge.",
-  "ratio": 0.59,
-  "dur": 0.84,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "gullfisk": {
   "text": "gullfisk",
@@ -50121,11 +49902,8 @@
  },
  "maurtue": {
   "text": "maurtue",
-  "heard": "måtre",
-  "ratio": 0.5,
-  "dur": 0.88,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "meitemark": {
   "text": "meitemark",
@@ -50153,11 +49931,8 @@
  },
  "skyet": {
   "text": "skyet",
-  "heard": "Skia.",
-  "ratio": 0.44,
-  "dur": 0.56,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sol og varme": {
   "text": "sol og varme",
@@ -51873,11 +51648,8 @@
  },
  "kjipere": {
   "text": "kjipere",
-  "heard": "Hittere!",
-  "ratio": 0.57,
-  "dur": 0.79,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kjipe": {
   "text": "kjipe",
@@ -52289,11 +52061,8 @@
  },
  "julaftenen": {
   "text": "julaftenen",
-  "heard": "Yul avt nun.",
-  "ratio": 0.57,
-  "dur": 0.88,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "adventene": {
   "text": "adventene",
@@ -53193,11 +52962,8 @@
  },
  "turstiene": {
   "text": "turstiene",
-  "heard": "Tusk gjerne.",
-  "ratio": 0.5,
-  "dur": 0.98,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "turstier": {
   "text": "turstier",
@@ -53313,11 +53079,8 @@
  },
  "funnet skygge": {
   "text": "funnet skygge",
-  "heard": "Sømmer sikker.",
-  "ratio": 0.38,
-  "dur": 1.07,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "fant skygge": {
   "text": "fant skygge",
@@ -53569,11 +53332,8 @@
  },
  "rodd": {
   "text": "rodd",
-  "heard": "Råd.",
-  "ratio": 0.57,
-  "dur": 0.79,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "rodde": {
   "text": "rodde",
@@ -53985,11 +53745,8 @@
  },
  "fjorder": {
   "text": "fjorder",
-  "heard": "Fyodor?",
-  "ratio": 0.46,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "fjorden": {
   "text": "fjorden",
@@ -54545,11 +54302,8 @@
  },
  "koalaene": {
   "text": "koalaene",
-  "heard": "Hållene.",
-  "ratio": 0.53,
-  "dur": 0.84,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "koalaer": {
   "text": "koalaer",
@@ -56209,11 +55963,8 @@
  },
  "kryssordet": {
   "text": "kryssordet",
-  "heard": "Sier suret.",
-  "ratio": 0.5,
-  "dur": 0.88,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "rebusene": {
   "text": "rebusene",
@@ -56265,11 +56016,8 @@
  },
  "quizene": {
   "text": "quizene",
-  "heard": "Hvisen.",
-  "ratio": 0.46,
-  "dur": 0.84,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "quizer": {
   "text": "quizer",
@@ -57401,11 +57149,8 @@
  },
  "kursene": {
   "text": "kursene",
-  "heard": "Søsne.",
-  "ratio": 0.5,
-  "dur": 0.74,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "kurser": {
   "text": "kurser",
@@ -57417,11 +57162,8 @@
  },
  "kursen": {
   "text": "kursen",
-  "heard": "Horsi.",
-  "ratio": 0.36,
-  "dur": 0.79,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "fritida": {
   "text": "fritida",
@@ -59385,11 +59127,8 @@
  },
  "køer": {
   "text": "køer",
-  "heard": "Kjær.",
-  "ratio": 0.5,
-  "dur": 0.7,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "køen": {
   "text": "køen",
@@ -63553,11 +63292,8 @@
  },
  "ølen": {
   "text": "ølen",
-  "heard": "ørn",
-  "ratio": 0.57,
-  "dur": 0.65,
-  "tries": 3,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "alkoholen": {
   "text": "alkoholen",
@@ -64649,11 +64385,8 @@
  },
  "paier": {
   "text": "paier",
-  "heard": "Hayır.",
-  "ratio": 0.4,
-  "dur": 0.7,
-  "tries": 2,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "paien": {
   "text": "paien",
@@ -64721,11 +64454,8 @@
  },
  "sushier": {
   "text": "sushier",
-  "heard": "så skjer.",
-  "ratio": 0.53,
-  "dur": 0.98,
-  "tries": 1,
-  "ok": false
+  "kilde": "opptak",
+  "ok": true
  },
  "sushien": {
   "text": "sushien",
