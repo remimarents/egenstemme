@@ -110,6 +110,9 @@ function attachCorner() {
 function renderAll() {
   setSpeechProfile(state.profile);
   document.body.dataset.mode = state.mode;
+  const app = $('#app');
+  app.dataset.theme = state.profile.theme || 'lys';
+  app.dataset.spacing = state.profile.spacing || 'normal';
   renderNav();
   renderStrip();
   if (state.mode === 'edit') renderEditor();
