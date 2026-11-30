@@ -11,7 +11,7 @@ Leser tools/voice/texts.json (fra collect.py). Skriver voice/<stemme>/<hash>.mp3
 og tools/voice/qc-<stemme>.json. Hopper over filer som finnes (kan gjenopptas).
 Kvalitetskontroll: Whisper-transkripsjon og lengde. Opptil 3 forsøk per tekst; beste forsøk beholdes.
 """
-import argparse, difflib, hashlib, json, re, subprocess, sys, tempfile, time, unicodedata
+import argparse, difflib, fcntl, os, hashlib, json, re, subprocess, sys, tempfile, time, unicodedata
 from pathlib import Path
 
 import mlx.core as mx
@@ -28,7 +28,18 @@ p.add_argument('--voice', required=True)
 p.add_argument('--limit', type=int, default=0)
 p.add_argument('--tries', type=int, default=3)
 p.add_argument('--shard', default='', help='k/n: denne prosessen tar hver n-te manglende tekst (flere prosesser samtidig). Slå sammen med finalize.py.')
+p.add_argument('--allow-parallel', action='store_true', help='Tillat flere generate.py samtidig på samme maskin. Hver prosess bruker ~12 GB; to-tre stykker fylte swap og ga kernel panic på MMpro 29.11.2026.')
+p.add_argument('--mem-limit-gb', type=float, default=16, help='Grense for MLX-minne per prosess (GB).')
 a = p.parse_args()
+
+_lock = open(Path(tempfile.gettempdir()) / 'egenstemme-generate.lock', 'w')
+if not a.allow_parallel:
+    try:
+        fcntl.flock(_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        sys.exit('En annen generate.py kjører allerede på denne maskinen. Bruk --allow-parallel om du virkelig vil kjøre flere.')
+mx.set_memory_limit(int(a.mem_limit_gb * 2**30))
+mx.set_cache_limit(2 * 2**30)
 
 out_dir = ROOT / 'voice' / a.voice
 out_dir.mkdir(parents=True, exist_ok=True)
@@ -109,6 +120,7 @@ for i, item in enumerate(texts):
     index[key] = name
     qc[key] = {'text': text, 'heard': heard, 'ratio': round(ratio, 2), 'dur': round(dur, 2), 'tries': attempt + 1, 'ok': bool(plausible and ratio >= 0.6)}
     done += 1
+    mx.clear_cache()
     if done % 10 == 0 or i == len(texts) - 1:
         index_path.write_text(json.dumps(index, ensure_ascii=False, sort_keys=True), encoding='utf-8')
         qc_path.write_text(json.dumps(qc, ensure_ascii=False, indent=1), encoding='utf-8')
