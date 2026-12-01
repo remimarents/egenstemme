@@ -1,7 +1,6 @@
 // Forside og «Om EgenStemme». Felles visning for første skjerm i veiviseren og for voksenmenyen.
 import { h, closePanel } from './ui.js';
 import { speakBest, stopAll } from './speech.js';
-import { attachMinitest } from './minitest.js';
 import { markEl, sloganEl, startSloganRotation } from './brand.js';
 
 export const HEADLINE = 'Dette er brukerens stemme.';
@@ -139,7 +138,6 @@ function mountLanding({ primaryLabel, onPrimary }) {
     h('div', { class: 'landing-scroll' }, landingBody()),
     h('div', { class: 'landing-foot' },
       h('button', { class: 'btn primary big landing-cta', type: 'button', onclick: done }, primaryLabel),
-      h('a', { class: 'landing-demo-link', href: 'demo/' }, 'Prøv demoen uten å logge inn'),
     ),
   );
   document.body.append(root);
@@ -156,13 +154,8 @@ function withSound(show) {
 export function showWelcome() {
   return new Promise((resolve) => {
     withSound(() => {
-      const root = mountLanding({ primaryLabel: 'Kom i gang', onPrimary: resolve });
-      // Bare for besøkende på forsiden, før oppsettet er ferdig. Ikke på tavla eller i «Om EgenStemme».
-      attachMinitest({
-        landing: root,
-        auto: true,
-        onStart: () => root.querySelector('.landing-cta')?.click(),
-      });
+      // Hovedknappen viser demoen. Demoen har ingen oppsett og ingen deling.
+      mountLanding({ primaryLabel: 'Prøv demoen', onPrimary: () => { location.href = 'demo/'; } });
     });
   });
 }
