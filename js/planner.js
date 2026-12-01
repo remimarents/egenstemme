@@ -69,11 +69,27 @@ function showChangePassword(me) {
       btn, msg));
 }
 
+const ACCESS_OPTIONS = [['egenstemme', 'EgenStemme'], ['mindagsplan', 'Min Dagsplan'], ['both', 'Begge']];
+// Valg for hvilke systemer kontoen har tilgang til. onPick(v) kalles når valget endres.
+function accessSeg(current, onPick) {
+  const seg = h('div', { class: 'seg small' });
+  let value = current || 'both';
+  const paint = () => seg.replaceChildren(...ACCESS_OPTIONS.map(([v, label]) => h('button', { class: `seg-btn${value === v ? ' on' : ''}`, type: 'button', onclick: async () => {
+    if (value === v) return;
+    const ok = await onPick(v);
+    if (ok) { value = v; paint(); }
+  } }, label)));
+  paint();
+  return seg;
+}
+
 // Administrasjon av planleggerkontoer. Vises bare for administratoren (remimarents).
 function adminSection() {
   const box = h('div', {});
   const newName = h('input', { class: 'input', placeholder: 'Navn', maxlength: '80', 'aria-label': 'Navn på ny planlegger' });
   const newMail = h('input', { class: 'input', type: 'email', placeholder: 'E-post (brukernavn)', autocomplete: 'off', 'aria-label': 'E-post til ny planlegger' });
+  let newAccess = 'egenstemme';
+  const newAccessSeg = accessSeg(newAccess, async (v) => { newAccess = v; return true; });
   const createMsg = h('p', { class: 'muted', role: 'status' });
   const paint = async () => {
     let users = [];
@@ -82,6 +98,10 @@ function adminSection() {
     const rows = users.length ? users.map((u) => {
       const row = h('div', { class: 'pl-user' },
         h('span', { class: 'name' }, u.name || u.username, h('br'), h('span', { class: 'role' }, u.email || u.username)),
+        accessSeg(u.access, async (v) => {
+          try { await api('admin/users/access', { id: u.id, access: v }); toast('Tilgang oppdatert.'); u.access = v; return true; }
+          catch (err) { toast(err.message); return false; }
+        }),
         h('button', { class: 'btn', onclick: () => editRow(u) }, 'Endre'),
         h('button', { class: 'btn', onclick: async () => {
           try { await api('admin/planners/invite', { id: u.id }); toast('Ny invitasjon er sendt i kø.'); }
@@ -115,7 +135,7 @@ function adminSection() {
     if (!newMail.value.trim()) { createMsg.textContent = 'Skriv e-postadressen først.'; return; }
     create.disabled = true; createMsg.textContent = 'Oppretter …';
     try {
-      await api('admin/planners', { email: newMail.value.trim(), name: newName.value.trim() });
+      await api('admin/planners', { email: newMail.value.trim(), name: newName.value.trim(), access: newAccess });
       newName.value = ''; newMail.value = ''; createMsg.textContent = 'Opprettet. Invitasjonen med engangspassord er sendt i kø.';
       paint();
     } catch (err) { createMsg.textContent = err.message; }
@@ -125,7 +145,7 @@ function adminSection() {
   return h('section', { class: 'pl-card' },
     h('h2', {}, 'Planleggere (administrasjon)'),
     h('p', { class: 'muted' }, 'Brukernavnet er e-postadressen. Startpassordet sendes i invitasjonen, og du kan aldri se det. Planleggeren må velge eget passord første gang.'),
-    h('div', { class: 'pl-add' }, h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn'), newName), h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'E-post'), newMail), create, createMsg),
+    h('div', { class: 'pl-add' }, h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn'), newName), h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'E-post'), newMail), h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Tilgang til'), newAccessSeg), create, createMsg),
     box);
 }
 
