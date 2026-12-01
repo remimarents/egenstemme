@@ -24,6 +24,9 @@ body.planner { background: var(--pl-bg); color: var(--pl-ink); font-family: -app
 
 .pl-body { display: flex; flex-direction: column; gap: 20px; padding: 0 16px; }
 #planner > .pl-card { margin: 0 16px; }
+#planner > .pl-top { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); border-radius: 0 0 28px 28px; padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
+#planner { max-width: 820px; }
+#planner > .pl-top > * { width: 100%; max-width: 820px; margin-left: auto; margin-right: auto; box-sizing: border-box; }
 
 /* Kort */
 .pl-card { background: var(--pl-surface); border-radius: 18px; padding: 20px; box-shadow: var(--pl-shadow); display: flex; flex-direction: column; gap: 14px; border: 1px solid var(--pl-line); }
