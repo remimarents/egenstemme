@@ -100,13 +100,20 @@ function activateCell(el) {
 // Hold fingeren 2 sekunder øverst til venstre for å skrive inn en ny kode fra planleggeren.
 // Brukes når planleggeren kobler seg til på nytt. Ingen PIN-kode.
 function attachRelinkCorner() {
-  const el = h('div', { id: 'relink-corner', 'aria-hidden': 'true' });
-  Object.assign(el.style, { position: 'fixed', left: '0', top: '0', width: '90px', height: '90px', zIndex: '5', touchAction: 'none' });
+  // Synlig knapp øverst til venstre. Holdes inne i 1,5 sekund for å unngå trykk ved et uhell.
+  const el = h('button', { id: 'relink-corner', type: 'button', 'aria-label': 'Koble til planlegger (hold inne)', title: 'Hold inne for å koble til planlegger' }, '🔑 Planlegger');
+  Object.assign(el.style, {
+    position: 'fixed', left: 'max(10px, env(safe-area-inset-left))', top: 'max(10px, env(safe-area-inset-top))', zIndex: '60',
+    padding: '10px 14px', minHeight: '44px', borderRadius: '14px', border: '0', background: '#16324f', color: '#fff',
+    font: '600 15px -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif', boxShadow: '0 4px 14px rgba(0,0,0,.25)',
+    touchAction: 'none', userSelect: 'none', WebkitTouchCallout: 'none',
+  });
   let timer = null;
-  const cancel = () => { clearTimeout(timer); timer = null; };
+  const cancel = () => { clearTimeout(timer); timer = null; el.style.opacity = ''; };
   el.addEventListener('pointerdown', () => {
     cancel();
-    timer = setTimeout(async () => { timer = null; await tryAcceptCode(await askCode()); }, 2000);
+    el.style.opacity = '.6';
+    timer = setTimeout(async () => { timer = null; el.style.opacity = ''; await tryAcceptCode(await askCode()); }, 1500);
   });
   el.addEventListener('pointerup', cancel);
   el.addEventListener('pointerleave', cancel);

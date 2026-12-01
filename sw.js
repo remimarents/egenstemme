@@ -1,6 +1,6 @@
 // EgenStemme service worker: appskall + symbolfiler i cache (virker uten nett). Ingen tm-data passerer her.
 importScripts('precache-symbols.js'); // self.PB_SYMBOLS: Dagsplan-symboler + Mulberry-symboler i ordlisten
-const VERSION = 'es-v1.1.6';
+const VERSION = 'es-v1.1.7';
 const SHELL = `${VERSION}-shell`;
 const SYMBOLS = 'pb-symbols-v1';
 const ASSETS = [
