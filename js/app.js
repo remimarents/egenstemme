@@ -1,7 +1,7 @@
 // EgenStemme v1 – hovedmodul (tm-modus)
 import { requestPersistence } from './store.js';
 import { loadVocab, defaultBoard, upgradeBoard, refreshAutoSymbols, BOARD_VERSION, DUTY_ID } from './vocab.js';
-import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION, snapshot, defaultProfile } from './state.js';
+import { state, loadState, saveBoard, saveProfile, currentPage, onRender, render, APP_VERSION, snapshot, defaultProfile } from './state.js';
 import { renderGrid } from './board-view.js';
 import { attachTouchGuard } from './touch-guard.js';
 import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './speech.js';
@@ -126,6 +126,12 @@ async function boot() {
   await loadVocab();
   await loadState();
   if (DEMO) { if (!state.profile?.setupDone) state.profile = { ...defaultProfile(), ...(state.profile || {}), setupDone: true }; }
+  else if (!state.profile?.setupDone && share.fraKodeLenke) {
+    // Ny enhet som kobles til via QR-kode: ingen veiviser, ingen valg. Standardoppsettet lages, og tavla vises med én gang.
+    // Stemme, nivå, navn og alt annet settes av planleggeren.
+    state.profile = { ...defaultProfile(), setupDone: true };
+    await saveProfile();
+  }
   else if (!state.profile?.setupDone) await runSetupWizard();
   if (!state.board) {
     state.board = defaultBoard(state.profile.level);

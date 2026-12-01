@@ -41,7 +41,7 @@ export async function shareBoot() {
     if (S.links().length) return new Promise((resolve) => showChooser(resolve));
     document.body.append(h('a', { class: 'btn', id: 'share-join-fab', href: plannerUrl() }, 'Er du planlegger? Logg inn her'));
   }
-  return {};
+  return { fraKodeLenke: !!kode };
 }
 
 // Kjører appen fra Hjem-skjermen (lagt til som app), eller i vanlig Safari?
