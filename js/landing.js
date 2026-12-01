@@ -151,11 +151,22 @@ function withSound(show) {
   else unlockScreen(show);
 }
 
+/** Overlay som forklarer at demoen ikke kan endres. Lukkes med «Skjønner». */
+export function showDemoNotice() {
+  const overlay = h('div', { class: 'demo-overlay', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'demo-title' },
+    h('div', { class: 'demo-card' },
+      h('h2', { id: 'demo-title' }, 'Dette er en demo'),
+      h('p', {}, 'Tavlen kan ikke endres i demoen, og stemmene kan ikke endres her.'),
+      h('button', { class: 'btn primary big', type: 'button', onclick: () => overlay.remove() }, 'Skjønner')));
+  document.body.append(overlay);
+  overlay.querySelector('button')?.focus();
+}
+
 /** Første skjerm i oppsettveiviseren. Resolves når brukeren trykker «Kom i gang». */
 export function showWelcome() {
   return new Promise((resolve) => {
     withSound(() => {
-      const root = mountLanding({ primaryLabel: 'Prøv talebrettet', onPrimary: resolve });
+      const root = mountLanding({ primaryLabel: 'Prøv talebrettet', onPrimary: () => { showDemoNotice(); resolve(); } });
       // Bare for besøkende på forsiden, før oppsettet er ferdig. Ikke på tavla eller i «Om EgenStemme».
       attachMinitest({
         landing: root,

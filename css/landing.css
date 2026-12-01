@@ -158,3 +158,9 @@
 .lp-promo-img { width: 100%; height: auto; border-radius: 16px; display: block; }
 .lp-promo h2 { margin: 6px 0 10px; }
 @media (min-width: 720px) { .lp-promo { grid-template-columns: 1fr 1fr; } }
+
+/* Demo-overlay */
+.demo-overlay { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(10, 20, 30, .55); }
+.demo-card { background: #fff; color: #14202e; border-radius: 16px; padding: 24px; max-width: 420px; width: 100%; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,.3); }
+.demo-card h2 { margin: 0 0 10px; font-size: 22px; color: #16324f; }
+.demo-card p { margin: 0 0 18px; font-size: 16px; line-height: 1.5; }
