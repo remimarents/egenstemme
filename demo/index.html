@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#16324f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="EgenStemme">
+  <meta name="format-detection" content="telephone=no">
+  <title>EgenStemme – Det burde være gratis å snakke.</title>
+  <meta name="description" content="EgenStemme er et gratis norsk talemaskinsystem for iPad. Det burde være gratis å snakke.">
+  <meta property="og:title" content="EgenStemme – Det burde være gratis å snakke.">
+  <meta property="og:description" content="Gratis, norsk og laget for brukerens egen stemme. Uten kurs, installasjon eller månedlig lisens.">
+  <script>
+    // GitHub Pages: /egenstemme uten skråstrek gjør relative stier feil
+    if (!location.pathname.endsWith('/') && !/\.[a-z0-9]+$/i.test(location.pathname)) {
+      location.replace(location.pathname + '/' + location.search + location.hash);
+    }
+  </script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/minitest.css">
+</head>
+<body data-mode="tm">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-del" viewBox="0 0 24 24"><path d="M9 5h11a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H9l-6-7z"/><path d="m12 9 6 6m0-6-6 6"/></symbol>
+      <symbol id="i-clear" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-forms" viewBox="0 0 24 24"><path d="M4 8h14l-4-4M20 16H6l4 4"/></symbol>
+      <symbol id="i-speak" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5-5-8 8"/></symbol>
+      <symbol id="i-phrases" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    </defs>
+  </svg>
+  <div id="app">
+    <header id="strip-bar">
+      <div class="strip-left">
+        <button id="btn-del" class="sbtn" type="button" aria-label="Slett siste"><svg class="ico" aria-hidden="true"><use href="#i-del"/></svg><span class="lbl">Slett siste</span></button>
+        <button id="btn-clear" class="sbtn" type="button" aria-label="Tøm"><svg class="ico" aria-hidden="true"><use href="#i-clear"/></svg><span class="lbl">Tøm</span></button>
+        <button id="btn-forms" class="sbtn" type="button" aria-label="Ordform" disabled><svg class="ico" aria-hidden="true"><use href="#i-forms"/></svg><span class="lbl">Ordform</span></button>
+      </div>
+      <div id="strip" role="log" aria-live="polite" aria-label="Meldingsstripe"></div>
+      <button id="btn-speak" class="sbtn speak" type="button" aria-label="Tal"><svg class="ico" aria-hidden="true"><use href="#i-speak"/></svg><span class="lbl">Tal</span></button>
+    </header>
+    <nav id="nav-bar">
+      <button id="btn-home" class="nbtn" type="button"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span class="lbl">Hjem</span></button>
+      <button id="btn-back" class="nbtn" type="button"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg><span class="lbl">Tilbake</span></button>
+      <h1 id="page-title">Hjem</h1>
+      <button id="btn-cards" class="nbtn cards" type="button"><svg class="ico" aria-hidden="true"><use href="#i-cards"/></svg><span class="lbl">Mine kort</span></button>
+      <button id="btn-phrases" class="nbtn phrases" type="button"><svg class="ico" aria-hidden="true"><use href="#i-phrases"/></svg><span class="lbl">Fraser</span></button>
+    </nav>
+    <div id="edit-bar"></div>
+    <div id="workspace">
+      <main id="grid" aria-label="Ordtavle"></main>
+      <aside id="edit-panel" aria-label="Rediger knapp"></aside>
+    </div>
+  </div>
+  <script src="precache-symbols.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -164,3 +164,4 @@
 .demo-card { background: #fff; color: #14202e; border-radius: 16px; padding: 24px; max-width: 420px; width: 100%; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,.3); }
 .demo-card h2 { margin: 0 0 10px; font-size: 22px; color: #16324f; }
 .demo-card p { margin: 0 0 18px; font-size: 16px; line-height: 1.5; }
+.landing-demo-link { display: block; text-align: center; margin-top: 12px; color: inherit; opacity: .85; font-size: 15px; }

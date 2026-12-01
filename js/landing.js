@@ -139,6 +139,7 @@ function mountLanding({ primaryLabel, onPrimary }) {
     h('div', { class: 'landing-scroll' }, landingBody()),
     h('div', { class: 'landing-foot' },
       h('button', { class: 'btn primary big landing-cta', type: 'button', onclick: done }, primaryLabel),
+      h('a', { class: 'landing-demo-link', href: 'demo/' }, 'Prøv demoen uten å logge inn'),
     ),
   );
   document.body.append(root);
@@ -151,22 +152,11 @@ function withSound(show) {
   else unlockScreen(show);
 }
 
-/** Overlay som forklarer at demoen ikke kan endres. Lukkes med «Skjønner». */
-export function showDemoNotice() {
-  const overlay = h('div', { class: 'demo-overlay', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'demo-title' },
-    h('div', { class: 'demo-card' },
-      h('h2', { id: 'demo-title' }, 'Dette er en demo'),
-      h('p', {}, 'Tavlen kan ikke endres i demoen, og stemmene kan ikke endres her.'),
-      h('button', { class: 'btn primary big', type: 'button', onclick: () => overlay.remove() }, 'Skjønner')));
-  document.body.append(overlay);
-  overlay.querySelector('button')?.focus();
-}
-
 /** Første skjerm i oppsettveiviseren. Resolves når brukeren trykker «Kom i gang». */
 export function showWelcome() {
   return new Promise((resolve) => {
     withSound(() => {
-      const root = mountLanding({ primaryLabel: 'Prøv talebrettet', onPrimary: () => { showDemoNotice(); resolve(); } });
+      const root = mountLanding({ primaryLabel: 'Kom i gang', onPrimary: resolve });
       // Bare for besøkende på forsiden, før oppsettet er ferdig. Ikke på tavla eller i «Om EgenStemme».
       attachMinitest({
         landing: root,

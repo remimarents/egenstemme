@@ -13,6 +13,8 @@ import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap } from './editor.js';
 import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
 import { formsFor, openForms } from './forms.js';
+import { isDemo, showDemoIntro, attachDemoGuard } from './demo.js';
+const DEMO = isDemo();
 
 const $ = (s) => document.querySelector(s);
 const gridEl = () => $('#grid');
@@ -116,12 +118,15 @@ async function boot() {
   document.addEventListener('gesturestart', (e) => e.preventDefault());
   document.addEventListener('dblclick', (e) => e.preventDefault());
 
-  const share = await shareBoot(); // QR-tilkobling / hjelper-modus
+  // Demoen bruker egen lagring og hopper over oppsett og deling
+  if (DEMO) { const { setDbName } = await import('./store.js'); setDbName('egenstemme-demo'); }
+  const share = DEMO ? {} : await shareBoot(); // QR-tilkobling / hjelper-modus
   if (share.stop) return;
 
   await loadVocab();
   await loadState();
-  if (!state.profile?.setupDone) await runSetupWizard();
+  if (DEMO) { if (!state.profile?.setupDone) state.profile = { ...(state.profile || {}), setupDone: true }; }
+  else if (!state.profile?.setupDone) await runSetupWizard();
   if (!state.board) {
     state.board = defaultBoard(state.profile.level);
     await saveBoard();
@@ -150,9 +155,10 @@ async function boot() {
     onActivate: activateCell,
   });
   render();
-  startShare();
+  if (DEMO) { showDemoIntro(); attachDemoGuard($('#grid')); }
+  else startShare();
 
-  backupReminder();
+  if (!DEMO) backupReminder();
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register(new URL('../sw.js', import.meta.url), { scope: new URL('../', import.meta.url).href }).catch(() => {});
