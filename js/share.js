@@ -6,6 +6,7 @@ import { get } from './store.js';
 import { state } from './state.js';
 import * as S from './sync.js';
 import { sharingAvailable, plannerUrl } from './config.js';
+import { normalizeCode } from './share-crypto.js';
 
 const css = h('link', { rel: 'stylesheet', href: new URL('../css/share.css', import.meta.url).href });
 document.head.append(css);
@@ -17,6 +18,30 @@ export const EXPLAIN = 'Kryptert sikkerhetskopi står på med vilje. Oppsettet k
 
 // Kode fra QR-koden (egenstemme.no/#kode=…). Leses når appen starter og godtas når iPaden er klar.
 let pendingKode = null;
+export function setPendingKode(code) { pendingKode = code; }
+
+// Ny enhet som ikke åpnes fra QR-lenken: brukeren skriver inn koden fra planleggeren.
+// Ingen veiviser og ingen valg. Navigasjonslinjen i Safari er ikke med, så det er bare én skjerm å skrive i.
+export function askCode() {
+  return new Promise((resolve) => {
+    const input = h('input', { class: 'input big', placeholder: 'XXXX-XXXX-XXXX-XXXX-XXXX', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: '30', 'aria-label': 'Koden fra planleggeren' });
+    const msg = h('p', { class: 'muted', role: 'status' });
+    const wrap = h('div', { class: 'wizard' }, h('div', { class: 'wiz-card' },
+      h('h2', {}, 'Koble til planleggeren'),
+      h('p', {}, 'Skriv inn koden som planleggeren viser deg.'),
+      input,
+      h('div', { class: 'row end' }, h('button', { class: 'btn primary big', onclick: () => go() }, 'Koble til')),
+      msg));
+    const go = () => {
+      const code = normalizeCode(input.value);
+      if (!code) { msg.textContent = 'Koden har 20 tegn. Sjekk at du har skrevet den riktig.'; return; }
+      wrap.remove(); resolve(code);
+    };
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
+    document.body.append(wrap);
+    setTimeout(() => input.focus(), 50);
+  });
+}
 
 // ---------------- Oppstart ----------------
 // Returnerer { stop: true } når en egen skjerm (koble til / velg bruker) tar over.

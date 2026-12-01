@@ -11,7 +11,7 @@ import { h, toast } from './ui.js';
 import { openAdultMenu, openSettings, runSetupWizard, backupReminder } from './adult.js';
 import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap, attachEditDrag } from './editor.js';
-import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
+import { shareBoot, startShare, askCode, setPendingKode } from './share.js'; // deling + kryptert sikkerhetskopi
 import { formsFor, openForms } from './forms.js';
 import { isDemo, showDemoIntro, attachDemoGuard } from './demo.js';
 const DEMO = isDemo();
@@ -126,13 +126,13 @@ async function boot() {
   await loadVocab();
   await loadState();
   if (DEMO) { if (!state.profile?.setupDone) state.profile = { ...defaultProfile(), ...(state.profile || {}), setupDone: true }; }
-  else if (!state.profile?.setupDone && share.fraKodeLenke) {
-    // Ny enhet som kobles til via QR-kode: ingen veiviser, ingen valg. Standardoppsettet lages, og tavla vises med én gang.
-    // Stemme, nivå, navn og alt annet settes av planleggeren.
+  else if (!state.profile?.setupDone) {
+    // Ny enhet: koden kommer fra QR-lenken, eller brukeren skriver den inn. Ingen veiviser og ingen valg:
+    // standardoppsettet lages, og tavla vises. Stemme, nivå og alt annet settes av planleggeren.
+    if (!share.fraKodeLenke) setPendingKode(await askCode());
     state.profile = { ...defaultProfile(), setupDone: true };
     await saveProfile();
   }
-  else if (!state.profile?.setupDone) await runSetupWizard();
   if (!state.board) {
     state.board = defaultBoard(state.profile.level);
     await saveBoard();
