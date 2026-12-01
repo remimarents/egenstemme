@@ -86,7 +86,12 @@ async function addCard(page, idx) {
     await put('media', id, { kind: 'photo', blob: r.blob, createdAt: new Date().toISOString() });
     symbol = { src: 'photo', ref: id };
   }
-  page.cells[target] = { id: uid('c'), label: r.name, cls: CARD_DEFAULT_CLS[page.id] || 'noun', symbol, action: { type: 'word' }, hidden: false, userCard: true, ...(page.id === 'mk-personale' ? { person: true } : {}) };
+  // Hent siden på nytt: synk eller angre/gjør om kan ha byttet ut state.board mens dialogen var åpen.
+  // Ellers blir kortet skrevet til en gammel kopi, som ikke lagres.
+  const pg = state.board.pages[page.id] || page;
+  if (target == null || pg.cells[target]) target = pg.cells.findIndex((c) => !c);
+  if (target < 0) { toast('Siden er full. Slett et kort først.'); return; }
+  pg.cells[target] = { id: uid('c'), label: r.name, cls: CARD_DEFAULT_CLS[pg.id] || 'noun', symbol, action: { type: 'word' }, hidden: false, userCard: true, ...(pg.id === 'mk-personale' ? { person: true } : {}) };
   ed.selected = target;
   await saveBoard();
   render();
