@@ -1,7 +1,7 @@
 // EgenStemme v1 – hovedmodul (tm-modus)
 import { requestPersistence } from './store.js';
 import { loadVocab, defaultBoard, upgradeBoard, refreshAutoSymbols, BOARD_VERSION, DUTY_ID } from './vocab.js';
-import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION, snapshot } from './state.js';
+import { state, loadState, saveBoard, currentPage, onRender, render, APP_VERSION, snapshot, defaultProfile } from './state.js';
 import { renderGrid } from './board-view.js';
 import { attachTouchGuard } from './touch-guard.js';
 import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './speech.js';
@@ -125,7 +125,7 @@ async function boot() {
 
   await loadVocab();
   await loadState();
-  if (DEMO) { if (!state.profile?.setupDone) state.profile = { ...(state.profile || {}), setupDone: true }; }
+  if (DEMO) { if (!state.profile?.setupDone) state.profile = { ...defaultProfile(), ...(state.profile || {}), setupDone: true }; }
   else if (!state.profile?.setupDone) await runSetupWizard();
   if (!state.board) {
     state.board = defaultBoard(state.profile.level);
