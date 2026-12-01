@@ -87,7 +87,7 @@ function showChangePassword(me) {
       btn, msg));
 }
 
-const ACCESS_OPTIONS = [['egenstemme', 'EgenStemme'], ['mindagsplan', 'Min Dagsplan'], ['both', 'Begge']];
+const ACCESS_OPTIONS = [['egenstemme', 'EgenStemme'], ['mindagsplan', 'Min Dagsplan'], ['both', 'Begge'], ['none', 'Ingen']];
 // Valg for hvilke systemer kontoen har tilgang til. onPick(v) kalles når valget endres.
 function accessSeg(current, onPick) {
   const seg = h('div', { class: 'seg small' });
