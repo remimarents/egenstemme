@@ -162,7 +162,15 @@ if ($a === 'invite' && $method === 'POST') {
     out(200, ['expiresIn' => INVITE_AGE]);
 }
 
-// Hjelper bruker engangskoden (én gang, innen 10 minutter)
+// Planleggeren venter på at brukerens iPad har godtatt koden. Gir ingen tilgang og endrer ingenting.
+if ($a === 'ready' && $method === 'GET') {
+    limit($db, 'ready', 400, 600);
+    $codeHash = str(['h' => $_GET['h'] ?? ''], 'h', 64, '/^[a-f0-9]{64}$/');
+    $inv = q($db, 'SELECT 1 FROM invites WHERE code_hash=? AND expires>?', [$codeHash, $now])->fetch();
+    out(200, ['ready' => (bool)$inv]);
+}
+
+// Planleggeren bruker engangskoden (én gang, innen 10 minutter, etter at iPaden har godtatt den)
 if ($a === 'join' && $method === 'POST') {
     limit($db, 'join', 20, 600);
     $codeHash = str($data, 'codeHash', 64, '/^[a-f0-9]{64}$/');

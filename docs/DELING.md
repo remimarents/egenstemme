@@ -23,13 +23,9 @@ Personalet kobler til på brukerens iPad etter muntlig beskjed fra vergen. Appen
 ## Slik bruker du det
 Hjelpere kalles nå **planleggere** og har en egen side: `planlegger/`. Se [PLANLEGGER.md](PLANLEGGER.md).
 
-**På brukerens iPad:** Voksenmeny → **Planleggere** → **Koble til planlegger** → velg *Kan redigere* eller *Kan se* → **Lag engangskode**.
+**På planleggerens enhet** (`egenstemme.no/planlegger/`): logg inn med kontoen fra Min Dagsplan, trykk **Legg til bruker**, skriv inn navnet og trykk **Lag QR-kode**. Hold siden åpen til iPaden er koblet til.
 
-**På planleggerens enhet:**
-- Logg inn på `egenstemme.no/planlegger/` med kontoen fra Min Dagsplan.
-- Telefon/iPad: scann QR-koden med kameraet. Lenken åpner planleggerdelen og kobler til etter innlogging.
-- PC: skriv inn engangskoden i planleggerdelen (eller skann med webkamera).
-- Skriv et enhetsnavn (f.eks. «Kommunens PC»). Navnet lagres kryptert og vises bare på brukerens iPad.
+**På brukerens iPad:** skru på kamera-appen og scann QR-koden. Adressen `egenstemme.no/#kode=…` åpnes og EgenStemme kobler seg til av seg selv. Ingen andre valg.
 
 **Endre eller fjerne tilgang:** Voksenmeny → Planleggere → velg *Kan se* / *Kan redigere*, eller **Fjern tilgang**.
 

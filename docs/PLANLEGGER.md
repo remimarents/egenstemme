@@ -12,13 +12,14 @@ EgenStemme er brukerens talemaskin på iPad. Planleggere (foreldre, lærere, mil
 
 ## Slik virker det
 1. Planleggeren åpner `egenstemme.no/planlegger/` og logger inn med **kontoen fra Min Dagsplan** (samme `/api/login`, `/api/me`, `/api/logout` som Konto i voksenmenyen).
-2. På brukerens iPad: Voksenmeny → **Planleggere** → **Koble til planlegger** → velg *Kan redigere* eller *Kan se* → **Lag engangskode**.
-3. Planleggeren skanner QR-koden. Den inneholder engangskoden, så ingen trenger å taste den: planleggerdelen åpnes, ber om innlogging hvis nødvendig og kobler til av seg selv. På PC uten kamera kan koden skrives inn. Koden gjelder i 10 minutter og kan brukes én gang.
-4. Planleggeren ser brukeren under **Mine brukere** og trykker **Åpne tavla**. Tavla åpnes i planleggermodus i hovedappen (`../?hjelper=<rom>`) med full meny: rediger tavla, egne kort, på jobb i dag, tegnliste, innstillinger.
-5. iPaden henter endringene neste gang den er på nett med EgenStemme åpen. Forrige oppsett legges alltid i Versjoner først.
+2. Planleggeren trykker **Legg til bruker**, skriver inn navnet på brukeren og trykker **Lag QR-kode**. QR-koden inneholder adressen `egenstemme.no/#kode=<kode>` og den unike koden.
+3. På brukerens iPad skrur man på kamera-appen og scanner QR-koden. Adressen åpnes, og EgenStemme kobler seg til av seg selv med «Kan redigere». Det er ingen andre valg på iPaden. Nivået kan endres under Voksenmeny → Planleggere.
+4. Planleggeren venter på siden og kobler seg til av seg selv så snart iPaden har godtatt koden. Koden gjelder i 10 minutter og kan brukes én gang.
+5. Planleggeren ser brukeren under **Mine brukere** og trykker **Åpne tavla**. Tavla åpnes i planleggermodus i hovedappen (`../?hjelper=<rom>`) med full meny: rediger tavla, egne kort, på jobb i dag, tegnliste, innstillinger.
+6. iPaden henter endringene neste gang den er på nett med EgenStemme åpen. Forrige oppsett legges alltid i Versjoner først.
 
-## Hvorfor iPaden lager koden (og ikke planleggeren, som i Min Dagsplan)
-I Min Dagsplan lager planleggeren koden, og brukerens enhet skriver den inn. Der eier serveren innholdet. I EgenStemme er oppsettet **ende-til-ende-kryptert**: nøkkelen finnes bare på brukerens iPad og enhetene den har koblet til. Derfor må iPaden lage koden, slik at nøkkelen kan pakkes inn for planleggeren uten å passere serveren. Se [DELING.md](DELING.md).
+## Hvorfor koden er lang, og iPaden pakker nøkkelen
+Planleggeren lager engangskoden og viser QR-koden, slik som i Min Dagsplan. Men oppsettet i EgenStemme er **ende-til-ende-kryptert**: nøkkelen finnes bare på brukerens iPad og enhetene den har koblet til. Derfor pakker iPaden nøkkelen inn for koden. Koden er 100 bit (20 tegn), ikke seks sifre som i Min Dagsplan. En seks-sifret kode kan knekkes ved gjetting, og da kunne den innpakkede nøkkelen lekke. Serveren ser aldri nøkkelen. Se [DELING.md](DELING.md).
 
 ## Felles innlogging og delte ressurser med Min Dagsplan
 - **Hosting:** EgenStemme (egenstemme.no) og Min Dagsplan (mindagsplan.no) ligger på samme Gigahost-VPS, med hvert sitt domene.
@@ -37,8 +38,9 @@ Før det: talebrettet oppfører seg som før, og planleggerdelen viser at koblin
 ## Filer
 - `planlegger/index.html`, `planlegger/manifest.webmanifest`: egen side og egen Hjem-skjerm-app.
 - `js/planner.js`, `css/planner.css`: innlogging, Mine brukere, koble til ny bruker.
-- `js/share.js`: `joinForm()` (gjenbrukt kodeskjema), «Til planleggeren» i planleggerlinjen, gamle `#pb=`-lenker sendes til planleggerdelen.
-- `js/sync.js`: QR-koden peker til `planlegger/#pb=…`.
+- `js/share.js`: `openAccept()` (iPaden skanner koden), `parseQr()`, «Til planleggeren» i planleggerlinjen.
+- `js/sync.js`: `acceptCode()` (iPaden pakker nøkkelen for koden), `waitForAccept()` (planleggeren venter).
+- `server/index.php`: `ready` (planleggeren spør om iPaden har godtatt koden). Må legges ut på serveren.
 - `js/app.js`, `js/adult.js`: `?planlegger`-snarveien er fjernet.
 
 ## Senere (ikke med nå)

@@ -37,8 +37,8 @@ export async function removeLink(spaceId) {
 }
 
 // ---------- API ----------
-async function api(action, { method = 'GET', body, token, base } = {}) {
-  const url = `${base || ctx?.api}?a=${action}`;
+async function api(action, { method = 'GET', body, token, base, query = '' } = {}) {
+  const url = `${base || ctx?.api}?a=${action}${query}`;
   const res = await fetch(url, {
     method, cache: 'no-store',
     headers: { ...(body ? { 'Content-Type': 'application/json' } : {}), ...(token || ctx?.token ? { 'X-PB-Token': token || ctx.token } : {}) },
@@ -254,23 +254,39 @@ export async function ownerDevices() {
   return out;
 }
 
-export async function createInvite(role = 'edit') {
-  if (ctx?.kind !== 'owner') throw new Error('Kryptert sikkerhetskopi er ikke tilgjengelig.');
+// iPaden godtar koden som planleggeren har laget (skannet med QR-kode eller skrevet inn).
+// Romnøkkelen pakkes inn for koden her på iPaden, så serveren aldri ser nøkkelen.
+export async function acceptCode(rawCode, role = 'edit') {
+  if (ctx?.kind !== 'owner') throw new Error('Slå på kryptert sikkerhetskopi først (Planleggere → På).');
+  const code = C.normalizeCode(rawCode);
+  if (!code) throw new Error('Koden er ikke gyldig. Den har 20 tegn.');
   await syncNow(); // sørg for at kopien på serveren er fersk
   const cfg = ctx.cfg;
-  const code = C.newCode();
   const dk = await C.codeDeviceKey(code);
   const deviceId = C.randomId(12);
   const wrap = await C.wrapKey(dk, C.unb64u(cfg.key), cfg.spaceId, cfg.epoch, deviceId);
   const res = await api('invite', { method: 'POST', body: { codeHash: await C.codeHash(code), deviceId, role, wrap } });
-  if (!res.ok) throw new Error(res.data.error || 'Kunne ikke lage engangskode');
+  if (res.status === 409 || res.status === 404) throw new Error(res.data.error || 'Koden er ugyldig eller utløpt. Lag en ny på planleggerdelen.');
+  if (!res.ok) throw new Error(res.data.error || 'Kunne ikke koble til planleggeren');
   cfg.devices.push({ id: deviceId, dk: C.b64u(dk), createdAt: new Date().toISOString() });
   await saveOwner(cfg);
-  const url = new URL('../planlegger/', import.meta.url); // planleggeren logger inn og kobler til der
-  let hash = `pb=${code}`;
-  try { if (localStorage.getItem('pb-share-api')) hash += `&api=${encodeURIComponent(cfg.api)}`; } catch { /* */ }
-  url.hash = hash;
-  return { code, url: url.href, expiresIn: res.data.expiresIn };
+  return { deviceId, role };
+}
+
+// Planleggeren venter på at iPaden har godtatt koden (poller serveren, gir ingen tilgang selv).
+export async function waitForAccept(rawCode, base, { timeoutMs = 600000, onTick } = {}) {
+  const code = C.normalizeCode(rawCode);
+  if (!code) throw new Error('Koden er ikke gyldig.');
+  const hash = await C.codeHash(code);
+  const b = base || shareApiBase();
+  const end = Date.now() + timeoutMs;
+  while (Date.now() < end) {
+    const res = await api('ready', { base: b, query: `&h=${hash}` });
+    if (res.ok && res.data.ready) return true;
+    if (onTick) onTick(Math.max(0, Math.round((end - Date.now()) / 1000)));
+    await new Promise((r) => setTimeout(r, 3000));
+  }
+  return false;
 }
 
 export async function setDeviceRole(deviceId, role) {
