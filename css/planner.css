@@ -25,7 +25,19 @@ body.planner { background: var(--pl-bg); color: var(--pl-ink); font-family: -app
 .pl-body { display: flex; flex-direction: column; gap: 20px; padding: 0 16px; }
 #planner > .pl-card { margin: 0 16px; }
 #planner > .pl-top { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); border-radius: 0 0 28px 28px; padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
-#planner { max-width: 820px; }
+#planner { max-width: 1240px; }
+#planner > .pl-top > * { max-width: 1240px; }
+/* Store skjermer: to kolonner. Brukere og trygghet til venstre, legg til bruker til høyre. */
+@media (min-width: 960px) {
+  .pl-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 20px; }
+  .pl-body > .banner, .pl-body > .pl-card:first-child:last-child { grid-column: 1 / -1; }
+  #brukere { grid-column: 1; grid-row: 1; }
+  #legg-til { grid-column: 2; grid-row: 1 / span 2; }
+  #trygghet { grid-column: 1; grid-row: 2; }
+  .pl-body > .pl-card:not(#brukere):not(#legg-til):not(#trygghet) { grid-column: 1 / -1; }
+  #planner > .pl-card { margin: 0 20px; }
+  .pl-manual { max-width: 900px; }
+}
 #planner > .pl-top > * { width: 100%; max-width: 820px; margin-left: auto; margin-right: auto; box-sizing: border-box; }
 
 /* Kort */
