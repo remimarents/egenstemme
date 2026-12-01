@@ -8,7 +8,6 @@ import { attachTouchGuard } from './touch-guard.js';
 import { offlineSymbolStatus, dagsplanUrl, mulberryUrl } from './symbols.js';
 import { exportEncrypted, decryptFile, restorePayload } from './backup.js';
 import { openFindWord } from './find.js';
-import { openNavSoknad } from './nav-soknad.js';
 import { listSnapshots, put, wipeEverything } from './store.js';
 import { enterEditMode } from './editor.js';
 import { openSignList } from './signs.js';
@@ -55,7 +54,6 @@ function showMenu() {
       sharingAvailable() && tile('🧑‍🏫', 'Planleggere', 'Koble til planleggere · kryptert sikkerhetskopi', openAccess),
       tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
       tile('👤', 'Konto', 'Logg inn med kontoen fra Min Dagsplan', openAccount),
-      tile('📝', 'Lag NAV-søknad', 'Ferdig utkast du kopierer eller skriver ut', openNavSoknad),
       tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutEgenStemme),
       tile('🖼️', 'Om stemme og symboler', 'Kilder og lisenser', openAbout),
       tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),

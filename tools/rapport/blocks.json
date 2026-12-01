@@ -37,7 +37,7 @@
   },
   {
    "t": "body",
-   "text": "Nytt i versjon 0.3.3: «Finn et ord» i voksenmenyen viser hvor et ord står, så en ny hjelper kan modellere fra første minutt. «Lag NAV-søknad» lager et ferdig norsk søknadsutkast fra tavla, som du kopierer eller skriver ut, og ingenting lagres noe sted. Hjelpen har fått råd om å vente og gi tm tid. Filformatet er dokumentert åpent, og appen virker nå også i eldre Safari-versjoner."
+   "text": "Nytt i versjon 0.3.3: «Finn et ord» i voksenmenyen viser hvor et ord står, så en ny hjelper kan modellere fra første minutt. Hjelpen har fått råd om å vente og gi tm tid. Filformatet er dokumentert åpent, og appen virker nå også i eldre Safari-versjoner."
   },
   {
    "t": "callout",
@@ -255,7 +255,7 @@
   },
   {
    "t": "body",
-   "text": "EgenStemme kan tas i bruk i dag, uten søknad. Trenger dere likevel en NAV-søknad, lager «Lag NAV-søknad» i voksenmenyen et ferdig norsk utkast fra tavla. Du kopierer eller skriver ut, fyller inn det som står i klammer, og ingenting lagres noe sted."
+   "text": "EgenStemme kan tas i bruk i dag, uten søknad."
   },
   {
    "t": "item",
@@ -266,7 +266,7 @@
     "Digitale kommunikasjonshjelpemidler søkes via NAV Hjelpemiddelsentral. En fagperson skal beskrive behov, hva som er prøvd, og hvilken pedagogisk, digital og teknisk kompetanse som finnes i støttemiljøet. Noen må ha tatt på seg opplærings- og oppfølgingsansvar. Gjelder: alle NAV-finansierte talemaskiner og apper på utlånt utstyr. Kilde: https://www.nav.no/digitale-kommunikasjonshjelpemidler (oppdatert 14. oktober 2026)."
    ],
    "solution": [
-    "Start i dag på brukerens egen iPad, uten søknad. Trengs en NAV-søknad likevel, lager «Lag NAV-søknad» et ferdig norsk utkast fylt ut fra tavla, med nivå, antall ord og kategorier og hva som er prøvd. Kopier eller skriv ut; ingenting lagres."
+    "Start i dag på brukerens egen iPad, uten søknad."
    ]
   },
   {
@@ -1235,7 +1235,7 @@
     "Kunnskapsbanken understreker at det må oppnevnes en ny ansvarlig, og at nytt personell må få opplæring, også mellom klassetrinn. ISAAC peker på mangel på fagpersoner med ASK-kompetanse i skolen. Gjelder: overganger i hele tjenestekjeden. Kilder: Kunnskapsbanken og ISAAC, sitert over."
    ],
    "solution": [
-    "Oppsettet flyttes mellom trinn og tjenester i én fil, og «Lag NAV-søknad» og hjelpen gjør overgangen enklere."
+    "Oppsettet flyttes mellom trinn og tjenester i én fil, og hjelpen gjør overgangen enklere."
    ],
    "note": [
     "Merknad. levende deling til nye hjelpere er skjult til serveren er satt i drift."
