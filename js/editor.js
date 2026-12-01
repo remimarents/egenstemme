@@ -325,7 +325,10 @@ function renderPanel() {
   });
 
   panel.replaceChildren(h('div', { class: 'ep' },
-    h('div', { class: 'ep-head' }, h('h3', {}, cell.label), h('button', { class: 'btn ghost', onclick: () => { ed.selected = null; render(); } }, 'Lukk')),
+    h('div', { class: 'ep-head' }, h('h3', {}, cell.label),
+      // Mappen åpnes øverst, ellers havner knappen nederst i panelet og kan være utenfor skjermen.
+      cell.action?.type === 'folder' ? h('button', { class: 'btn primary', onclick: () => { state.pageStack.push(cell.action.target); ed.selected = null; render(); } }, '📂 Åpne mappen') : null,
+      h('button', { class: 'btn ghost', onclick: () => { ed.selected = null; render(); } }, 'Lukk')),
     dl,
     field('Tekst på knappen', labelIn, 'Skriv et ord fra ordlisten for å få symbol automatisk.'),
     field('Sies som (uttale)', spokenIn, 'Tomt = teksten leses.'),
