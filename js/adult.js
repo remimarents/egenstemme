@@ -112,26 +112,12 @@ export function runSetupWizard() {
           nav(() => { step = 0; paint(); }, () => { step = 2; paint(); }));
       },
       () => h('div', {},
-        h('h2', {}, '3. Lag en voksenkode'),
-        h('p', { class: 'lead' }, 'Koden (4 sifre) beskytter redigering, innstillinger og tegnlisten. Den lagres bare på denne iPaden. Det finnes ingen hovedkode – skriv den ned et trygt sted.'),
-        h('p', {}, 'Voksenmenyen åpnes ved å holde fingeren i 2 sekunder i det øverste venstre hjørnet av knappelinjen.'),
-        nav(() => { step = 1; paint(); }, async () => {
-          const first = await pinPad({ title: 'Velg kode', subtitle: '4 sifre', onSubmit: async () => true });
-          if (!first) return;
-          const second = await pinPad({ title: 'Gjenta koden', subtitle: 'Skriv samme kode en gang til', onSubmit: async (pin) => (pin === first ? true : 'Kodene var ikke like. Prøv igjen.') });
-          if (!second) return;
-          const { hash, salt } = await hashPin(first);
-          p.lockHash = hash; p.lockSalt = salt;
-          step = 3; paint();
-        }, 'Velg kode')),
-      () => h('div', {},
         h('h2', {}, 'Klart!'),
         h('ul', { class: 'checklist' },
           h('li', {}, 'Legg EgenStemme til på Hjem-skjermen (Del-knappen i Safari → «Legg til på Hjem-skjerm»). Da beholdes dataene, og appen virker uten nett.'),
-          h('li', {}, 'Slå på Guidet tilgang (Innstillinger → Tilgjengelighet) så tm ikke går ut av appen ved et uhell.'),
-          h('li', {}, 'Ta en kryptert sikkerhetskopi fra voksenmenyen når oppsettet er klart.')),
+          h('li', {}, 'Slå på Guidet tilgang (Innstillinger → Tilgjengelighet) så tm ikke går ut av appen ved et uhell.')),
         sloganEl('p', 'wiz-slogan'),
-        nav(null, async () => {
+        nav(() => { step = 1; paint(); }, async () => {
           p.setupDone = true;
           state.profile = p;
           state.board = defaultBoard(p.level);
@@ -139,7 +125,7 @@ export function runSetupWizard() {
           wrap.remove(); resolve();
         }, 'Start EgenStemme')),
     ];
-    const paint = () => wrap.replaceChildren(h('div', { class: 'wiz-card' }, h('div', { class: 'wiz-steps' }, ...[0, 1, 2, 3].map((i) => h('span', { class: i <= step ? 'on' : '' }))), steps[step]()));
+    const paint = () => wrap.replaceChildren(h('div', { class: 'wiz-card' }, h('div', { class: 'wiz-steps' }, ...[0, 1, 2].map((i) => h('span', { class: i <= step ? 'on' : '' }))), steps[step]()));
     paint();
   }));
 }
