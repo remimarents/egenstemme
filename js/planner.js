@@ -50,12 +50,10 @@ function head(me) {
     me ? h('div', { class: 'row wrap pl-who' },
       h('strong', {}, me.name || me.username),
       h('button', { class: 'btn', onclick: async () => {
-        const wasAs = !!asToken();
+        // Logg ut og gå til forsiden på EgenStemme
         try { await api('logout', {}); } catch { /* */ }
         setAsToken('');
-        toast('Logget ut.');
-        if (wasAs) showEnded('Du er logget ut av denne fanen. Din egen innlogging i administrasjonsfanen er ikke påvirket.');
-        else showLogin();
+        location.href = new URL('../', location.href).href;
       } }, 'Logg ut')) : null);
 }
 
