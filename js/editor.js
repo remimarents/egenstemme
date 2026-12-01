@@ -186,6 +186,52 @@ export function handleEditTap(idx) {
   render();
 }
 
+// Dra og slipp i redigering: dra en knapp over en annen rute for å bytte plass. Et enkelt trykk gjør det samme som før.
+// Trykk håndteres her (ikke i berøringsvernet), så et trykk og et drag ikke blir to ting.
+let drag = null;
+export function attachEditDrag(root) {
+  const cellUnder = (x, y) => document.elementFromPoint(x, y)?.closest?.('[data-cell]') || null;
+  const mark = (el) => {
+    root.querySelectorAll('.drop-target').forEach((x) => { x.classList.remove('drop-target'); });
+    if (el) el.classList.add('drop-target');
+  };
+  root.addEventListener('pointerdown', (e) => {
+    if (state.mode !== 'edit') return;
+    const el = e.target.closest?.('[data-cell]');
+    if (!el) return;
+    drag = { idx: Number(el.dataset.cell), x: e.clientX, y: e.clientY, dragging: false, id: e.pointerId };
+  });
+  root.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id || ed.moveMode || currentPage().dynamic) return;
+    if (!drag.dragging) {
+      if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 12) return;
+      drag.dragging = true;
+      root.querySelector(`[data-cell="${drag.idx}"]`)?.classList.add('drag-from');
+    }
+    mark(cellUnder(e.clientX, e.clientY));
+  });
+  const finish = (e, cancelled) => {
+    const st = drag;
+    drag = null;
+    mark(null);
+    if (!st || e.pointerId !== st.id || state.mode !== 'edit') return;
+    if (!st.dragging) { if (!cancelled) handleEditTap(st.idx); return; }
+    root.querySelector('.drag-from')?.classList.remove('drag-from');
+    if (cancelled) return;
+    const to = cellUnder(e.clientX, e.clientY);
+    const toIdx = to ? Number(to.dataset.cell) : null;
+    if (toIdx == null || toIdx === st.idx) return;
+    const page = currentPage();
+    if (page.dynamic) return;
+    pushUndo();
+    const a = page.cells[st.idx]; page.cells[st.idx] = page.cells[toIdx]; page.cells[toIdx] = a;
+    saveBoard();
+    render();
+  };
+  root.addEventListener('pointerup', (e) => finish(e, false));
+  root.addEventListener('pointercancel', (e) => finish(e, true));
+}
+
 function field(label, input, hint) {
   return h('label', { class: 'field' }, h('span', { class: 'field-label' }, label), input, hint ? h('small', {}, hint) : null);
 }

@@ -10,7 +10,7 @@ import { symbolUrl } from './symbols.js';
 import { h, toast } from './ui.js';
 import { openAdultMenu, openSettings, runSetupWizard, backupReminder } from './adult.js';
 import { plannerUrl } from './config.js';
-import { renderEditor, handleEditTap } from './editor.js';
+import { renderEditor, handleEditTap, attachEditDrag } from './editor.js';
 import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
 import { formsFor, openForms } from './forms.js';
 import { isDemo, showDemoIntro, attachDemoGuard } from './demo.js';
@@ -80,7 +80,7 @@ function activateCell(el) {
   const page = currentPage();
   const cell = page.cells[idx];
   if (!cell) return;
-  if (state.mode === 'edit') { handleEditTap(idx); return; }
+  if (state.mode === 'edit') return; // redigering håndteres i editor.js (trykk og dra)
   if (state.profile.touch.clickSound) beep();
   const t = cell.action?.type;
   if (t === 'folder') { openPage(cell.action.target); return; }
@@ -160,6 +160,7 @@ async function boot() {
     getSettings: () => (state.mode === 'edit' ? { holdMs: 0, onRelease: false, repeatMs: 0, ignoreMulti: true } : state.profile.touch),
     onActivate: activateCell,
   });
+  attachEditDrag(gridEl());
   render();
   if (DEMO) { showDemoIntro(); attachDemoGuard($('#grid')); }
   else startShare();
