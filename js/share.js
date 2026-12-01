@@ -80,7 +80,7 @@ async function tryAcceptCode(code) {
     openPanel('Kobling til planlegger', h('div', {},
       h('p', {}, 'Planleggeren ble ikke koblet til ennå.'),
       h('p', { class: 'banner warn' }, err.message),
-      h('p', { class: 'muted' }, 'Sjekk at oppsettet på denne enheten har Planleggere slått på (Voksenmeny → Planleggere → På), og prøv igjen.'),
+      h('p', { class: 'muted' }, 'Prøv igjen. Hvis det fortsatt feiler, send meldingen over til utvikleren.'),
       h('button', { class: 'btn primary', onclick: () => tryAcceptCode(code) }, 'Prøv igjen')));
   }
 }
