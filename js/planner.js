@@ -40,13 +40,13 @@ async function boot() {
 
 function showEnded(text) {
   show(
-    h('header', { class: 'pl-head' }, h('div', {}, h('h1', {}, 'EgenStemme Planlegger'))),
+    h('header', { class: 'pl-head' }, h('div', {}, h('h1', {}, h('a', { href: '../', class: 'pl-home' }, 'EgenStemme Planlegger')))),
     h('section', { class: 'pl-card' }, h('h2', {}, 'Ikke innlogget'), h('p', {}, text)));
 }
 
 function head(me) {
   return h('header', { class: 'pl-head' },
-    h('div', {}, h('h1', {}, 'EgenStemme Planlegger')),
+    h('div', {}, h('h1', {}, h('a', { href: '../', class: 'pl-home' }, 'EgenStemme Planlegger'))),
     me ? h('div', { class: 'row wrap pl-who' },
       h('strong', {}, me.name || me.username),
       h('button', { class: 'btn', onclick: async () => {
@@ -195,7 +195,7 @@ function showLogin() {
       h('h2', {}, 'Logg inn'),
       h('p', {}, 'Samme konto som i Min Dagsplan. Har du ikke konto ennå, trykk «Opprett en konto».'),
       loginForm((me) => route(me), { register: true }),
-      h('p', {}, h('a', { href: '/konto/glemt-passord.html' }, 'Glemt passord?'))),
+      h('p', {}, h('a', { href: '/konto/glemt-passord.html', class: 'pl-link' }, 'Glemt passord?'))),
     h('section', { class: 'pl-card' },
       h('h2', {}, 'Er du brukeren?'),
       h('p', {}, 'Talebrettet ligger på ', h('a', { href: '../' }, 'egenstemme.no'), '. Planleggerdelen er for voksne som hjelper brukeren.')));
