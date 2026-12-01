@@ -38,7 +38,7 @@ export function landingBody() {
   return h('div', { class: 'lp' },
     h('header', { class: 'lp-top' },
       h('p', { class: 'landing-brand' }, markEl({ size: 40, animated: true }), 'EgenStemme'),
-      h('a', { class: 'lp-toplink', href: 'rapport/egenstemme-rapport.pdf', target: '_blank', rel: 'noopener' }, 'Rapporten (PDF)')),
+      h('a', { class: 'lp-toplink', href: 'planlegger/' }, 'Logg inn / registrer')),
     h('section', { class: 'lp-hero' },
       h('div', { class: 'lp-hero-text' },
         h('p', { class: 'lp-eyebrow' }, 'Gratis talemaskin for iPad'),
