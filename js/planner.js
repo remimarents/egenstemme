@@ -265,7 +265,8 @@ async function showPairing({ me, name, out, onDone }) {
   qr.addData(url.href); qr.make();
   const status = h('p', { class: 'muted', role: 'status' }, 'Venter på at brukerens iPad skanner koden …');
   out.replaceChildren(h('div', { class: 'share-qr' },
-    h('div', { html: qr.createSvgTag({ cellSize: 6, margin: 2, scalable: true }) }),
+    // Fast størrelse (ca. 190 px) i stedet for å fylle hele kortet. Lett å scanne, og siden blir kortere.
+    h('div', { class: 'share-qr-img', html: qr.createSvgTag({ cellSize: 5, margin: 2, scalable: false }) }),
     h('div', {},
       h('p', {}, 'Hvis kameraet ikke virker, skriv denne adressen i Safari på iPaden:'),
       h('p', { class: 'share-code' }, url.href),
