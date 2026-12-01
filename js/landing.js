@@ -133,12 +133,13 @@ function unlockScreen(onUnlock) {
   return root;
 }
 
-function mountLanding({ primaryLabel, onPrimary }) {
+function mountLanding({ primaryLabel, onPrimary, secondary }) {
   const done = () => { stopAll(); root.remove(); onPrimary(); };
   const root = h('div', { class: 'landing', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'landing-title' },
     h('div', { class: 'landing-scroll' }, landingBody()),
     h('div', { class: 'landing-foot' },
       h('button', { class: 'btn primary big landing-cta', type: 'button', onclick: done }, primaryLabel),
+      secondary ? h('button', { class: 'btn big landing-cta', type: 'button', onclick: () => { stopAll(); root.remove(); secondary.onClick(); } }, secondary.label) : null,
     ),
   );
   document.body.append(root);
@@ -155,8 +156,12 @@ function withSound(show) {
 export function showWelcome() {
   return new Promise((resolve) => {
     withSound(() => {
-      // Hovedknappen viser demoen. Demoen har ingen oppsett og ingen deling.
-      mountLanding({ primaryLabel: 'Prøv demoen', onPrimary: () => { location.href = 'demo/'; } });
+      // «Kom i gang» starter oppsettet (tavla lages på denne enheten). Demoen er en sekundærknapp.
+      mountLanding({
+        primaryLabel: 'Kom i gang',
+        onPrimary: () => resolve(),
+        secondary: { label: 'Prøv demoen', onClick: () => { location.href = 'demo/'; } },
+      });
     });
   });
 }
