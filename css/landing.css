@@ -73,6 +73,7 @@
 }
 .landing-foot [data-minitest] { margin-right: auto; }
 .landing-cta { min-width: 220px; min-height: 58px; font-size: 20px; border-radius: 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, .28); }
+.landing-alt { background: transparent; color: #fff; border: 2px solid rgba(255, 255, 255, .6); box-shadow: none; }
 .landing-cta:focus-visible, .lp-report-btn:focus-visible, .lp-toplink:focus-visible { outline: 3px solid var(--lp-ochre); outline-offset: 3px; }
 
 .landing-title-speak { cursor: pointer; border-radius: 8px; }

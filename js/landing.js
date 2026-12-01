@@ -139,7 +139,7 @@ function mountLanding({ primaryLabel, onPrimary, secondary }) {
     h('div', { class: 'landing-scroll' }, landingBody()),
     h('div', { class: 'landing-foot' },
       h('button', { class: 'btn primary big landing-cta', type: 'button', onclick: done }, primaryLabel),
-      secondary ? h('button', { class: 'btn big landing-cta', type: 'button', onclick: () => { stopAll(); root.remove(); secondary.onClick(); } }, secondary.label) : null,
+      secondary ? h('button', { class: 'btn big landing-cta landing-alt', type: 'button', onclick: () => { stopAll(); root.remove(); secondary.onClick(); } }, secondary.label) : null,
     ),
   );
   document.body.append(root);
