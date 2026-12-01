@@ -145,7 +145,7 @@ export function runSetupWizard() {
 }
 
 // ---------------- Innstillinger ----------------
-function openSettings() {
+export function openSettings() {
   const p = state.profile;
   const save = () => { saveProfile(); render(); };
   const sec = (title, ...kids) => h('section', { class: 'set-sec' }, h('h3', {}, title), ...kids);

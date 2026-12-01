@@ -14,7 +14,8 @@ const root = document.getElementById('planner');
 const show = (...kids) => root.replaceChildren(...kids.filter(Boolean));
 const ROLE_NAME = { edit: 'Kan redigere', view: 'Kan se' };
 
-const openBoard = (spaceId) => { const u = new URL('../', location.href); u.search = `?hjelper=${encodeURIComponent(spaceId)}`; u.hash = ''; location.href = u.href; };
+// Åpner tavla i hovedappen. extra = tilleggsparametre, f.eks. innst=1 for å åpne innstillingene direkte.
+const openBoard = (spaceId, extra = '') => { const u = new URL('../', location.href); u.search = `?hjelper=${encodeURIComponent(spaceId)}${extra}`; u.hash = ''; location.href = u.href; };
 const myLinks = (me) => S.links().filter((l) => !l.account || !me || l.account === me.username);
 
 async function whoAmI() {
@@ -207,6 +208,7 @@ function showHome(me, { offline = false } = {}) {
     usersBox.replaceChildren(...(now.length ? now.map((l) => h('div', { class: 'pl-user' },
       h('span', { class: 'name' }, l.name || 'Bruker', h('br'), h('span', { class: 'role' }, ROLE_NAME[l.role] || '')),
       h('button', { class: 'btn primary', onclick: () => openBoard(l.spaceId) }, l.role === 'edit' ? 'Åpne tavla' : 'Se tavla'),
+      l.role === 'edit' ? h('button', { class: 'btn', onclick: () => openBoard(l.spaceId, '&innst=1') }, 'Innstillinger') : null,
       h('button', { class: 'btn ghost', onclick: async () => {
         if (!(await confirmDialog(`Fjerne «${l.name || 'brukeren'}» fra denne enheten? Kopien her slettes. Lag en ny QR-kode for å koble til igjen.`, { ok: 'Fjern', danger: true }))) return;
         await S.removeLink(l.spaceId); toast('Fjernet fra denne enheten.'); paintUsers();

@@ -8,7 +8,7 @@ import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './spe
 import { prefetchVoicePack } from './voice.js';
 import { symbolUrl } from './symbols.js';
 import { h, toast } from './ui.js';
-import { openAdultMenu, runSetupWizard, backupReminder } from './adult.js';
+import { openAdultMenu, openSettings, runSetupWizard, backupReminder } from './adult.js';
 import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap } from './editor.js';
 import { shareBoot, startShare } from './share.js'; // deling + kryptert sikkerhetskopi
@@ -157,6 +157,11 @@ async function boot() {
   render();
   if (DEMO) { showDemoIntro(); attachDemoGuard($('#grid')); }
   else startShare();
+  // Planleggerdelen kan åpne innstillingene direkte (?hjelper=…&innst=1), uten å vise tavla først.
+  if (share.helper && new URLSearchParams(location.search).has('innst')) {
+    const u = new URL(location.href); u.searchParams.delete('innst'); history.replaceState(null, '', u.pathname + u.search);
+    openSettings();
+  }
 
   if (!DEMO) backupReminder();
   document.body.classList.remove('booting'); // tavla vises først når oppstarten er ferdig
