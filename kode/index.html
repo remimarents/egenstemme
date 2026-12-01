@@ -25,9 +25,10 @@
 </head>
 <body>
   <main>
-    <!-- Safari: bare koden, ingen forklaring. Forklaringen ligger hos planleggeren (spørsmålstegnet). -->
+    <!-- Safari: koden, og kort hva som skjer videre. Full forklaring ligger hos planleggeren (spørsmålstegnet). -->
     <section class="card" id="safari">
       <div class="code" id="code" hidden></div>
+      <p class="muted" id="hint" hidden>Dette skjer på iPaden: trykk Del i Safari, velg «Legg til på Hjem-skjerm», og åpne EgenStemme derfra. Der kobles planleggeren til. Kobler den ikke til, sjekk at Planleggere er slått på under Voksenmeny.</p>
     </section>
     <!-- Hjem-skjerm-appen: koblingen skjer i skriptet under, og du sendes videre til appen. -->
     <section class="card" id="standalone" hidden>
@@ -54,6 +55,7 @@
         var el = document.getElementById('code');
         el.textContent = shown;
         el.hidden = false;
+        document.getElementById('hint').hidden = false;
       }
     })();
   </script>
