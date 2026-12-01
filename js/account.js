@@ -2,12 +2,18 @@
 // Tavla og alt brukeren har laget lagres fortsatt bare på iPaden. Kontoen brukes til innlogging og administrasjon.
 import { h, openPanel, toast } from './ui.js';
 
+// «Logg inn som» åpner en egen fane med sin egen token. Den lagres bare i denne fanen (sessionStorage).
+const AS_KEY = 'es-as-token';
+export function asToken() { try { return sessionStorage.getItem(AS_KEY) || ''; } catch { return ''; } }
+export function setAsToken(t) { try { if (t) sessionStorage.setItem(AS_KEY, t); else sessionStorage.removeItem(AS_KEY); } catch { /* */ } }
+
 export async function api(path, data) {
   let res;
+  const extra = asToken() ? { 'X-Dagsplan-Token': asToken() } : {};
   try {
     res = await fetch('/api/' + path, {
       method: data === undefined ? 'GET' : 'POST',
-      headers: data === undefined ? {} : { 'Content-Type': 'application/json', 'X-Dagsplan': '1' },
+      headers: { ...(data === undefined ? {} : { 'Content-Type': 'application/json', 'X-Dagsplan': '1' }), ...extra },
       body: data === undefined ? undefined : JSON.stringify(data),
       credentials: 'same-origin',
       cache: 'no-store',

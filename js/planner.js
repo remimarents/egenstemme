@@ -4,7 +4,7 @@
 // til av seg selv. Krypteringsnøkkelen pakkes inn på iPaden, så den aldri passerer serveren (docs/DELING.md).
 // Selve tavla åpnes i planleggermodus i hovedappen (../?hjelper=<rom>).
 import { h, toast, confirmDialog } from './ui.js';
-import { api, loginForm } from './account.js';
+import { api, loginForm, asToken, setAsToken } from './account.js';
 import { shareApiBase } from './config.js';
 import * as S from './sync.js';
 import * as C from './share-crypto.js';
@@ -23,11 +23,25 @@ async function whoAmI() {
   try { return { me: await api('me') }; } catch (err) { return { me: null, offline: err.status === 0 }; }
 }
 
+// «Logg inn som» fra administrasjonen: tokenet ligger i adressen (#as=…) og lagres bare i denne fanen.
+function takeImpersonationToken() {
+  const m = location.hash.match(/#as=([A-Za-z0-9_-]{20,})/);
+  if (m) { setAsToken(m[1]); history.replaceState(null, '', location.pathname + location.search); }
+}
+
 async function boot() {
+  takeImpersonationToken();
   const { me, offline } = await whoAmI();
   if (me) return route(me);
+  if (asToken()) return showEnded('Innloggingen i denne fanen er utløpt eller avsluttet. Lukk fanen og logg inn som planlegger på nytt fra administrasjonen.');
   if (offline) return showHome(null, { offline: true });
   showLogin();
+}
+
+function showEnded(text) {
+  show(
+    h('header', { class: 'pl-head' }, h('div', {}, h('h1', {}, 'EgenStemme Planlegger'))),
+    h('section', { class: 'pl-card' }, h('h2', {}, 'Ikke innlogget'), h('p', {}, text)));
 }
 
 function head(me) {
@@ -36,8 +50,12 @@ function head(me) {
     me ? h('div', { class: 'row wrap pl-who' },
       h('strong', {}, me.name || me.username),
       h('button', { class: 'btn', onclick: async () => {
+        const wasAs = !!asToken();
         try { await api('logout', {}); } catch { /* */ }
-        toast('Logget ut.'); showLogin();
+        setAsToken('');
+        toast('Logget ut.');
+        if (wasAs) showEnded('Du er logget ut av denne fanen. Din egen innlogging i administrasjonsfanen er ikke påvirket.');
+        else showLogin();
       } }, 'Logg ut')) : null);
 }
 
@@ -103,6 +121,14 @@ function adminSection() {
           catch (err) { toast(err.message); return false; }
         }),
         h('button', { class: 'btn', onclick: () => editRow(u) }, 'Endre'),
+        h('button', { class: 'btn', onclick: async () => {
+          const win = window.open('', '_blank'); // åpnes med én gang, så nettleseren ikke blokkerer fanen
+          try {
+            const r = await api('admin/users/impersonate', { id: u.id });
+            if (win) win.location.href = `${location.origin}/planlegger/#as=${r.token}`;
+            else toast('Tillat åpning av nye faner for denne siden.');
+          } catch (err) { if (win) win.close(); toast(err.message); }
+        } }, 'Logg inn som'),
         h('button', { class: 'btn', onclick: async () => {
           try { await api('admin/planners/invite', { id: u.id }); toast('Ny invitasjon er sendt i kø.'); }
           catch (err) { toast(err.message); }
