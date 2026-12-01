@@ -223,10 +223,10 @@ function playClip(url) {
     const a = new Audio(url);
     currentAudio = a;
     a.playbackRate = profileRef?.rate || 1;
-    let ok = false;
-    a.onplaying = () => { ok = true; };
-    a.onended = () => resolve(true);
-    a.onerror = () => resolve(ok);
+    // Regn lyden som spilt bare hvis den faktisk har lengde. Ellers faller vi tilbake til iPad-stemmen,
+    // slik at ordet (for eksempel et personnavn som «Remi») alltid sies.
+    a.onended = () => resolve(Number.isFinite(a.duration) && a.duration > 0.2);
+    a.onerror = () => resolve(false);
     a.play().catch(() => resolve(false));
   }).finally(() => { currentAudio = null; });
 }
