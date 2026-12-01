@@ -60,11 +60,8 @@ function showSignedIn(body, me) {
  */
 export function loginForm(onSignedIn, { register = false } = {}) {
   let registering = false;
-  const user = h('input', { class: 'input', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', maxlength: '64', 'aria-label': 'Brukernavn' });
+  const user = h('input', { class: 'input', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', maxlength: '64', placeholder: 'E-postadressen din', 'aria-label': 'E-post (brukernavn)' });
   const pass = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', maxlength: '256', 'aria-label': 'Passord' });
-  const name = h('input', { class: 'input', autocomplete: 'name', maxlength: '80', 'aria-label': 'Navn' });
-  const nameField = h('label', {}, 'Navn', name);
-  nameField.hidden = true;
   // Nettstedet du registrerer på er alltid med. Du kan krysse av for det andre samtidig.
   const here = location.hostname.includes('egenstemme') ? 'egenstemme' : 'mindagsplan';
   const otherName = here === 'egenstemme' ? 'Min Dagsplan' : 'EgenStemme';
@@ -79,7 +76,6 @@ export function loginForm(onSignedIn, { register = false } = {}) {
     registering = !registering;
     submit.textContent = registering ? 'Opprett konto' : 'Logg inn';
     toggle.textContent = registering ? 'Har du konto? Logg inn' : 'Opprett en konto';
-    nameField.hidden = !registering;
     siteField.hidden = !registering;
     pass.autocomplete = registering ? 'new-password' : 'current-password';
     pass.minLength = registering ? 6 : 1;
@@ -90,16 +86,15 @@ export function loginForm(onSignedIn, { register = false } = {}) {
     submit.disabled = true; status.textContent = '';
     try {
       const access = otherBox.checked ? 'both' : here;
-      await api(registering ? 'register' : 'login', { username: user.value, password: pass.value, name: name.value, access });
+      await api(registering ? 'register' : 'login', { username: user.value, password: pass.value, access });
       pass.value = '';
       onSignedIn(await api('me'));
     } catch (err) {
       status.textContent = err.message;
     } finally { submit.disabled = false; }
   } },
-    h('label', {}, 'Brukernavn', user),
+    h('label', {}, 'E-post (brukernavn)', user),
     h('label', {}, 'Passord', pass),
-    nameField,
     siteField,
     submit,
     register ? toggle : null,
