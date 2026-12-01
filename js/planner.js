@@ -237,11 +237,11 @@ function addUserForm(me, paintUsers) {
   const btn = h('button', { class: 'btn primary big', type: 'button', onclick: async () => {
     const name = nameIn.value.trim();
     if (!name) { toast('Skriv inn et navn på brukeren først.'); return; }
-    nameIn.value = '';
-    nameIn.focus();
-    const slot = h('div', { class: 'pl-pairing' });
+    // Navnet blir stående i feltet. Hver QR-kode får en overskrift med navnet, så det er tydelig hvem den gjelder.
+    const body = h('div', {});
+    const slot = h('div', { class: 'pl-pairing' }, h('h3', {}, `QR-kode for «${name}»`), body);
     out.prepend(slot);
-    try { await showPairing({ me, name, out: slot, onDone: paintUsers }); } catch (err) { slot.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
+    try { await showPairing({ me, name, out: body, onDone: paintUsers }); } catch (err) { body.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
   } }, 'Lag QR-kode');
   return h('div', { class: 'pl-add' },
     h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn på brukeren'), nameIn),
