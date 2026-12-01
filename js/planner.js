@@ -83,7 +83,9 @@ function section(title, { icon = '', hint = null, lead = '', id = '' } = {}, ...
 }
 
 // Etter innlogging: nytt engangspassord må velges først. Ellers vises planleggersiden.
-function route(me) {
+async function route(me) {
+  // Brukerne ligger på serveren under kontoen, så de finnes uansett nettleser.
+  await S.pullPlannerLinks(me.username);
   if (me.mustChange) return showChangePassword(me);
   return showHome(me);
 }
@@ -251,8 +253,8 @@ function showHome(me, { offline = false } = {}) {
         l.role === 'edit' ? h('button', { class: 'btn', onclick: () => openBoard(l.spaceId, '&innst=1') }, 'Innstillinger') : null,
         h('button', { class: 'btn', onclick: () => relinkUser(l, me, paintUsers, relinkBox) }, 'Koble på nytt'),
         h('button', { class: 'btn danger', onclick: async () => {
-          if (!(await confirmDialog(`Fjerne «${l.name || 'brukeren'}» fra denne enheten? Kopien her slettes. Lag en ny QR-kode for å koble til igjen.`, { ok: 'Fjern', danger: true }))) return;
-          await S.removeLink(l.spaceId); toast('Fjernet fra denne enheten.'); paintUsers();
+          if (!(await confirmDialog(`Fjerne «${l.name || 'brukeren'}» fra planleggeren? Koblingen slettes, også på serveren. Brukerens iPad beholder tavla. Lag en ny QR-kode for å koble til igjen.`, { ok: 'Fjern', danger: true }))) return;
+          await S.removeLink(l.spaceId); await S.pushPlannerLinks(me.username); toast('Fjernet fra denne enheten.'); paintUsers();
         } }, 'Fjern')))) : [h('div', { class: 'pl-empty' }, 'Ingen brukere ennå. Legg til den første under «Legg til bruker».')]));
   };
   paintUsers();
@@ -314,6 +316,7 @@ async function showPairing({ me, name, out, onDone }) {
   status.textContent = 'Koblet. Henter tilgang …';
   const link = await S.joinWithCode(code, `Planlegger ${me.name || me.username}`, undefined);
   S.saveLink({ ...link, name, account: me.username });
+  await S.pushPlannerLinks(me.username);
   toast(`«${name}» er koblet til.`);
   out.replaceChildren(h('p', { class: 'banner ok' }, `✓ «${name}» er koblet til. Finn brukeren under Mine brukere.`));
   onDone();

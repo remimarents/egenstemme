@@ -108,6 +108,57 @@ if ($method === 'POST') {
     if (!is_array($data)) fail(400, 'Ugyldig JSON.');
 }
 
+// ---------- Planleggerkoblinger (lagres per planleggerkonto) ----------
+// Koblingene til brukerne (romnøkler) ligger på serveren under planleggerens konto, så de finnes i alle nettlesere.
+// Serveren KAN lese dem: de er kryptert med en serverhemmelighet, ikke med planleggerens passord.
+const LINKS_KEY_FILE = '/var/lib/egenstemme/planner-links.key';
+function links_key(): string {
+    $k = getenv('PB_LINKS_KEY') ?: (is_file(LINKS_KEY_FILE) ? trim((string)file_get_contents(LINKS_KEY_FILE)) : '');
+    $raw = base64_decode($k, true);
+    if ($raw === false || strlen($raw) !== 32) fail(503, 'Koblingslagring er ikke satt opp på serveren.');
+    return $raw;
+}
+function links_enc(string $plain): string {
+    $iv = random_bytes(12); $tag = '';
+    $ct = openssl_encrypt($plain, 'aes-256-gcm', links_key(), OPENSSL_RAW_DATA, $iv, $tag, '', 16);
+    if ($ct === false) fail(500, 'Kryptering feilet.');
+    return base64_encode($iv . $tag . $ct);
+}
+function links_dec(string $b64): ?string {
+    $bin = base64_decode($b64, true);
+    if ($bin === false || strlen($bin) < 29) return null;
+    $p = openssl_decrypt(substr($bin, 28), 'aes-256-gcm', links_key(), OPENSSL_RAW_DATA, substr($bin, 0, 12), substr($bin, 12, 16));
+    return $p === false ? null : $p;
+}
+// Finner planleggerkontoen ved å spørre kontoserveren med samme innloggingscookie. Ingen egen innlogging her.
+function planner_account(): string {
+    $cookie = $_SERVER['HTTP_COOKIE'] ?? '';
+    if ($cookie === '') fail(401, 'Logg inn som planlegger først.');
+    $ch = curl_init('https://egenstemme.no/api/me');
+    curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_HTTPHEADER => ['Cookie: ' . $cookie, 'X-Dagsplan: 1', 'Accept: application/json'], CURLOPT_TIMEOUT => 10]);
+    $res = curl_exec($ch); $code = (int)curl_getinfo($ch, CURLINFO_RESPONSE_CODE); curl_close($ch);
+    $me = is_string($res) ? json_decode($res, true) : null;
+    if ($code !== 200 || !is_array($me) || !is_string($me['username'] ?? null) || $me['username'] === '') fail(401, 'Logg inn som planlegger først.');
+    return h('planner:' . strtolower($me['username']));
+}
+if ($a === 'links' && in_array($method, ['GET', 'POST'], true)) {
+    $db->exec('CREATE TABLE IF NOT EXISTS planner_links(account TEXT PRIMARY KEY, ct TEXT NOT NULL, updated INTEGER NOT NULL)');
+    $acc = planner_account();
+    if ($method === 'GET') {
+        $row = q($db, 'SELECT ct FROM planner_links WHERE account=?', [$acc])->fetch();
+        if (!$row) out(200, ['links' => null]);
+        $plain = links_dec((string)$row['ct']);
+        if ($plain === null) fail(500, 'Kunne ikke lese koblingene.');
+        out(200, ['links' => json_decode($plain, true) ?: []]);
+    }
+    $list = $data['links'] ?? null;
+    if (!is_array($list) || count($list) > 200) fail(400, 'Ugyldig liste.');
+    foreach ($list as $l) { if (!is_array($l) || !is_string($l['spaceId'] ?? null) || strlen($l['spaceId']) > 100) fail(400, 'Ugyldig kobling.'); }
+    $ct = links_enc(json_encode($list, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+    q($db, 'INSERT INTO planner_links(account, ct, updated) VALUES (?,?,?) ON CONFLICT(account) DO UPDATE SET ct=excluded.ct, updated=excluded.updated', [$acc, $ct, time()]);
+    out(200, ['ok' => true]);
+}
+
 // Helse: brukes av appen for å se om serveren finnes
 if ($a === 'health') out(200, ['ok' => true, 'service' => 'egenstemme-share', 'version' => 1]);
 

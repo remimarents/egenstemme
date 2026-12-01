@@ -36,6 +36,27 @@ export async function removeLink(spaceId) {
   await new Promise((res) => { const r = indexedDB.deleteDatabase(`egenstemme-h-${spaceId}`); r.onsuccess = r.onerror = r.onblocked = () => res(); });
 }
 
+// ---------- Planleggerkoblinger på serveren ----------
+// Koblingene ligger på serveren under planleggerens konto, så de finnes i alle nettlesere.
+// Nettleseren har bare en kopi. Serveren kan lese dem (se server/index.php).
+export async function pullPlannerLinks(account) {
+  const base = shareApiBase(); if (!base || !account) return;
+  try {
+    const res = await fetch(`${base}?a=links`, { cache: 'no-store', credentials: 'same-origin' });
+    if (!res.ok) return; // ikke innlogget eller ikke oppsatt: bruk kopien i nettleseren
+    const { links: remote } = await res.json();
+    if (remote == null) { await pushPlannerLinks(account); return; } // første gang: kopier lokale koblinger opp
+    saveLinks([...links().filter((l) => l.account && l.account !== account), ...remote.map((l) => ({ ...l, account }))]);
+  } catch { /* uten nett: bruk kopien i nettleseren */ }
+}
+export async function pushPlannerLinks(account) {
+  const base = shareApiBase(); if (!base || !account) return;
+  const mine = links().filter((l) => !l.account || l.account === account).map((l) => ({ ...l, account }));
+  try {
+    await fetch(`${base}?a=links`, { method: 'POST', cache: 'no-store', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ links: mine }) });
+  } catch { /* prøves igjen ved neste endring */ }
+}
+
 // ---------- API ----------
 async function api(action, { method = 'GET', body, token, base, query = '' } = {}) {
   const url = `${base || ctx?.api}?a=${action}${query}`;

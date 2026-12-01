@@ -44,6 +44,6 @@ Før det: talebrettet oppfører seg som før, og planleggerdelen viser at koblin
 - `js/app.js`, `js/adult.js`: `?planlegger`-snarveien er fjernet.
 
 ## Senere (ikke med nå)
-1. **Brukere følger kontoen, ikke enheten.** I dag lagres koblingen (med nøkkelen) bare på enheten der planleggeren koblet til. For å få den på flere enheter må nøkkelen pakkes inn med en nøkkel avledet fra planleggerens passord og lagres på serveren. Det krever endring i kontoserveren.
+1. **Brukere følger kontoen, ikke enheten. (Gjort.)** Koblingene (inkl. romnøkler) lagres på serveren under planleggerens konto, kryptert med en serverhemmelighet (`/var/lib/egenstemme/planner-links.key`). Nettleseren har bare en kopi. **Konsekvens:** serveren kan lese koblingene, og dermed kan den også lese tavla. Det er et valg gjort for at planleggeren kan bruke en annen nettleser uten å koble til på nytt. Endepunktet er `?a=links` i `server/index.php`. Kontoen bekreftes ved å spørre `/api/me` med innloggingscookien.
 2. **Serveren sjekker kontoen.** Innloggingen styrer i dag hvem som kommer inn i planleggerdelen. Selve tilgangen til tavla er sikret med engangskoden og krypteringen, ikke av kontoen.
 3. **Dagsplaner fra Min Dagsplan på tavla**, med de samme symbolene.
