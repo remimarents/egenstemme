@@ -67,7 +67,7 @@ export function loginForm(onSignedIn, { register = false } = {}) {
     toggle.textContent = registering ? 'Har du konto? Logg inn' : 'Opprett en konto';
     nameField.hidden = !registering;
     pass.autocomplete = registering ? 'new-password' : 'current-password';
-    pass.minLength = registering ? 10 : 1;
+    pass.minLength = registering ? 6 : 1;
     status.textContent = '';
   } }, 'Opprett en konto');
   return h('form', { class: 'account-form', onsubmit: async (e) => {

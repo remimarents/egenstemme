@@ -25,21 +25,108 @@ async function whoAmI() {
 
 async function boot() {
   const { me, offline } = await whoAmI();
-  if (me) return showHome(me);
+  if (me) return route(me);
   if (offline) return showHome(null, { offline: true });
   showLogin();
 }
 
 function head(me) {
   return h('header', { class: 'pl-head' },
-    h('div', {}, h('h1', {}, 'EgenStemme Planlegger'),
-      me ? h('div', { class: 'who' }, 'Innlogget som ', h('strong', {}, me.name || me.username)) : null),
-    me ? h('div', { class: 'row wrap' },
-      me.isAdmin ? h('a', { class: 'btn', href: '/konto/admin.html' }, 'Admin: kontoer') : null,
+    h('div', {}, h('h1', {}, 'EgenStemme Planlegger')),
+    me ? h('div', { class: 'row wrap pl-who' },
+      h('strong', {}, me.name || me.username),
       h('button', { class: 'btn', onclick: async () => {
         try { await api('logout', {}); } catch { /* */ }
         toast('Logget ut.'); showLogin();
       } }, 'Logg ut')) : null);
+}
+
+// Etter innlogging: nytt engangspassord må velges først. Ellers vises planleggersiden.
+function route(me) {
+  if (me.mustChange) return showChangePassword(me);
+  return showHome(me);
+}
+
+function showChangePassword(me) {
+  const cur = h('input', { class: 'input big', type: 'password', autocomplete: 'current-password', maxlength: '256', 'aria-label': 'Engangspassord' });
+  const p1 = h('input', { class: 'input big', type: 'password', autocomplete: 'new-password', maxlength: '256', minlength: '6', 'aria-label': 'Nytt passord' });
+  const p2 = h('input', { class: 'input big', type: 'password', autocomplete: 'new-password', maxlength: '256', minlength: '6', 'aria-label': 'Gjenta passord' });
+  const msg = h('p', { class: 'muted', role: 'status' });
+  const btn = h('button', { class: 'btn primary big', type: 'button', onclick: async () => {
+    if (p1.value.length < 6) { msg.textContent = 'Passordet må ha minst 6 tegn.'; return; }
+    if (p1.value !== p2.value) { msg.textContent = 'Passordene er ikke like.'; return; }
+    btn.disabled = true; msg.textContent = 'Lagrer …';
+    try { await api('password', { current: cur.value, password: p1.value }); toast('Passordet er byttet.'); showHome(await api('me')); }
+    catch (err) { msg.textContent = err.message; btn.disabled = false; }
+  } }, 'Lagre passord');
+  show(head(me),
+    h('section', { class: 'pl-card' },
+      h('h2', {}, 'Velg ditt eget passord'),
+      h('p', {}, 'Du har logget inn med engangspassordet fra e-posten. Velg et eget passord før du går videre. Det må være minst 6 tegn.'),
+      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Engangspassord fra e-posten'), cur),
+      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Nytt passord'), p1),
+      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Gjenta nytt passord'), p2),
+      btn, msg));
+}
+
+// Administrasjon av planleggerkontoer. Vises bare for administratoren (remimarents).
+function adminSection() {
+  const box = h('div', {});
+  const newName = h('input', { class: 'input', placeholder: 'Navn', maxlength: '80', 'aria-label': 'Navn på ny planlegger' });
+  const newMail = h('input', { class: 'input', type: 'email', placeholder: 'E-post (brukernavn)', autocomplete: 'off', 'aria-label': 'E-post til ny planlegger' });
+  const createMsg = h('p', { class: 'muted', role: 'status' });
+  const paint = async () => {
+    let users = [];
+    try { users = (await api('admin/users')).users.filter((u) => !u.isAdmin); }
+    catch (err) { box.replaceChildren(h('p', { class: 'banner warn' }, err.message)); return; }
+    const rows = users.length ? users.map((u) => {
+      const row = h('div', { class: 'pl-user' },
+        h('span', { class: 'name' }, u.name || u.username, h('br'), h('span', { class: 'role' }, u.email || u.username)),
+        h('button', { class: 'btn', onclick: () => editRow(u) }, 'Endre'),
+        h('button', { class: 'btn', onclick: async () => {
+          try { await api('admin/planners/invite', { id: u.id }); toast('Ny invitasjon er sendt i kø.'); }
+          catch (err) { toast(err.message); }
+        } }, 'Send invitasjon på nytt'),
+        h('button', { class: 'btn danger', onclick: async () => {
+          if (!(await confirmDialog(`Slette «${u.name || u.username}»? Kontoen forsvinner.`, { ok: 'Slett', danger: true }))) return;
+          try { await api('admin/users/delete', { id: u.id }); toast('Slettet.'); paint(); } catch (err) { toast(err.message); }
+        } }, 'Slett'));
+      return row;
+    }) : [h('p', { class: 'muted' }, 'Ingen planleggere ennå.')];
+    box.replaceChildren(...rows);
+  };
+  const editRow = (u) => {
+    const name = h('input', { class: 'input', value: u.name || '', maxlength: '80', 'aria-label': 'Navn' });
+    const mail = h('input', { class: 'input', type: 'email', value: u.email || '', 'aria-label': 'E-post' });
+    const msg = h('p', { class: 'muted', role: 'status' });
+    const save = async () => {
+      try {
+        await api('admin/users/update', { id: u.id, username: mail.value.trim(), name: name.value.trim(), email: mail.value.trim() });
+        toast('Lagret.'); paint();
+      } catch (err) { msg.textContent = err.message; }
+    };
+    box.replaceChildren(h('div', { class: 'pl-user' },
+      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn'), name),
+      h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'E-post (brukernavn)'), mail),
+      h('div', { class: 'row wrap' }, h('button', { class: 'btn primary', onclick: save }, 'Lagre'), h('button', { class: 'btn', onclick: paint }, 'Avbryt')),
+      msg));
+  };
+  const create = h('button', { class: 'btn primary', type: 'button', onclick: async () => {
+    if (!newMail.value.trim()) { createMsg.textContent = 'Skriv e-postadressen først.'; return; }
+    create.disabled = true; createMsg.textContent = 'Oppretter …';
+    try {
+      await api('admin/planners', { email: newMail.value.trim(), name: newName.value.trim() });
+      newName.value = ''; newMail.value = ''; createMsg.textContent = 'Opprettet. Invitasjonen med engangspassord er sendt i kø.';
+      paint();
+    } catch (err) { createMsg.textContent = err.message; }
+    create.disabled = false;
+  } }, 'Opprett og send invitasjon');
+  paint();
+  return h('section', { class: 'pl-card' },
+    h('h2', {}, 'Planleggere (administrasjon)'),
+    h('p', { class: 'muted' }, 'Brukernavnet er e-postadressen. Startpassordet sendes i invitasjonen, og du kan aldri se det. Planleggeren må velge eget passord første gang.'),
+    h('div', { class: 'pl-add' }, h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn'), newName), h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'E-post'), newMail), create, createMsg),
+    box);
 }
 
 function showLogin() {
@@ -48,7 +135,7 @@ function showLogin() {
     h('section', { class: 'pl-card' },
       h('h2', {}, 'Logg inn'),
       h('p', {}, 'Samme konto som i Min Dagsplan. Har du ikke konto ennå, trykk «Opprett en konto».'),
-      loginForm((me) => showHome(me), { register: true }),
+      loginForm((me) => route(me), { register: true }),
       h('p', {}, h('a', { href: '/konto/glemt-passord.html' }, 'Glemt passord?'))),
     h('section', { class: 'pl-card' },
       h('h2', {}, 'Er du brukeren?'),
@@ -74,6 +161,7 @@ function showHome(me, { offline = false } = {}) {
     head(me),
     offline ? h('p', { class: 'banner warn' }, 'Ikke på nett. Du kan åpne brukere som er lagret på denne enheten, men ikke legge til nye.') : null,
     h('section', { class: 'pl-card' }, h('h2', {}, 'Mine brukere'), usersBox),
+    me?.isAdmin ? adminSection() : null,
     me ? h('section', { class: 'pl-card' },
       h('h2', {}, 'Legg til bruker'),
       shareOk ? addUserForm(me, paintUsers) : h('p', { class: 'banner warn' }, 'Kobling til brukere er ikke slått på ennå på denne adressen. Deling-API-et må settes opp først (se docs/DELING.md).')) : null,

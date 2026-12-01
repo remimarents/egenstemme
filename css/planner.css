@@ -23,3 +23,6 @@ a.btn { display: inline-flex; align-items: center; justify-content: center; text
 a.btn.primary { color: #fff; }
 .join-form video { width: 100%; max-width: 420px; border-radius: 12px; background: #000; }
 @media (max-width: 480px) { .pl-user .btn { flex: 1; } }
+
+/* Innlogget navn øverst til høyre */
+.pl-who { margin-left: auto; align-items: center; color: var(--ink); }
