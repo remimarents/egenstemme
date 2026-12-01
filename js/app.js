@@ -95,17 +95,6 @@ function activateCell(el) {
 }
 
 // ---------- Skjult hjørne (lang-trykk 2 s) ----------
-function attachCorner() {
-  const c = $('#corner');
-  let timer = null;
-  const start = (e) => { e.preventDefault(); c.classList.add('arming'); timer = setTimeout(() => { c.classList.remove('arming'); openAdultMenu(); }, 2000); };
-  const stop = () => { clearTimeout(timer); c.classList.remove('arming'); };
-  c.addEventListener('pointerdown', start);
-  c.addEventListener('pointerup', stop);
-  c.addEventListener('pointerleave', stop);
-  c.addEventListener('pointercancel', stop);
-}
-
 // ---------- Hovedrender ----------
 function renderAll() {
   setSpeechProfile(state.profile);
@@ -156,7 +145,6 @@ async function boot() {
   $('#btn-cards').addEventListener('click', () => { if (currentPage().id === 'minekort') goHome(); else { state.pageStack = ['home', 'minekort']; render(); } });
   $('#btn-phrases').addEventListener('click', () => { if (currentPage().id === 'fraser') goHome(); else { state.pageStack = ['home', 'fraser']; render(); } });
   $('#strip').addEventListener('click', speakStrip);
-  attachCorner();
   attachTouchGuard(gridEl(), {
     getSettings: () => (state.mode === 'edit' ? { holdMs: 0, onRelease: false, repeatMs: 0, ignoreMulti: true } : state.profile.touch),
     onActivate: activateCell,
