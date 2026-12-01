@@ -224,8 +224,22 @@ function showLogin() {
         h('p', {}, 'Talebrettet ligger på ', h('a', { href: '../', class: 'pl-link' }, 'egenstemme.no'), '. Planleggerdelen er for voksne som hjelper brukeren. ', h('a', { href: 'hjelp.html', class: 'pl-link' }, 'Hjelp og manual')))));
 }
 
+// Ny kode for en bruker som allerede er koblet til, for eksempel etter at lenken på denne enheten er borte.
+// Brukerens iPad skriver inn den nye koden (hold 2 sekunder øverst til venstre på tavla).
+async function relinkUser(l, me, paintUsers, relinkBox) {
+  const body = h('div', {});
+  const slot = h('div', { class: 'pl-pairing' },
+    h('h3', {}, `Koble «${l.name || 'brukeren'}» på nytt`),
+    h('p', { class: 'pl-small' }, 'På iPaden: hold fingeren 2 sekunder øverst til venstre på tavla, skriv inn koden og trykk Koble til.'),
+    body);
+  relinkBox.prepend(slot);
+  try { await showPairing({ me, name: l.name || 'Bruker', out: body, onDone: paintUsers }); }
+  catch (err) { body.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
+}
+
 function showHome(me, { offline = false } = {}) {
   const shareOk = !!shareApiBase();
+  const relinkBox = h('div', {});
   const usersBox = h('div', {});
   const paintUsers = () => {
     const now = myLinks(me);
@@ -235,6 +249,7 @@ function showHome(me, { offline = false } = {}) {
       h('div', { class: 'acts' },
         h('button', { class: 'btn primary', onclick: () => openBoard(l.spaceId) }, l.role === 'edit' ? 'Åpne tavla' : 'Se tavla'),
         l.role === 'edit' ? h('button', { class: 'btn', onclick: () => openBoard(l.spaceId, '&innst=1') }, 'Innstillinger') : null,
+        h('button', { class: 'btn', onclick: () => relinkUser(l, me, paintUsers, relinkBox) }, 'Koble på nytt'),
         h('button', { class: 'btn danger', onclick: async () => {
           if (!(await confirmDialog(`Fjerne «${l.name || 'brukeren'}» fra denne enheten? Kopien her slettes. Lag en ny QR-kode for å koble til igjen.`, { ok: 'Fjern', danger: true }))) return;
           await S.removeLink(l.spaceId); toast('Fjernet fra denne enheten.'); paintUsers();
@@ -248,7 +263,7 @@ function showHome(me, { offline = false } = {}) {
       offline ? h('p', { class: 'banner warn' }, 'Ikke på nett. Du kan åpne brukere som er lagret på denne enheten, men ikke legge til nye.') : null,
       section('Mine brukere', { icon: '👥', id: 'brukere',
         hint: ['Hver bruker er én iPad eller iPhone som viser tavla. «Åpne tavla» viser tavla med full meny. «Innstillinger» endrer stemme, berøring og nivå. «Fjern» kobler denne enheten fra brukeren.', h('br'), h('a', { href: 'hjelp.html#apne-tavla' }, 'Les mer i manualen')] },
-        usersBox),
+        relinkBox, usersBox),
       me?.isAdmin ? adminSection() : null,
       me ? section('Legg til bruker', { icon: '➕', id: 'legg-til',
         hint: ['Skriv et navn, trykk «Lag QR-kode», og koble til iPaden med de 8 sifrene. Koden gjelder i 100 minutter.', h('br'), h('a', { href: 'hjelp.html#koble-til' }, 'Trinn for trinn i manualen')] },

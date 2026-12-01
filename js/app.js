@@ -11,7 +11,7 @@ import { h, toast } from './ui.js';
 import { openAdultMenu, openSettings, runSetupWizard, backupReminder } from './adult.js';
 import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap, attachEditDrag } from './editor.js';
-import { shareBoot, startShare, askCode, setPendingKode } from './share.js'; // deling + kryptert sikkerhetskopi
+import { shareBoot, startShare, askCode, setPendingKode, tryAcceptCode } from './share.js'; // deling + kryptert sikkerhetskopi
 import { formsFor, openForms } from './forms.js';
 import { isDemo, showDemoIntro, attachDemoGuard } from './demo.js';
 const DEMO = isDemo();
@@ -97,6 +97,22 @@ function activateCell(el) {
 }
 
 // ---------- Skjult hjørne (lang-trykk 2 s) ----------
+// Hold fingeren 2 sekunder øverst til venstre for å skrive inn en ny kode fra planleggeren.
+// Brukes når planleggeren kobler seg til på nytt. Ingen PIN-kode.
+function attachRelinkCorner() {
+  const el = h('div', { id: 'relink-corner', 'aria-hidden': 'true' });
+  Object.assign(el.style, { position: 'fixed', left: '0', top: '0', width: '90px', height: '90px', zIndex: '5', touchAction: 'none' });
+  let timer = null;
+  const cancel = () => { clearTimeout(timer); timer = null; };
+  el.addEventListener('pointerdown', () => {
+    cancel();
+    timer = setTimeout(async () => { timer = null; await tryAcceptCode(await askCode()); }, 2000);
+  });
+  el.addEventListener('pointerup', cancel);
+  el.addEventListener('pointerleave', cancel);
+  el.addEventListener('pointercancel', cancel);
+  document.body.append(el);
+}
 // ---------- Hovedrender ----------
 function renderAll() {
   setSpeechProfile(state.profile);
@@ -161,6 +177,7 @@ async function boot() {
     onActivate: activateCell,
   });
   attachEditDrag(gridEl());
+  if (!DEMO) attachRelinkCorner();
   render();
   if (DEMO) { showDemoIntro(); attachDemoGuard($('#grid')); }
   else startShare();

@@ -93,7 +93,7 @@ export async function startShare() {
 }
 
 // Godtar koden fra QR-koden. Markeres bare når det lykkes, så en mislykket kode kan prøves igjen.
-async function tryAcceptCode(code) {
+export async function tryAcceptCode(code) {
   const mark = 'es-kode-forsokt-' + code.toUpperCase().replace(/[^0-9A-Z]/g, '');
   try {
     await S.acceptCode(code, 'edit');
