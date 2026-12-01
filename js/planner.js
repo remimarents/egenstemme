@@ -88,24 +88,32 @@ function showChangePassword(me) {
 }
 
 const ACCESS_OPTIONS = [['egenstemme', 'EgenStemme'], ['mindagsplan', 'Min Dagsplan'], ['both', 'Begge'], ['none', 'Ingen']];
-// Radioknapper for hvilke systemer kontoen har tilgang til. onPick(v) returnerer true når lagringen lykkes.
-function accessRadios(name, current, onPick) {
-  const group = h('div', { class: 'access-radios', role: 'radiogroup', 'aria-label': 'Tilgang' });
-  let value = current || 'both';
-  const inputs = [];
-  const labels = ACCESS_OPTIONS.map(([v, label]) => {
-    const input = h('input', { type: 'radio', name, value: v });
-    input.checked = value === v;
-    input.addEventListener('change', async () => {
-      const ok = await onPick(v);
-      if (ok) value = v;
-      else inputs.forEach((i) => { i.checked = i.value === value; });
-    });
-    inputs.push(input);
-    return h('label', {}, input, ` ${label}`);
-  });
-  group.append(...labels);
-  return group;
+// Avkrysningsbokser for tilgang: EgenStemme og Min Dagsplan. Begge av = Ingen, begge på = Begge.
+// onPick(v) returnerer true når lagringen lykkes. Ved feil går boksene tilbake.
+function accessBoxes(current, onPick) {
+  const wrap = h('div', { class: 'access-radios', 'aria-label': 'Tilgang' });
+  const state = { egenstemme: current === 'egenstemme' || current === 'both', mindagsplan: current === 'mindagsplan' || current === 'both' };
+  const boxes = {};
+  const valueOf = () => {
+    const e = boxes.egenstemme.checked, m = boxes.mindagsplan.checked;
+    return e && m ? 'both' : e ? 'egenstemme' : m ? 'mindagsplan' : 'none';
+  };
+  const onChange = async () => {
+    const v = valueOf();
+    for (const x of Object.values(boxes)) x.disabled = true;
+    const ok = await onPick(v);
+    if (ok) { state.egenstemme = boxes.egenstemme.checked; state.mindagsplan = boxes.mindagsplan.checked; }
+    else { boxes.egenstemme.checked = state.egenstemme; boxes.mindagsplan.checked = state.mindagsplan; }
+    for (const x of Object.values(boxes)) x.disabled = false;
+  };
+  for (const [key, label] of [['egenstemme', 'EgenStemme'], ['mindagsplan', 'Min Dagsplan']]) {
+    const input = h('input', { type: 'checkbox' });
+    input.checked = state[key];
+    input.addEventListener('change', onChange);
+    boxes[key] = input;
+    wrap.append(h('label', {}, input, ` ${label}`));
+  }
+  return wrap;
 }
 
 // Administrasjon av planleggerkontoer. Vises bare for administratoren (remimarents).
@@ -114,7 +122,7 @@ function adminSection() {
   const newName = h('input', { class: 'input', placeholder: 'Navn', maxlength: '80', 'aria-label': 'Navn på ny planlegger' });
   const newMail = h('input', { class: 'input', type: 'email', placeholder: 'E-post (brukernavn)', autocomplete: 'off', 'aria-label': 'E-post til ny planlegger' });
   let newAccess = 'egenstemme';
-  const newAccessSeg = accessRadios('access-new', newAccess, async (v) => { newAccess = v; return true; });
+  const newAccessSeg = accessBoxes(newAccess, async (v) => { newAccess = v; return true; });
   const createMsg = h('p', { class: 'muted', role: 'status' });
   const paint = async () => {
     let users = [];
@@ -123,7 +131,7 @@ function adminSection() {
     const rows = users.length ? users.map((u) => {
       const row = h('div', { class: 'pl-user' },
         h('span', { class: 'name' }, u.name || u.username, h('br'), h('span', { class: 'role' }, u.email || u.username)),
-        accessRadios(`access-${u.id}`, u.access, async (v) => {
+        accessBoxes(u.access, async (v) => {
           try { await api('admin/users/access', { id: u.id, access: v }); toast('Tilgang oppdatert.'); u.access = v; return true; }
           catch (err) { toast(err.message); return false; }
         }),
