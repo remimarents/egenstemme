@@ -11,8 +11,6 @@ import * as C from './share-crypto.js';
 import { qrcode } from '../vendor/qrcode/qrcode.mjs';
 
 const root = document.getElementById('planner');
-// Brukere får kodenavn, ikke reelle navn: én bokstav og 1–3 sifre, f.eks. S1, m2, f3.
-const CODE_NAME = /^[A-Za-zÆØÅæøå]\d{1,3}$/;
 const show = (...kids) => root.replaceChildren(...kids.filter(Boolean));
 const ROLE_NAME = { edit: 'Kan redigere', view: 'Kan se' };
 
@@ -230,19 +228,22 @@ function showHome(me, { offline = false } = {}) {
 }
 
 // Planleggeren skriver inn navnet på brukeren og viser QR-koden. Brukerens iPad skanner den. Planleggerdelen venter og kobler seg til selv.
+// Hver QR-kode får sin egen rute under knappen, så du kan lage flere brukere etter hverandre uten å vente på den forrige.
 function addUserForm(me, paintUsers) {
-  const nameIn = h('input', { class: 'input big', placeholder: 'f.eks. S1, m2 eller f3', autocomplete: 'off', maxlength: '4', 'aria-label': 'Kodenavn på brukeren' });
-  const out = h('div', {});
+  const nameIn = h('input', { class: 'input big', placeholder: 'f.eks. Emma, Ole eller S1', autocomplete: 'off', maxlength: '40', 'aria-label': 'Navn på brukeren' });
+  const out = h('div', { class: 'pl-pairings' });
   const btn = h('button', { class: 'btn primary big', type: 'button', onclick: async () => {
     const name = nameIn.value.trim();
-    if (!CODE_NAME.test(name)) { toast('Bruk et kodenavn: én bokstav og 1–3 sifre, f.eks. S1, m2 eller f3.'); return; }
-    btn.disabled = true;
-    try { await showPairing({ me, name, out, onDone: paintUsers }); } catch (err) { out.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
-    btn.disabled = false;
+    if (!name) { toast('Skriv inn et navn på brukeren først.'); return; }
+    nameIn.value = '';
+    nameIn.focus();
+    const slot = h('div', { class: 'pl-pairing' });
+    out.prepend(slot);
+    try { await showPairing({ me, name, out: slot, onDone: paintUsers }); } catch (err) { slot.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
   } }, 'Lag QR-kode');
   return h('div', { class: 'pl-add' },
-    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Kodenavn (ikke reelt navn)'), nameIn),
-    helpBox('Skriv inn et kodenavn, f.eks. S1 eller m2, og trykk «Lag QR-kode». På brukerens iPad: åpne kamera-appen og scann koden. Trykk Del i Safari, velg «Legg til på Hjem-skjerm» og åpne EgenStemme derfra. Der kobles den til. Koden gjelder i 100 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.'),
+    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn på brukeren'), nameIn),
+    helpBox('Skriv inn navnet, f.eks. Emma eller Ole, og trykk «Lag QR-kode». På brukerens iPad: åpne kamera-appen og scann koden. Trykk Del i Safari, velg «Legg til på Hjem-skjerm» og åpne EgenStemme derfra. Der kobles den til. Koden gjelder i 100 minutter og kan brukes én gang. Vil du legge til flere brukere, skriv neste navn og trykk knappen igjen. Hold siden åpen til hver iPad er koblet til.'),
     btn, out);
 }
 
