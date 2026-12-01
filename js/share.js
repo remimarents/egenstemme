@@ -63,11 +63,25 @@ export async function startShare() {
   if (S.isHelper()) { renderHelperBar(); S.onStatus(renderHelperBar); pendingKode = null; return; }
   if (sharingAvailable()) await S.startOwner();
   if (pendingKode) {
-    const code = pendingKode; pendingKode = null;
-    // Markeres før forsøket, så samme lenke ikke prøves på nytt ved hver åpning
-    try { localStorage.setItem('es-kode-forsokt-' + code.toUpperCase().replace(/[^0-9A-Z]/g, ''), '1'); } catch { /* */ }
-    try { await S.acceptCode(code, 'edit'); toast('Planleggeren er koblet til. Planleggeren kan nå åpne tavla.'); }
-    catch (err) { toast(err.message); }
+    await tryAcceptCode(pendingKode); pendingKode = null;
+  }
+}
+
+// Godtar koden fra QR-koden. Markeres bare når det lykkes, så en mislykket kode kan prøves igjen.
+async function tryAcceptCode(code) {
+  const mark = 'es-kode-forsokt-' + code.toUpperCase().replace(/[^0-9A-Z]/g, '');
+  try {
+    await S.acceptCode(code, 'edit');
+    try { localStorage.setItem(mark, '1'); } catch { /* */ }
+    closePanel();
+    toast('Planleggeren er koblet til. Planleggeren kan nå åpne tavla.');
+  } catch (err) {
+    // Feilen blir stående på skjermen (ikke bare en toast som forsvinner), og «Prøv igjen» sender koden på nytt.
+    openPanel('Kobling til planlegger', h('div', {},
+      h('p', {}, 'Planleggeren ble ikke koblet til ennå.'),
+      h('p', { class: 'banner warn' }, err.message),
+      h('p', { class: 'muted' }, 'Sjekk at oppsettet på denne enheten har Planleggere slått på (Voksenmeny → Planleggere → På), og prøv igjen.'),
+      h('button', { class: 'btn primary', onclick: () => tryAcceptCode(code) }, 'Prøv igjen')));
   }
 }
 
