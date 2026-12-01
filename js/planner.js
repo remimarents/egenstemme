@@ -88,17 +88,24 @@ function showChangePassword(me) {
 }
 
 const ACCESS_OPTIONS = [['egenstemme', 'EgenStemme'], ['mindagsplan', 'Min Dagsplan'], ['both', 'Begge'], ['none', 'Ingen']];
-// Valg for hvilke systemer kontoen har tilgang til. onPick(v) kalles når valget endres.
-function accessSeg(current, onPick) {
-  const seg = h('div', { class: 'seg small' });
+// Radioknapper for hvilke systemer kontoen har tilgang til. onPick(v) returnerer true når lagringen lykkes.
+function accessRadios(name, current, onPick) {
+  const group = h('div', { class: 'access-radios', role: 'radiogroup', 'aria-label': 'Tilgang' });
   let value = current || 'both';
-  const paint = () => seg.replaceChildren(...ACCESS_OPTIONS.map(([v, label]) => h('button', { class: `seg-btn${value === v ? ' on' : ''}`, type: 'button', onclick: async () => {
-    if (value === v) return;
-    const ok = await onPick(v);
-    if (ok) { value = v; paint(); }
-  } }, label)));
-  paint();
-  return seg;
+  const inputs = [];
+  const labels = ACCESS_OPTIONS.map(([v, label]) => {
+    const input = h('input', { type: 'radio', name, value: v });
+    input.checked = value === v;
+    input.addEventListener('change', async () => {
+      const ok = await onPick(v);
+      if (ok) value = v;
+      else inputs.forEach((i) => { i.checked = i.value === value; });
+    });
+    inputs.push(input);
+    return h('label', {}, input, ` ${label}`);
+  });
+  group.append(...labels);
+  return group;
 }
 
 // Administrasjon av planleggerkontoer. Vises bare for administratoren (remimarents).
@@ -107,7 +114,7 @@ function adminSection() {
   const newName = h('input', { class: 'input', placeholder: 'Navn', maxlength: '80', 'aria-label': 'Navn på ny planlegger' });
   const newMail = h('input', { class: 'input', type: 'email', placeholder: 'E-post (brukernavn)', autocomplete: 'off', 'aria-label': 'E-post til ny planlegger' });
   let newAccess = 'egenstemme';
-  const newAccessSeg = accessSeg(newAccess, async (v) => { newAccess = v; return true; });
+  const newAccessSeg = accessRadios('access-new', newAccess, async (v) => { newAccess = v; return true; });
   const createMsg = h('p', { class: 'muted', role: 'status' });
   const paint = async () => {
     let users = [];
@@ -116,7 +123,7 @@ function adminSection() {
     const rows = users.length ? users.map((u) => {
       const row = h('div', { class: 'pl-user' },
         h('span', { class: 'name' }, u.name || u.username, h('br'), h('span', { class: 'role' }, u.email || u.username)),
-        accessSeg(u.access, async (v) => {
+        accessRadios(`access-${u.id}`, u.access, async (v) => {
           try { await api('admin/users/access', { id: u.id, access: v }); toast('Tilgang oppdatert.'); u.access = v; return true; }
           catch (err) { toast(err.message); return false; }
         }),

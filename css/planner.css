@@ -26,3 +26,8 @@ a.btn.primary { color: #fff; }
 
 /* Innlogget navn øverst til høyre */
 .pl-who { margin-left: auto; align-items: center; color: var(--ink); }
+
+/* Tilgang: radioknapper */
+.access-radios { display: flex; flex-wrap: wrap; gap: 8px; }
+.access-radios label { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-weight: 600; cursor: pointer; }
+.access-radios input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0; }
