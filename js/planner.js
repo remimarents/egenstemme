@@ -243,12 +243,17 @@ function addUserForm(me, paintUsers) {
     btn.disabled = false;
   } }, 'Lag QR-kode');
   return h('div', { class: 'pl-add' },
-    h('ol', { class: 'pl-steps' },
-      h('li', {}, 'Skriv inn et kodenavn for iPaden, f.eks. S1, m2 eller f3. Bruk ikke reelle navn. Trykk «Lag QR-kode».'),
-      h('li', {}, 'På brukerens iPad: åpne kamera-appen og scann QR-koden. Siden åpnes i Safari. Trykk Del → «Legg til på Hjem-skjerm», og åpne EgenStemme fra Hjem-skjermen. Der kobles den til.'),
-      h('li', {}, 'Koden gjelder i 100 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.')),
     h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Kodenavn (ikke reelt navn)'), nameIn),
+    helpBox('Skriv inn et kodenavn, f.eks. S1 eller m2, og trykk «Lag QR-kode». På brukerens iPad: åpne kamera-appen og scann koden. Trykk Del i Safari, velg «Legg til på Hjem-skjerm» og åpne EgenStemme derfra. Der kobles den til. Koden gjelder i 100 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.'),
     btn, out);
+}
+
+// Forklaring skjult bak et spørsmålstegn
+function helpBox(text) {
+  const box = h('p', { class: 'muted' }, text);
+  box.hidden = true;
+  const btn = h('button', { class: 'btn ghost small', type: 'button', 'aria-label': 'Vis hjelp', onclick: () => { box.hidden = !box.hidden; } }, '?');
+  return h('div', { class: 'help-box' }, btn, box);
 }
 
 async function showPairing({ me, name, out, onDone }) {
