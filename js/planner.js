@@ -9,6 +9,7 @@ import { shareApiBase } from './config.js';
 import * as S from './sync.js';
 import * as C from './share-crypto.js';
 import { qrcode } from '../vendor/qrcode/qrcode.mjs';
+import { markEl } from './brand.js';
 
 const root = document.getElementById('planner');
 const show = (...kids) => root.replaceChildren(...kids.filter(Boolean));
@@ -38,22 +39,47 @@ async function boot() {
 }
 
 function showEnded(text) {
-  show(
-    h('header', { class: 'pl-head' }, h('div', {}, h('h1', {}, h('a', { href: '../', class: 'pl-home' }, 'EgenStemme Planlegger')))),
+  show(head(null),
     h('section', { class: 'pl-card' }, h('h2', {}, 'Ikke innlogget'), h('p', {}, text)));
 }
 
+// Topplinjen: logo, innlogget bruker, hjelp og logg ut.
 function head(me) {
-  return h('header', { class: 'pl-head' },
-    h('div', {}, h('h1', {}, h('a', { href: '../', class: 'pl-home' }, 'EgenStemme Planlegger'))),
-    me ? h('div', { class: 'row wrap pl-who' },
-      h('strong', {}, me.name || me.username),
-      h('button', { class: 'btn', onclick: async () => {
-        // Logg ut og gå til forsiden på EgenStemme
-        try { await api('logout', {}); } catch { /* */ }
-        setAsToken('');
-        location.href = new URL('../', location.href).href;
-      } }, 'Logg ut')) : null);
+  const logout = async () => {
+    // Logg ut og gå til forsiden på EgenStemme
+    try { await api('logout', {}); } catch { /* */ }
+    setAsToken('');
+    location.href = new URL('../', location.href).href;
+  };
+  return h('header', { class: 'pl-top' },
+    h('div', { class: 'pl-top-row' },
+      h('a', { href: '../', class: 'pl-brand' }, markEl({ size: 44 }), h('span', {}, h('strong', {}, 'EgenStemme'), h('small', {}, 'Planlegger'))),
+      me ? h('div', { class: 'pl-who' }, h('span', {}, 'Innlogget som ', h('strong', {}, me.name || me.username))) : null),
+    h('div', { class: 'pl-top-row' },
+      h('nav', { class: 'pl-nav', 'aria-label': 'Meny' },
+        h('a', { href: 'hjelp.html' }, '❔ Hjelp og manual'),
+        me ? h('button', { type: 'button', onclick: logout }, 'Logg ut') : null)));
+}
+
+// Kortseksjon med tittel, ikon og et valgfritt spørsmålstegn som viser hjelp.
+// hint: tekst eller elementer. Vises bare når brukeren trykker på spørsmålstegnet.
+function section(title, { icon = '', hint = null, lead = '', id = '' } = {}, ...kids) {
+  let hintBtn = null; let hintBox = null;
+  if (hint) {
+    hintBox = h('div', { class: 'pl-hint-text' }, ...[].concat(hint));
+    hintBox.hidden = true;
+    hintBtn = h('button', { class: 'pl-hint-btn', type: 'button', 'aria-label': `Hjelp: ${title}`, 'aria-expanded': 'false', onclick: () => {
+      hintBox.hidden = !hintBox.hidden;
+      hintBtn.setAttribute('aria-expanded', String(!hintBox.hidden));
+    } }, '?');
+  }
+  return h('section', { class: 'pl-card', id: id || undefined },
+    h('div', { class: 'pl-card-head' },
+      h('h2', {}, icon ? h('span', { class: 'pl-ico', 'aria-hidden': 'true' }, icon) : null, title),
+      hintBtn),
+    hintBox,
+    lead ? h('p', { class: 'pl-lead' }, lead) : null,
+    ...kids);
 }
 
 // Etter innlogging: nytt engangspassord må velges først. Ellers vises planleggersiden.
@@ -190,14 +216,12 @@ function adminSection() {
 function showLogin() {
   show(
     head(null),
-    h('section', { class: 'pl-card' },
-      h('h2', {}, 'Logg inn'),
-      h('p', {}, 'Samme konto som i Min Dagsplan. Har du ikke konto ennå, trykk «Opprett en konto».'),
-      loginForm((me) => route(me), { register: true }),
-      h('p', {}, h('a', { href: '/konto/glemt-passord.html', class: 'pl-link' }, 'Glemt passord?'))),
-    h('section', { class: 'pl-card' },
-      h('h2', {}, 'Er du brukeren?'),
-      h('p', {}, 'Talebrettet ligger på ', h('a', { href: '../' }, 'egenstemme.no'), '. Planleggerdelen er for voksne som hjelper brukeren.')));
+    h('div', { class: 'pl-body' },
+      section('Logg inn', { icon: '🔐', hint: ['Samme konto som i Min Dagsplan. Har du ikke konto ennå, trykk «Opprett en konto».', h('br'), h('a', { href: 'hjelp.html#logg-inn' }, 'Les mer i manualen')] },
+        loginForm((me) => route(me), { register: true }),
+        h('p', {}, h('a', { href: '/konto/glemt-passord.html', class: 'pl-link' }, 'Glemt passord?'))),
+      section('Er du brukeren?', { icon: '💬' },
+        h('p', {}, 'Talebrettet ligger på ', h('a', { href: '../', class: 'pl-link' }, 'egenstemme.no'), '. Planleggerdelen er for voksne som hjelper brukeren. ', h('a', { href: 'hjelp.html', class: 'pl-link' }, 'Hjelp og manual')))));
 }
 
 function showHome(me, { offline = false } = {}) {
@@ -206,55 +230,52 @@ function showHome(me, { offline = false } = {}) {
   const paintUsers = () => {
     const now = myLinks(me);
     usersBox.replaceChildren(...(now.length ? now.map((l) => h('div', { class: 'pl-user' },
-      h('span', { class: 'name' }, l.name || 'Bruker', h('br'), h('span', { class: 'role' }, ROLE_NAME[l.role] || '')),
-      h('button', { class: 'btn primary', onclick: () => openBoard(l.spaceId) }, l.role === 'edit' ? 'Åpne tavla' : 'Se tavla'),
-      l.role === 'edit' ? h('button', { class: 'btn', onclick: () => openBoard(l.spaceId, '&innst=1') }, 'Innstillinger') : null,
-      h('button', { class: 'btn ghost', onclick: async () => {
-        if (!(await confirmDialog(`Fjerne «${l.name || 'brukeren'}» fra denne enheten? Kopien her slettes. Lag en ny QR-kode for å koble til igjen.`, { ok: 'Fjern', danger: true }))) return;
-        await S.removeLink(l.spaceId); toast('Fjernet fra denne enheten.'); paintUsers();
-      } }, 'Fjern'))) : [h('p', { class: 'muted' }, 'Ingen brukere ennå. Legg til den første under.')]));
+      h('div', { class: 'name' }, l.name || 'Bruker',
+        h('span', { class: `pl-pill ${l.role === 'edit' ? 'ok' : 'view'}` }, l.role === 'edit' ? '✓ Kan redigere' : 'Kan se')),
+      h('div', { class: 'acts' },
+        h('button', { class: 'btn primary', onclick: () => openBoard(l.spaceId) }, l.role === 'edit' ? 'Åpne tavla' : 'Se tavla'),
+        l.role === 'edit' ? h('button', { class: 'btn', onclick: () => openBoard(l.spaceId, '&innst=1') }, 'Innstillinger') : null,
+        h('button', { class: 'btn danger', onclick: async () => {
+          if (!(await confirmDialog(`Fjerne «${l.name || 'brukeren'}» fra denne enheten? Kopien her slettes. Lag en ny QR-kode for å koble til igjen.`, { ok: 'Fjern', danger: true }))) return;
+          await S.removeLink(l.spaceId); toast('Fjernet fra denne enheten.'); paintUsers();
+        } }, 'Fjern')))) : [h('div', { class: 'pl-empty' }, 'Ingen brukere ennå. Legg til den første under «Legg til bruker».')]));
   };
   paintUsers();
 
   show(
     head(me),
-    offline ? h('p', { class: 'banner warn' }, 'Ikke på nett. Du kan åpne brukere som er lagret på denne enheten, men ikke legge til nye.') : null,
-    h('section', { class: 'pl-card' }, h('h2', {}, 'Mine brukere'), usersBox),
-    me?.isAdmin ? adminSection() : null,
-    me ? h('section', { class: 'pl-card' },
-      h('h2', {}, 'Legg til bruker'),
-      shareOk ? addUserForm(me, paintUsers) : h('p', { class: 'banner warn' }, 'Kobling til brukere er ikke slått på ennå på denne adressen. Deling-API-et må settes opp først (se docs/DELING.md).')) : null,
-    h('section', { class: 'pl-card' },
-      h('h2', {}, 'Slik er det bygd'),
-      h('p', { class: 'muted' }, 'Tavla, bilder og opptak krypteres på enhetene. Serveren ser bare chiffertekst. Nøkkelen pakkes inn på brukerens iPad og lagres bare på enhetene som er koblet til. Brukerens iPad kan når som helst fjerne tilgangen.')));
+    h('div', { class: 'pl-body' },
+      offline ? h('p', { class: 'banner warn' }, 'Ikke på nett. Du kan åpne brukere som er lagret på denne enheten, men ikke legge til nye.') : null,
+      section('Mine brukere', { icon: '👥', id: 'brukere',
+        hint: ['Hver bruker er én iPad eller iPhone som viser tavla. «Åpne tavla» viser tavla med full meny. «Innstillinger» endrer stemme, berøring og nivå. «Fjern» kobler denne enheten fra brukeren.', h('br'), h('a', { href: 'hjelp.html#apne-tavla' }, 'Les mer i manualen')] },
+        usersBox),
+      me?.isAdmin ? adminSection() : null,
+      me ? section('Legg til bruker', { icon: '➕', id: 'legg-til',
+        hint: ['Skriv et navn, trykk «Lag QR-kode», og koble til iPaden med de 8 sifrene. Koden gjelder i 100 minutter.', h('br'), h('a', { href: 'hjelp.html#koble-til' }, 'Trinn for trinn i manualen')] },
+        shareOk ? addUserForm(me, paintUsers) : h('p', { class: 'banner warn' }, 'Kobling til brukere er ikke slått på ennå på denne adressen. Deling-API-et må settes opp først (se docs/DELING.md).')) : null,
+      section('Trygghet', { icon: '🔒', id: 'trygghet', hint: ['Tavla, bilder og opptak krypteres på enhetene. Serveren ser bare kryptert innhold.', h('br'), h('a', { href: 'hjelp.html#trygghet' }, 'Les mer i manualen')] },
+        h('p', { class: 'pl-lead' }, 'Nøkkelen pakkes inn på brukerens iPad og lagres bare på enhetene som er koblet til. Brukerens iPad kan når som helst fjerne tilgangen.'))));
 }
 
 // Planleggeren skriver inn navnet på brukeren og viser QR-koden. Brukerens iPad skanner den. Planleggerdelen venter og kobler seg til selv.
 // Hver QR-kode får sin egen rute under knappen, så du kan lage flere brukere etter hverandre uten å vente på den forrige.
 function addUserForm(me, paintUsers) {
   const nameIn = h('input', { class: 'input big', placeholder: 'f.eks. Emma, Ole eller S1', autocomplete: 'off', maxlength: '40', 'aria-label': 'Navn på brukeren' });
-  const out = h('div', { class: 'pl-pairings' });
+  const out = h('div', { class: 'pl-pairings', 'aria-live': 'polite' });
   const btn = h('button', { class: 'btn primary big', type: 'button', onclick: async () => {
     const name = nameIn.value.trim();
-    if (!name) { toast('Skriv inn et navn på brukeren først.'); return; }
+    if (!name) { toast('Skriv inn et navn på brukeren først.'); nameIn.focus(); return; }
     // Navnet blir stående i feltet. Hver QR-kode får en overskrift med navnet, så det er tydelig hvem den gjelder.
     const body = h('div', {});
     const slot = h('div', { class: 'pl-pairing' }, h('h3', {}, `QR-kode for «${name}»`), body);
     out.prepend(slot);
     try { await showPairing({ me, name, out: body, onDone: paintUsers }); } catch (err) { body.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
-  } }, 'Lag QR-kode');
+  } }, '➕ Lag QR-kode');
   return h('div', { class: 'pl-add' },
-    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn på brukeren'), nameIn),
-    helpBox('Skriv inn navnet, f.eks. Emma eller Ole, og trykk «Lag QR-kode». På brukerens iPad: åpne kamera-appen og scann koden. Trykk Del i Safari, velg «Legg til på Hjem-skjerm» og åpne EgenStemme derfra. Der kobles den til. Koden gjelder i 100 minutter og kan brukes én gang. Vil du legge til flere brukere, skriv neste navn og trykk knappen igjen. Hold siden åpen til hver iPad er koblet til.'),
-    btn, out);
-}
-
-// Forklaring skjult bak et spørsmålstegn
-function helpBox(text) {
-  const box = h('p', { class: 'muted' }, text);
-  box.hidden = true;
-  const btn = h('button', { class: 'btn ghost small', type: 'button', 'aria-label': 'Vis hjelp', onclick: () => { box.hidden = !box.hidden; } }, '?');
-  return h('div', { class: 'help-box' }, btn, box);
+    h('label', { class: 'pl-field' }, h('span', { class: 'pl-field-label' }, 'Navn på brukeren'), nameIn),
+    h('div', { class: 'pl-row' }, btn),
+    h('p', { class: 'pl-small' }, 'Vil du legge til flere, skriv neste navn og trykk knappen igjen. Hold siden åpen til hver iPad er koblet til.'),
+    out);
 }
 
 async function showPairing({ me, name, out, onDone }) {
@@ -263,23 +284,23 @@ async function showPairing({ me, name, out, onDone }) {
   const url = new URL('../kode/', location.href); url.search = `?k=${code}`;
   const qr = qrcode(0, 'M');
   qr.addData(url.href); qr.make();
-  const status = h('p', { class: 'muted', role: 'status' }, 'Venter på at brukerens iPad skanner koden …');
+  const status = h('span', { role: 'status' }, 'Venter på at iPaden skal koble seg til …');
   out.replaceChildren(h('div', { class: 'share-qr' },
-    // Fast størrelse (ca. 190 px) i stedet for å fylle hele kortet. Lett å scanne, og siden blir kortere.
+    // Fast størrelse (ca. 190 px), lett å scanne.
     h('div', { class: 'share-qr-img', html: qr.createSvgTag({ cellSize: 5, margin: 2, scalable: false }) }),
-    h('div', {},
-      h('p', {}, 'Hvis kameraet ikke virker, skriv denne adressen i Safari på iPaden:'),
-      h('p', { class: 'share-code' }, url.href),
-      h('p', {}, 'Eller skriv inn koden i appen på iPaden:'),
+    h('div', { class: 'share-qr-info' },
+      h('p', { class: 'pl-small' }, 'Skriv inn denne koden i appen på iPaden:'),
       h('p', { class: 'share-code' }, C.formatCode(code)),
-      status)));
-  const ok = await S.waitForAccept(code, base, { onTick: (s) => { if (s) status.textContent = `Venter på at brukerens iPad skanner koden … (${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')})`; } });
-  if (!ok) { status.textContent = 'Koden utløp før iPaden skannet den. Trykk «Lag QR-kode» for en ny.'; return; }
+      h('p', { class: 'pl-small' }, 'Eller scann QR-koden med kamera-appen. Se ', h('a', { href: 'hjelp.html#koble-til', class: 'pl-link' }, 'trinn for trinn'), '.'),
+      h('p', { class: 'share-url' }, url.href),
+      h('div', { class: 'pl-status' }, h('span', { class: 'pl-spin', 'aria-hidden': 'true' }), status))));
+  const ok = await S.waitForAccept(code, base, { onTick: (s) => { if (s) status.textContent = `Venter på at iPaden kobler seg til … (${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')})`; } });
+  if (!ok) { out.replaceChildren(h('p', { class: 'banner warn' }, 'Koden utløp før iPaden kobla seg til. Trykk «Lag QR-kode» for en ny.')); return; }
   status.textContent = 'Koblet. Henter tilgang …';
   const link = await S.joinWithCode(code, `Planlegger ${me.name || me.username}`, undefined);
   S.saveLink({ ...link, name, account: me.username });
   toast(`«${name}» er koblet til.`);
-  out.replaceChildren(h('p', { class: 'banner' }, `«${name}» er koblet til. Finn brukeren under Mine brukere.`));
+  out.replaceChildren(h('p', { class: 'banner ok' }, `✓ «${name}» er koblet til. Finn brukeren under Mine brukere.`));
   onDone();
 }
 
