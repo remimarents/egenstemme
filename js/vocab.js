@@ -241,7 +241,7 @@ export function dutyPage(board) {
   const cols = n <= 1 ? 1 : n <= 4 ? 2 : n <= 9 ? 3 : 4;
   const rows = Math.max(1, Math.ceil(n / cols));
   return { id: DUTY_ID, name: 'Hvem er på jobb i dag?', cols, rows, cells: on, folder: true, dynamic: true, kind: 'duty',
-    emptyText: 'Ingen er lagt inn på jobb i dag. Personalet velger det i voksenmenyen.' };
+    emptyText: 'Ingen er lagt inn på jobb i dag. Planleggeren velger det under Meny → Hvem er på jobb i dag?' };
 }
 
 // Bytt nivå: ord på nivå 2 og 3 beholder (rad, kol); egne endringer på samme plass beholdes.
