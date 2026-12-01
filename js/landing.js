@@ -77,6 +77,7 @@ export function landingBody() {
         h('h2', {}, 'Sammenligning av de etablerte talemaskinproduktene i Norge'),
         h('p', {}, '99 kjente svakheter, med kilder, og hvordan EgenStemme løser dem: 69 var allerede løst, 10 er løst nå og 20 er godt på vei.')),
       h('a', { class: 'lp-report-btn', href: 'rapport/egenstemme-rapport.pdf', target: '_blank', rel: 'noopener' }, 'Les rapporten (PDF)')),
+    h('p', { class: 'lp-promo-banner' }, 'Sjekk gjerne ut:'),
     h('section', { class: 'lp-promo' },
       h('img', { src: 'img/promo-mindagsplan.jpg', alt: 'Min Dagsplan: dagsplan på iPad', loading: 'lazy', class: 'lp-promo-img' }),
       h('div', {},

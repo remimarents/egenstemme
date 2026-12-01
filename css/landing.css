@@ -165,3 +165,5 @@
 .demo-card h2 { margin: 0 0 10px; font-size: 22px; color: #16324f; }
 .demo-card p { margin: 0 0 18px; font-size: 16px; line-height: 1.5; }
 .landing-demo-link { display: block; text-align: center; margin-top: 12px; color: inherit; opacity: .85; font-size: 15px; }
+
+.lp-promo-banner { max-width: 960px; margin: 40px auto 0; padding: 0 20px; text-align: center; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #e0b050; font-weight: 700; }
