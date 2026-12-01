@@ -21,13 +21,13 @@ let pendingKode = null;
 // ---------------- Oppstart ----------------
 // Returnerer { stop: true } når en egen skjerm (koble til / velg bruker) tar over.
 export async function shareBoot() {
-  const hp = new URLSearchParams(location.hash.slice(1));
-  if (hp.get('kode')) {
-    // Åpnet fra QR-koden i Safari: koden må bli med i adressen når siden legges til på Hjem-skjermen.
-    if (!isHomeScreenApp()) { showAddToHome(); return { stop: true }; }
-    // Åpnet fra Hjem-skjermen: godtas når appen er klar (startShare)
-    pendingKode = hp.get('kode');
-    history.replaceState(null, '', location.pathname + location.search);
+  // Kode fra /kode/?k=… (sendes hit fra Hjem-skjerm-siden som ?kode=…). Godtas når appen er klar (startShare).
+  const url = new URL(location.href);
+  const kode = url.searchParams.get('kode') || new URLSearchParams(url.hash.slice(1)).get('kode');
+  if (kode) {
+    pendingKode = kode;
+    url.searchParams.delete('kode'); url.hash = '';
+    history.replaceState(null, '', url.pathname + url.search);
   }
   const qp = new URLSearchParams(location.search);
   const helperId = qp.get('hjelper');
@@ -64,6 +64,8 @@ export async function startShare() {
   if (sharingAvailable()) await S.startOwner();
   if (pendingKode) {
     const code = pendingKode; pendingKode = null;
+    // Markeres før forsøket, så samme lenke ikke prøves på nytt ved hver åpning
+    try { localStorage.setItem('es-kode-forsokt-' + code.toUpperCase().replace(/[^0-9A-Z]/g, ''), '1'); } catch { /* */ }
     try { await S.acceptCode(code, 'edit'); toast('Planleggeren er koblet til. Planleggeren kan nå åpne tavla.'); }
     catch (err) { toast(err.message); }
   }

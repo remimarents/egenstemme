@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="EgenStemme">
+  <meta name="robots" content="noindex">
+  <title>EgenStemme</title>
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <!-- Ingen manifest her: da lagres denne adressen (med koden) på Hjem-skjermen, ikke forsiden. -->
+  <style>
+    :root { --navy: #16324f; --accent: #1f6feb; --ink: #14202e; --muted: #5b6878; --bg: #eef1f5; --surface: #ffffff; --line: #d5dbe3; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); }
+    main { max-width: 520px; margin: 0 auto; padding: 32px 18px; }
+    .card { background: var(--surface); border-radius: 16px; padding: 24px; border: 1px solid var(--line); }
+    h1 { margin: 0 0 12px; font-size: 24px; color: var(--navy); }
+    p { font-size: 17px; line-height: 1.5; margin: 0 0 12px; }
+    ol { font-size: 17px; line-height: 1.6; padding-left: 22px; margin: 0 0 16px; }
+    .code { font-family: Menlo, Consolas, monospace; font-size: 22px; letter-spacing: 3px; color: var(--navy); background: var(--bg); padding: 12px; border-radius: 12px; text-align: center; margin: 12px 0 16px; }
+    .muted { color: var(--muted); font-size: 15px; }
+    a.btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Safari: forklar hvordan siden legges til på Hjem-skjermen. Koden ligger i adressen helt til da. -->
+    <section class="card" id="safari">
+      <h1>Koble til planleggeren</h1>
+      <p>Planleggeren er klar til å koble seg til denne iPaden.</p>
+      <ol>
+        <li>Trykk Del-knappen nederst i Safari (firkanten med pil opp).</li>
+        <li>Velg «Legg til på Hjem-skjerm» og trykk «Legg til».</li>
+        <li>Åpne EgenStemme fra Hjem-skjermen. Da kobler planleggeren seg til.</li>
+      </ol>
+      <p class="muted">Lukk ikke denne siden før du har lagt den til. Koden gjelder i 100 minutter og kan brukes én gang.</p>
+      <div class="code" id="code" hidden></div>
+    </section>
+    <!-- Hjem-skjerm-appen: koblingen skjer i skriptet under, og du sendes videre til appen. -->
+    <section class="card" id="standalone" hidden>
+      <h1>EgenStemme</h1>
+      <p>Kobler til …</p>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search);
+      var k = (p.get('k') || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
+      var standalone = window.navigator.standalone === true || (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+      if (standalone) {
+        // Åpnet fra Hjem-skjermen: send videre til appen. Koden sendes bare én gang (den markeres når den er forsøkt).
+        var used = false;
+        try { used = !!localStorage.getItem('es-kode-forsokt-' + k); } catch (e) { /* */ }
+        document.getElementById('safari').hidden = true;
+        document.getElementById('standalone').hidden = false;
+        location.replace(k && !used ? '/?kode=' + k : '/');
+        return;
+      }
+      if (k) {
+        var shown = k.match(/.{1,4}/g).join('-');
+        var el = document.getElementById('code');
+        el.textContent = shown;
+        el.hidden = false;
+      }
+    })();
+  </script>
+</body>
+</html>

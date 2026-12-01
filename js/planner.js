@@ -254,7 +254,7 @@ function addUserForm(me, paintUsers) {
 async function showPairing({ me, name, out, onDone }) {
   const base = shareApiBase();
   const code = C.newCode();
-  const url = new URL('../', location.href); url.hash = `kode=${code}`;
+  const url = new URL('../kode/', location.href); url.search = `?k=${code}`;
   const qr = qrcode(0, 'M');
   qr.addData(url.href); qr.make();
   const status = h('p', { class: 'muted', role: 'status' }, 'Venter på at brukerens iPad skanner koden …');
