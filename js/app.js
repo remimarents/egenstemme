@@ -159,6 +159,7 @@ async function boot() {
   else startShare();
 
   if (!DEMO) backupReminder();
+  document.body.classList.remove('booting'); // tavla vises først når oppstarten er ferdig
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register(new URL('../sw.js', import.meta.url), { scope: new URL('../', import.meta.url).href }).catch(() => {});
@@ -170,6 +171,7 @@ async function boot() {
 
 boot().catch((err) => {
   console.error(err);
+  document.body.classList.remove('booting');
   document.body.append(h('pre', { class: 'fatal' }, `EgenStemme kunne ikke starte: ${err.message}`));
 });
 

@@ -454,3 +454,6 @@ body:has(#app[data-theme="mork"]) { background: #0d1117; }
   .nbtn svg.ico { font-size: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .sbtn, .nbtn, .cell { transition: none; } }
+
+/* Tavla vises ikke før oppstarten er ferdig (velkomstskjerm/demo-overlay vises over). */
+body.booting > :not(.landing):not(.demo-overlay):not(.fatal) { visibility: hidden; }
