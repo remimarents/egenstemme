@@ -24,7 +24,7 @@ export function setPendingKode(code) { pendingKode = code; }
 // Ingen veiviser og ingen valg. Navigasjonslinjen i Safari er ikke med, så det er bare én skjerm å skrive i.
 export function askCode() {
   return new Promise((resolve) => {
-    const input = h('input', { class: 'input big', placeholder: 'XXXX-XXXX-XXXX-XXXX-XXXX', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: '30', 'aria-label': 'Koden fra planleggeren' });
+    const input = h('input', { class: 'input big', placeholder: '4 sifre', autocomplete: 'off', inputmode: 'numeric', spellcheck: 'false', maxlength: '8', 'aria-label': 'Koden fra planleggeren' });
     const msg = h('p', { class: 'muted', role: 'status' });
     const wrap = h('div', { class: 'wizard' }, h('div', { class: 'wiz-card' },
       h('h2', {}, 'Koble til planleggeren'),
@@ -34,7 +34,7 @@ export function askCode() {
       msg));
     const go = () => {
       const code = normalizeCode(input.value);
-      if (!code) { msg.textContent = 'Koden har 20 tegn. Sjekk at du har skrevet den riktig.'; return; }
+      if (!code) { msg.textContent = 'Koden har 4 sifre. Sjekk at du har skrevet den riktig.'; return; }
       wrap.remove(); resolve(code);
     };
     input.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });

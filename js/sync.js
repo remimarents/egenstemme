@@ -259,7 +259,7 @@ export async function ownerDevices() {
 export async function acceptCode(rawCode, role = 'edit') {
   if (ctx?.kind !== 'owner') throw new Error('Slå på kryptert sikkerhetskopi først (Planleggere → På).');
   const code = C.normalizeCode(rawCode);
-  if (!code) throw new Error('Koden er ikke gyldig. Den har 20 tegn.');
+  if (!code) throw new Error('Koden er ikke gyldig. Den har 4 sifre.');
   await syncNow(); // sørg for at kopien på serveren er fersk
   const cfg = ctx.cfg;
   const dk = await C.codeDeviceKey(code);
@@ -326,7 +326,7 @@ export async function revokeDevice(deviceId) {
 // ---------- Hjelper-enhet ----------
 export async function joinWithCode(rawCode, deviceName, apiOverride) {
   const code = C.normalizeCode(rawCode);
-  if (!code) throw new Error('Koden er ikke gyldig. Den har 20 tegn.');
+  if (!code) throw new Error('Koden er ikke gyldig. Den har 4 sifre.');
   const base = apiOverride || shareApiBase();
   if (!base) throw new Error('Kryptert sikkerhetskopi er ikke tilgjengelig ennå på denne adressen.');
   const dk = await C.codeDeviceKey(code);

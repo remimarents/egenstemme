@@ -270,6 +270,8 @@ async function showPairing({ me, name, out, onDone }) {
     h('div', {},
       h('p', {}, 'Hvis kameraet ikke virker, skriv denne adressen i Safari på iPaden:'),
       h('p', { class: 'share-code' }, url.href),
+      h('p', {}, 'Eller skriv inn koden i appen på iPaden:'),
+      h('p', { class: 'share-code' }, C.formatCode(code)),
       status)));
   const ok = await S.waitForAccept(code, base, { onTick: (s) => { if (s) status.textContent = `Venter på at brukerens iPad skanner koden … (${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')})`; } });
   if (!ok) { status.textContent = 'Koden utløp før iPaden skannet den. Trykk «Lag QR-kode» for en ny.'; return; }

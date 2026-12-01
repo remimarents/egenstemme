@@ -21,18 +21,16 @@ function unb64uBig(s) {
 export const randomBytes = (n) => crypto.getRandomValues(new Uint8Array(n));
 export const randomId = (n = 12) => b64u(randomBytes(n));
 
-// Engangskode: 20 tegn (100 bit), Crockford base32, vist som XXXX-XXXX-XXXX-XXXX-XXXX
-const ALPH = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+// Engangskode: 4 sifre, som kan skrives inn i appen. Gjelder 100 minutter og kan brukes én gang.
 export function newCode() {
-  const b = randomBytes(13); let bits = 0, val = 0, out = '';
-  for (const x of b) { val = (val << 8) | x; bits += 8; while (bits >= 5 && out.length < 20) { out += ALPH[(val >>> (bits - 5)) & 31]; bits -= 5; } }
-  return out;
+  const b = randomBytes(2);
+  return String(((b[0] << 8) | b[1]) % 10000).padStart(4, '0');
 }
 export function normalizeCode(input) {
-  const s = String(input || '').toUpperCase().replace(/[^0-9A-Z]/g, '').replace(/O/g, '0').replace(/[IL]/g, '1').replace(/U/g, 'V');
-  return s.length === 20 && [...s].every((c) => ALPH.includes(c)) ? s : null;
+  const s = String(input || '').replace(/\D/g, '');
+  return /^\d{4}$/.test(s) ? s : null;
 }
-export const formatCode = (c) => c.match(/.{1,4}/g).join('-');
+export const formatCode = (c) => c;
 
 export async function sha256hex(text) {
   const d = await crypto.subtle.digest('SHA-256', enc.encode(text));
