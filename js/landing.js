@@ -155,7 +155,7 @@ function withSound(show) {
 export function showWelcome() {
   return new Promise((resolve) => {
     withSound(() => {
-      const root = mountLanding({ primaryLabel: 'Kom i gang', onPrimary: resolve });
+      const root = mountLanding({ primaryLabel: 'Prøv talebrettet', onPrimary: resolve });
       // Bare for besøkende på forsiden, før oppsettet er ferdig. Ikke på tavla eller i «Om EgenStemme».
       attachMinitest({
         landing: root,
