@@ -55,7 +55,7 @@ function showAddToHome() {
       h('li', {}, 'Trykk Del-knappen nederst i Safari (firkanten med pil opp).'),
       h('li', {}, 'Velg «Legg til på Hjem-skjerm» og trykk «Legg til».'),
       h('li', {}, 'Åpne EgenStemme fra Hjem-skjermen. Der kobles planleggeren til.')),
-    h('p', { class: 'muted' }, 'Lukk ikke denne siden før du har lagt den til. Koden gjelder i 10 minutter og kan brukes én gang.'));
+    h('p', { class: 'muted' }, 'Lukk ikke denne siden før du har lagt den til. Koden gjelder i 100 minutter og kan brukes én gang.'));
 }
 
 export async function startShare() {

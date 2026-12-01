@@ -97,7 +97,7 @@ function addUserForm(me, paintUsers) {
     h('ol', { class: 'pl-steps' },
       h('li', {}, 'Skriv inn et kodenavn for iPaden, f.eks. S1, m2 eller f3. Bruk ikke reelle navn. Trykk «Lag QR-kode».'),
       h('li', {}, 'På brukerens iPad: åpne kamera-appen og scann QR-koden. Siden åpnes i Safari. Trykk Del → «Legg til på Hjem-skjerm», og åpne EgenStemme fra Hjem-skjermen. Der kobles den til.'),
-      h('li', {}, 'Koden gjelder i 10 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.')),
+      h('li', {}, 'Koden gjelder i 100 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.')),
     h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Kodenavn (ikke reelt navn)'), nameIn),
     btn, out);
 }

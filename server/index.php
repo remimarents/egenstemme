@@ -10,7 +10,7 @@ $cfg = is_file($cfgFile) ? (require $cfgFile) : [];
 $DB_PATH = getenv('PB_SHARE_DB') ?: ($cfg['db'] ?? (__DIR__ . '/data/egenstemme-share.sqlite'));
 $ORIGINS = array_filter(array_map('trim', explode(',', getenv('PB_ALLOWED_ORIGINS') ?: ($cfg['origins'] ?? 'https://remimarents.github.io'))));
 const MAX_CT = 30 * 1024 * 1024;   // maks størrelse på kryptert kopi (base64)
-const INVITE_AGE = 600;            // engangskode: 10 minutter
+const INVITE_AGE = 6000;           // engangskode: 100 minutter
 const ROLES = ['view', 'edit'];
 
 function out(int $code, array $body): never {
@@ -170,7 +170,7 @@ if ($a === 'ready' && $method === 'GET') {
     out(200, ['ready' => (bool)$inv]);
 }
 
-// Planleggeren bruker engangskoden (én gang, innen 10 minutter, etter at iPaden har godtatt den)
+// Planleggeren bruker engangskoden (én gang, innen 100 minutter, etter at iPaden har godtatt den)
 if ($a === 'join' && $method === 'POST') {
     limit($db, 'join', 20, 600);
     $codeHash = str($data, 'codeHash', 64, '/^[a-f0-9]{64}$/');

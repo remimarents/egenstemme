@@ -14,7 +14,7 @@ Løsningen er bevisst bygd slik at serveren aldri kan lese noe om brukeren:
 1. **Ende-til-ende-kryptering.** Alt krypteres på enheten med AES-GCM 256 (WebCrypto) før det sendes. Serveren dekrypterer aldri.
 2. **Serveren ser bare chiffertekst.** Den lagrer en tilfeldig rom-id, et versjonsnummer, et nøkkelnummer, chiffertekst, innpakkede nøkler (også kryptert) og hasher av engangskoder og tokens. Ingen navn, ingen tavle, ingen bilder, ingen kontoer.
 3. **Nøkkelen finnes bare på enhetene.** Engangskoden i QR-koden (20 tegn, 100 bit) brukes til å avlede hjelperens nøkkel. Koden står i `#`-delen av lenken, som nettleseren aldri sender til serveren. Serveren får bare en hash av koden.
-4. **Engangs og kortlivet.** Koden gjelder i 10 minutter og kan brukes én gang.
+4. **Engangs og kortlivet.** Koden gjelder i 100 minutter og kan brukes én gang.
 5. **Fjern tilgang bytter nøkkel.** Når en hjelper fjernes, lager iPaden en ny nøkkel, krypterer oppsettet på nytt og pakker nøkkelen inn bare for dem som fortsatt har tilgang. Den fjernede enheten kan ikke lese nye kopier, og serveren avviser den.
 6. **Rettigheter håndheves på serveren.** Serveren nekter «Kan se»-enheter å lagre endringer. Den kjenner bare rollen, ikke innholdet.
 

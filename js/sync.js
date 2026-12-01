@@ -274,7 +274,7 @@ export async function acceptCode(rawCode, role = 'edit') {
 }
 
 // Planleggeren venter på at iPaden har godtatt koden (poller serveren, gir ingen tilgang selv).
-export async function waitForAccept(rawCode, base, { timeoutMs = 600000, onTick } = {}) {
+export async function waitForAccept(rawCode, base, { timeoutMs = 6000000, onTick } = {}) {
   const code = C.normalizeCode(rawCode);
   if (!code) throw new Error('Koden er ikke gyldig.');
   const hash = await C.codeHash(code);

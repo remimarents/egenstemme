@@ -14,7 +14,7 @@ EgenStemme er brukerens talemaskin på iPad. Planleggere (foreldre, lærere, mil
 1. Planleggeren åpner `egenstemme.no/planlegger/` og logger inn med **kontoen fra Min Dagsplan** (samme `/api/login`, `/api/me`, `/api/logout` som Konto i voksenmenyen).
 2. Planleggeren trykker **Legg til bruker**, skriver inn navnet på brukeren og trykker **Lag QR-kode**. QR-koden inneholder adressen `egenstemme.no/#kode=<kode>` og den unike koden.
 3. På brukerens iPad skrur man på kamera-appen og scanner QR-koden. Adressen åpnes, og EgenStemme kobler seg til av seg selv med «Kan redigere». Det er ingen andre valg på iPaden. Nivået kan endres under Voksenmeny → Planleggere.
-4. Planleggeren venter på siden og kobler seg til av seg selv så snart iPaden har godtatt koden. Koden gjelder i 10 minutter og kan brukes én gang.
+4. Planleggeren venter på siden og kobler seg til av seg selv så snart iPaden har godtatt koden. Koden gjelder i 100 minutter og kan brukes én gang.
 5. Planleggeren ser brukeren under **Mine brukere** og trykker **Åpne tavla**. Tavla åpnes i planleggermodus i hovedappen (`../?hjelper=<rom>`) med full meny: rediger tavla, egne kort, på jobb i dag, tegnliste, innstillinger.
 6. iPaden henter endringene neste gang den er på nett med EgenStemme åpen. Forrige oppsett legges alltid i Versjoner først.
 
