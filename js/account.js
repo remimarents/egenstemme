@@ -1,4 +1,4 @@
-// Konto i voksenmenyen. Samme kontoer som Min Dagsplan; API-et ligger på /api/ på egenstemme.no.
+// Innlogging for planleggeren. Samme kontoer som Min Dagsplan; API-et ligger på /api/ på egenstemme.no.
 // Tavla og alt brukeren har laget lagres fortsatt bare på iPaden. Kontoen brukes til innlogging og administrasjon.
 import { h, openPanel, toast } from './ui.js';
 
@@ -28,36 +28,6 @@ export async function api(path, data) {
 }
 
 /** Innlogget konto, eller null. Kaster ikke ved manglende nett. */
-export async function currentAccount() {
-  try { return await api('me'); } catch { return null; }
-}
-
-export async function openAccount() {
-  const body = h('div', { class: 'account' }, h('p', { class: 'muted' }, 'Henter konto …'));
-  openPanel('Konto', body);
-  let me = null;
-  try { me = await api('me'); } catch (err) {
-    if (err.status !== 401) { body.replaceChildren(h('p', { class: 'banner warn' }, err.message)); return; }
-  }
-  if (me) showSignedIn(body, me); else showLogin(body);
-}
-
-function showSignedIn(body, me) {
-  body.replaceChildren(
-    h('p', {}, 'Innlogget som ', h('strong', {}, me.name || me.username), ` (${me.username}).`),
-    me.email ? h('p', { class: 'muted' }, `E-post for glemt passord: ${me.email}`) : h('p', { class: 'muted' }, 'Kontoen har ingen e-postadresse. Legg den inn under Min konto i Min Dagsplan, eller be administratoren gjøre det.'),
-    h('div', { class: 'row wrap' },
-      me.isAdmin ? h('a', { class: 'btn primary', href: '/konto/admin.html' }, 'Admin: kontoer') : null,
-      h('button', { class: 'btn', onclick: async () => {
-        try { await api('logout', {}); toast('Logget ut.'); showLogin(body); } catch (err) { toast(err.message); }
-      } }, 'Logg ut')),
-    h('p', { class: 'muted' }, 'Tavla, egne kort, bilder og opptak lagres fortsatt bare på denne iPaden.'));
-}
-
-/**
- * Innlogging og (valgfritt) opprettelse av konto. Samme endepunkter og regler som Min Dagsplan:
- * /api/login og /api/register. onSignedIn(me) kalles etter vellykket innlogging eller registrering.
- */
 export function loginForm(onSignedIn, { register = false } = {}) {
   let registering = false;
   const user = h('input', { class: 'input', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', maxlength: '64', placeholder: 'E-postadressen din', 'aria-label': 'E-post (brukernavn)' });

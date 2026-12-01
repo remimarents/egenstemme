@@ -23,7 +23,7 @@ export function toast(msg, ms = 2600) {
   toastTimer = setTimeout(() => t.classList.remove('show'), ms);
 }
 
-// Fullskjerms-panel (voksenvisninger)
+// Fullskjerms-panel (meny og innstillinger)
 export function openPanel(title, body, { onClose, actions = [] } = {}) {
   closePanel();
   const close = () => { closePanel(); onClose?.(); };
@@ -56,53 +56,6 @@ export function confirmDialog(message, { ok = 'OK', cancel = 'Avbryt', danger = 
   });
 }
 
-export function promptDialog(message, { value = '', type = 'text', ok = 'OK', placeholder = '' } = {}) {
-  return new Promise((resolve) => {
-    const input = h('input', { type, value, placeholder, class: 'input' });
-    const done = (v) => { wrap.remove(); resolve(v); };
-    const wrap = h('div', { class: 'dialog-backdrop' },
-      h('form', { class: 'dialog', onsubmit: (e) => { e.preventDefault(); done(input.value); } },
-        h('label', {}, message, input),
-        h('div', { class: 'row end' },
-          h('button', { type: 'button', class: 'btn ghost', onclick: () => done(null) }, 'Avbryt'),
-          h('button', { type: 'submit', class: 'btn primary' }, ok))));
-    document.body.append(wrap);
-    setTimeout(() => input.focus(), 50);
-  });
-}
-
-// PIN-tastatur (4 sifre)
-export function pinPad({ title, subtitle = '', onSubmit }) {
-  return new Promise((resolve) => {
-    let pin = '';
-    const dots = h('div', { class: 'pin-dots' });
-    const msg = h('p', { class: 'pin-msg' }, subtitle);
-    const paint = () => { dots.replaceChildren(...[0, 1, 2, 3].map((i) => h('span', { class: i < pin.length ? 'on' : '' }))); };
-    const close = (v) => { wrap.remove(); resolve(v); };
-    const press = async (d) => {
-      if (d === 'del') pin = pin.slice(0, -1);
-      else if (pin.length < 4) pin += d;
-      paint();
-      if (pin.length === 4) {
-        const r = await onSubmit(pin);
-        if (r === true) return close(pin);
-        msg.textContent = typeof r === 'string' ? r : 'Feil kode';
-        wrap.querySelector('.pin').classList.add('shake');
-        setTimeout(() => wrap.querySelector('.pin')?.classList.remove('shake'), 400);
-        pin = ''; paint();
-      }
-    };
-    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', 'x', '0', 'del'];
-    const wrap = h('div', { class: 'dialog-backdrop pin-backdrop' },
-      h('div', { class: 'pin' },
-        h('h2', {}, title), msg, dots,
-        h('div', { class: 'pin-keys' }, ...keys.map((k) => k === 'x'
-          ? h('button', { class: 'pin-key ghost', onclick: () => close(null) }, 'Avbryt')
-          : h('button', { class: 'pin-key', onclick: () => press(k) }, k === 'del' ? '⌫' : k)))));
-    paint();
-    document.body.append(wrap);
-  });
-}
 
 export function download(blob, filename) {
   const a = h('a', { href: URL.createObjectURL(blob), download: filename });

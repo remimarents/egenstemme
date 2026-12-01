@@ -12,9 +12,6 @@ const css = h('link', { rel: 'stylesheet', href: new URL('../css/share.css', imp
 document.head.append(css);
 
 const ROLE_NAME = { edit: 'Kan redigere', view: 'Kan se' };
-export const EXPLAIN = 'Kryptert sikkerhetskopi står på med vilje. Oppsettet krypteres her på enheten før det sendes til serveren. '
-  + 'Serveren lagrer bare uleselig chiffertekst og kan ikke lese tavla, bildene eller navn. Nøkkelen finnes bare på enhetene som er koblet til. '
-  + 'Når en planlegger fjernes, byttes nøkkelen. Slik kan planleggere jobbe med oppsettet også når iPaden er av, og iPaden henter endringene neste gang den er på nett.';
 
 // Kode fra QR-koden (egenstemme.no/#kode=…). Leses når appen starter og godtas når iPaden er klar.
 let pendingKode = null;
@@ -82,17 +79,6 @@ export function showUseHomeScreen() {
       h('li', {}, 'Åpne EgenStemme fra Hjem-skjermen. Der skriver du inn koden fra planleggeren.')),
     h('p', { class: 'muted' }, 'Har du ikke en kode fra planleggeren, kan du prøve demoen.'),
     h('a', { class: 'btn primary big', href: 'demo/' }, 'Prøv demoen'))));
-}
-
-// Safari-visning: planleggeren har sendt koden. Brukeren må legge siden til på Hjem-skjermen først.
-function showAddToHome() {
-  screen(h('h1', {}, 'EgenStemme'),
-    h('p', {}, 'Planleggeren er klar til å kobles til denne iPaden.'),
-    h('ol', { class: 'share-steps' },
-      h('li', {}, 'Trykk Del-knappen nederst i Safari (firkanten med pil opp).'),
-      h('li', {}, 'Velg «Legg til på Hjem-skjerm» og trykk «Legg til».'),
-      h('li', {}, 'Åpne EgenStemme fra Hjem-skjermen. Der kobles planleggeren til.')),
-    h('p', { class: 'muted' }, 'Lukk ikke denne siden før du har lagt den til. Koden gjelder i 100 minutter og kan brukes én gang.'));
 }
 
 export async function startShare() {
@@ -164,55 +150,4 @@ function renderHelperBar() {
       : h('button', { class: 'btn', onclick: () => import('./signs.js').then((m) => m.openSignList()) }, 'Tegnliste'),
     h('button', { class: 'btn', onclick: goHome }, 'Til planleggeren'));
   if (old) old.replaceWith(bar); else document.body.prepend(bar);
-}
-
-// ---------------- Innstillinger › Planleggere ----------------
-export async function openAccess() {
-  if (S.isHelper()) return openHelperAccess();
-  const statusEl = h('p', { class: 'share-status' });
-  const devBox = h('div', {});
-  const toggle = h('div', { class: 'seg' });
-  const paint = async () => {
-    const cfg = await S.ownerConfig();
-    const st = S.getStatus();
-    statusEl.textContent = cfg.enabled ? (st.text || 'Starter …') : 'Av – oppsettet ligger bare på denne iPaden.';
-    toggle.replaceChildren(...[[true, 'På'], [false, 'Av']].map(([v, label]) => h('button', { class: `seg-btn${cfg.enabled === v ? ' on' : ''}`, onclick: async () => {
-      if (v === cfg.enabled) return;
-      if (!v && !(await confirmDialog('Slå av kryptert sikkerhetskopi? Kopien på serveren slettes, og planleggere mister tilgangen.', { ok: 'Slå av', danger: true }))) return;
-      await S.setBackupEnabled(v); paint();
-    } }, label)));
-    const ready = cfg.enabled && !['unavailable', 'off', 'init'].includes(st.code) && cfg.spaceId;
-    const devs = ready ? await S.ownerDevices() : [];
-    devBox.replaceChildren(...(devs.length ? devs.map((d) => h('div', { class: 'share-dev' },
-      h('strong', {}, d.name || 'Planlegger'),
-      h('div', { class: 'seg small' }, ...['view', 'edit'].map((r) => h('button', { class: `seg-btn${d.role === r ? ' on' : ''}`, onclick: async () => {
-        if (d.role === r) return;
-        try { await S.setDeviceRole(d.id, r); toast(`${d.name || 'Enheten'}: ${ROLE_NAME[r]}`); paint(); } catch (e) { toast(e.message); }
-      } }, ROLE_NAME[r]))),
-      h('button', { class: 'btn danger small', onclick: async () => {
-        if (!(await confirmDialog(`Fjerne tilgangen for «${d.name || 'enheten'}»? Nøkkelen byttes, så enheten ikke kan lese nye kopier.`, { ok: 'Fjern tilgang', danger: true }))) return;
-        try { await S.revokeDevice(d.id); toast('Tilgangen er fjernet.'); paint(); } catch (e) { toast(e.message); }
-      } }, 'Fjern tilgang'))) : [h('p', { class: 'muted' }, ready ? 'Ingen planleggere har tilgang ennå.' : '')]));
-  };
-  const off = S.onStatus(() => paint());
-  openPanel('Planleggere', h('div', {},
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Kryptert sikkerhetskopi'),
-      h('div', { class: 'row wrap' }, toggle, statusEl),
-      h('div', { class: 'share-explain' }, EXPLAIN)),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Planleggere med tilgang'), devBox,
-      h('p', { class: 'muted' }, 'Planleggeren legger til brukeren på egenstemme.no/planlegger og viser en QR-kode. Skru på kamera-appen og scann koden: EgenStemme kobler seg til av seg selv og gir «Kan redigere». Nivået kan endres her.'))),
-  { onClose: off });
-  paint();
-}
-
-function openHelperAccess() {
-  const link = S.helperLink();
-  openPanel('Tilgang', h('div', {},
-    h('p', {}, `Denne enheten er koblet til som planlegger (${ROLE_NAME[link.role]}).`),
-    h('p', { class: 'share-status' }, S.getStatus().text || ''),
-    h('div', { class: 'share-explain' }, EXPLAIN),
-    h('button', { class: 'btn danger', onclick: async () => {
-      if (!(await confirmDialog('Koble fra? Kopien på denne enheten slettes. Brukerens iPad kan også fjerne tilgangen.', { ok: 'Koble fra', danger: true }))) return;
-      await S.removeLink(link.spaceId); closePanel(); goHome();
-    } }, 'Koble fra denne enheten')));
 }

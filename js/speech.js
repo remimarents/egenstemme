@@ -17,9 +17,6 @@ export function isNorwegian(v) {
 export function voices() {
   try { return synth ? (synth.getVoices() || []) : []; } catch { return []; }
 }
-export function norwegianVoices() {
-  return voices().filter(isNorwegian);
-}
 
 const voiceListeners = new Set();
 let watching = false;
@@ -174,30 +171,7 @@ function pickVoice() {
 }
 
 /** Si en setning med beste norske stemme, uavhengig av brukerens valgte profilstemme. */
-export function speakBest(text) {
-  if (!synth || !text) return null;
-  try { synth.cancel(); } catch { /* */ }
-  const u = new SpeechSynthesisUtterance(String(text));
-  const v = bestNorwegianVoice();
-  if (v) {
-    try { u.voice = v; } catch { /* tester og enkelte nettlesere avviser stemmeobjektet */ }
-  }
-  u.lang = v?.lang || 'nb-NO';
-  u.rate = 1;
-  try { synth.speak(u); } catch { /* */ }
-  return v;
-}
 
-export function whenVoicesReady() {
-  return new Promise((resolve) => {
-    if (!synth) return resolve();
-    let done = false;
-    const finish = () => { if (!done) { done = true; resolve(); } };
-    if (voices().length) return finish();
-    onVoicesChanged(() => { if (voices().length) finish(); });
-    setTimeout(finish, 3500);
-  });
-}
 
 export function applyPronunciation(text) {
   const list = profileRef?.pronunciations || [];

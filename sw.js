@@ -1,11 +1,11 @@
 // EgenStemme service worker: appskall + symbolfiler i cache (virker uten nett). Ingen tm-data passerer her.
 importScripts('precache-symbols.js'); // self.PB_SYMBOLS: Dagsplan-symboler + Mulberry-symboler i ordlisten
-const VERSION = 'es-v1.1.9';
+const VERSION = 'es-v1.2.0';
 const SHELL = `${VERSION}-shell`;
 const SYMBOLS = 'pb-symbols-v1';
 const ASSETS = [
-  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/landing.css', 'css/minitest.css', 'precache-symbols.js',
-  'js/app.js', 'js/config.js', 'js/share.js', 'js/share-crypto.js', 'js/sync.js', 'css/share.css', 'vendor/qrcode/qrcode.mjs', 'js/adult.js', 'js/landing.js', 'js/minitest.js', 'js/minitest-sporsmal.js', 'js/backup.js', 'js/board-view.js', 'js/cards.js', 'js/editor.js', 'js/find.js', 'js/lock.js', 'js/recorder.js',
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'css/landing.css', 'precache-symbols.js',
+  'js/app.js', 'js/config.js', 'js/share.js', 'js/share-crypto.js', 'js/sync.js', 'css/share.css', 'vendor/qrcode/qrcode.mjs', 'js/adult.js', 'js/backup.js', 'js/board-view.js', 'js/cards.js', 'js/editor.js', 'js/find.js', 'js/recorder.js',
   'planlegger/', 'planlegger/index.html', 'planlegger/manifest.webmanifest', 'js/planner.js', 'css/planner.css',
   'js/account.js', 'js/voice.js', 'js/brand.js', 'js/signs.js', 'js/speech.js', 'js/state.js', 'js/store.js', 'js/symbols.js', 'js/touch-guard.js', 'js/ui.js', 'js/vocab.js', 'js/forms.js',
   'data/vocab-nb.json', 'data/dagsplan-symbols.json', 'data/mulberry-nb.json', 'data/mulberry/NorwegianSymbolNames.csv',

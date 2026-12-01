@@ -8,7 +8,7 @@ import { shareApiBase } from './config.js';
 import * as C from './share-crypto.js';
 
 const LINKS_KEY = 'pb-hjelper-koblinger';
-const DEVICE_LOCAL = new Set(['lockHash', 'lockSalt', 'voice', 'lastBackupAt']); // følger ikke med kopien
+const DEVICE_LOCAL = new Set(['voice']); // følger ikke med kopien
 const POLL_MS = 20000;
 
 let ctx = null;          // { kind: 'owner'|'device', api, token, spaceId, key?, link? }
@@ -23,7 +23,6 @@ export const onStatus = (fn) => { listeners.add(fn); return () => listeners.dele
 export const getStatus = () => status;
 const setStatus = (code, text) => { status = { code, text, at: Date.now() }; listeners.forEach((f) => f(status)); };
 export const isHelper = () => ctx?.kind === 'device';
-export const helperRole = () => (ctx?.kind === 'device' ? ctx.link.role : null);
 export const helperLink = () => (ctx?.kind === 'device' ? ctx.link : null);
 
 // ---------- Hjelper-koblinger (lagres bare på hjelperens enhet) ----------
@@ -250,30 +249,7 @@ export async function startOwner() {
   await syncNow();
 }
 
-export async function setBackupEnabled(on) {
-  const cfg = await ownerConfig();
-  if (!on) {
-    if (cfg.spaceId && ctx?.kind === 'owner') { try { await api('delete', { method: 'POST' }); } catch { /* */ } }
-    stop();
-    await saveOwner({ enabled: false });
-    await put('kv', 'share-sync', { version: -1, base: {} });
-    setStatus('off', 'Av');
-    return;
-  }
-  await saveOwner({ enabled: true });
-  await startOwner();
-}
 
-export async function ownerDevices() {
-  if (ctx?.kind !== 'owner') return [];
-  const cfg = ctx.cfg;
-  const out = [];
-  for (const d of ctx.devices) {
-    const mine = cfg.devices.find((x) => x.id === d.id);
-    out.push({ ...d, name: mine && d.labelCt ? await C.openLabel(C.unb64u(mine.dk), d.labelCt) : '' });
-  }
-  return out;
-}
 
 // iPaden godtar koden som planleggeren har laget (skannet med QR-kode eller skrevet inn).
 // Romnøkkelen pakkes inn for koden her på iPaden, så serveren aldri ser nøkkelen.
@@ -310,39 +286,8 @@ export async function waitForAccept(rawCode, base, { timeoutMs = 6000000, onTick
   return false;
 }
 
-export async function setDeviceRole(deviceId, role) {
-  const res = await api('role', { method: 'POST', body: { deviceId, role } });
-  if (!res.ok) throw new Error(res.data.error || 'Kunne ikke endre tilgang');
-  await syncNow();
-}
 
 // Fjern tilgang: ny nøkkel, ny kryptering, nye innpakkede nøkler bare for dem som fortsatt har tilgang
-export async function revokeDevice(deviceId) {
-  for (let i = 0; i < 3; i++) {
-    await syncNow();
-    const cfg = ctx.cfg;
-    const st = (await get('kv', 'share-sync')) || { version: -1 };
-    const newKey = C.randomBytes(32); const epoch = cfg.epoch + 1;
-    const keepIds = ctx.devices.map((d) => d.id).filter((id) => id !== deviceId);
-    const wraps = {};
-    for (const id of keepIds) {
-      const mine = cfg.devices.find((x) => x.id === id);
-      if (mine) wraps[id] = await C.wrapKey(C.unb64u(mine.dk), newKey, cfg.spaceId, epoch, id);
-    }
-    const local = await flatten(await buildPayload(APP_VERSION));
-    const ct = await C.encryptPayload(newKey, cfg.spaceId, epoch, unflatten(local));
-    const res = await api('rotate', { method: 'POST', body: { revoke: deviceId, ifVersion: st.version, epoch, ct, wraps } });
-    if (res.status === 409) continue;
-    if (!res.ok) throw new Error(res.data.error || 'Kunne ikke fjerne tilgang');
-    cfg.key = C.b64u(newKey); cfg.epoch = epoch;
-    cfg.devices = cfg.devices.filter((x) => x.id !== deviceId && keepIds.includes(x.id));
-    await saveOwner(cfg);
-    await put('kv', 'share-sync', { version: res.data.version, base: hashes(local) });
-    await syncNow();
-    return;
-  }
-  throw new Error('Kunne ikke fjerne tilgang akkurat nå. Prøv igjen.');
-}
 
 // ---------- Hjelper-enhet ----------
 export async function joinWithCode(rawCode, deviceName, apiOverride) {

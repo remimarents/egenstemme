@@ -5,8 +5,7 @@
 // Tom streng = finn automatisk på ferdighet.no; ellers «ikke tilgjengelig ennå».
 export const SHARE_API = 'https://egenstemme.no/share-api/';
 
-// Slagordet vårt. Vises på forsiden, i voksenmenyen, i minitesten og i veiviseren – aldri på selve talebrettet.
-export const SLOGAN = 'Det burde være gratis å snakke.';
+// Slagordet vårt. Vises på forsiden og i planleggeren – aldri på selve talebrettet.
 
 // Planleggere og kryptert sikkerhetskopi. Slås på av seg selv når deling-API-et har en adresse
 // (SHARE_API over, f.eks. 'https://egenstemme.no/share-api/'). Sett til false for å skjule det helt.

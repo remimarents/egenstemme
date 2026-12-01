@@ -24,7 +24,6 @@ export function defaultProfile() {
     theme: 'lys', // 'lys' | 'mork' (bare talebrettet)
     spacing: 'normal', // 'tett' | 'normal' | 'luftig'
     pronunciations: [],
-    lockHash: null, lockSalt: null,
     features: { autoHome: true, signSymbols: true, alarmSound: true },
     symbolPrefs: { primary: 'dagsplan' },
     mulberryNames: {}, // egne norske navn på Mulberry-symboler { fil: [ord] }
@@ -44,7 +43,7 @@ export async function loadState() {
 
 export const saveProfile = () => put('kv', 'profile', state.profile);
 export const saveBoard = () => put('kv', 'board', state.board);
-export const snapshot = (reason) => addSnapshot(reason, { board: state.board, profile: { ...state.profile, lockHash: undefined, lockSalt: undefined } });
+export const snapshot = (reason) => addSnapshot(reason, { board: state.board, profile: { ...state.profile } });
 
 export const currentPage = () => {
   const id = state.pageStack[state.pageStack.length - 1];

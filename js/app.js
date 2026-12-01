@@ -8,7 +8,7 @@ import { speakCell, speakSegments, stopAll, setSpeechProfile, beep } from './spe
 import { prefetchVoicePack } from './voice.js';
 import { symbolUrl } from './symbols.js';
 import { h, toast } from './ui.js';
-import { openAdultMenu, openSettings, runSetupWizard, backupReminder } from './adult.js';
+import { openAdultMenu, openSettings } from './adult.js';
 import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap, attachEditDrag } from './editor.js';
 import { shareBoot, startShare, askCode, setPendingKode, isHomeScreenApp, showUseHomeScreen } from './share.js'; // deling + kryptert sikkerhetskopi
@@ -174,7 +174,6 @@ async function boot() {
     openSettings();
   }
 
-  if (!DEMO) backupReminder();
   document.body.classList.remove('booting'); // tavla vises først når oppstarten er ferdig
 
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {

@@ -1,4 +1,4 @@
-// «Finn et ord» fra voksenmenyen: viser hvor et ord står, så nye hjelpere og vikarer kan modellere uten å lete.
+// «Finn et ord» fra Meny: viser hvor et ord står, så nye hjelpere og vikarer kan modellere uten å lete.
 // Gjenbruker samme søk som «Finn ord» i redigering, men åpner bare riktig side (ingen redigering).
 import { state, render } from './state.js';
 import { h, openPanel, closePanel } from './ui.js';

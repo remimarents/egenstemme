@@ -118,11 +118,11 @@ function categoryPages(c) {
   out.push(catPage);
   for (const s of c.subs) {
     if (s.id === MY_PHRASES) {
-      out.push(page(s.id, s.label, [], { kind: 'phrases', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne fraser (voksenmenyen → Rediger tavla → «＋ Egen frase»).' }));
+      out.push(page(s.id, s.label, [], { kind: 'phrases', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne fraser (Meny → Rediger tavla → «＋ Egen frase»).' }));
     } else if (c.id === 'minekort') {
       const cells = [];
       if (s.id === 'mk-personale') cells.push({ id: uid('c'), vocabId: 'mappe-pajobb', label: 'Hvem er på jobb i dag?', cls: 'folder', symbol: { src: 'auto', dagsplan: 'hjelper', mulberry: 'care_assistant_1a' }, action: { type: 'folder', target: DUTY_ID }, hidden: false });
-      out.push(page(s.id, s.label, cells, { kind: 'cards', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne kort med bilde og navn (voksenmenyen → Rediger tavla).' }));
+      out.push(page(s.id, s.label, cells, { kind: 'cards', cat: c.id, parent: c.id, emptyText: 'Her legger personalet inn egne kort med bilde og navn (Meny → Rediger tavla).' }));
     } else out.push(mk(s, s.id, s.label, { kind: 'words', cat: c.id, parent: c.id }));
   }
   return out;
@@ -258,9 +258,6 @@ export function changeLevel(board, newLevel) {
   return { ...board, level: newLevel, pages };
 }
 
-export function allVocabWords() {
-  return Object.values(vocab.words).map((w) => w.label);
-}
 
 // Finn et ord/kort på tavla: returnerer [{label, path:[sidenavn…], stack:[sideId…], idx}] (for «Finn ord» i redigering)
 export function findOnBoard(board, query) {

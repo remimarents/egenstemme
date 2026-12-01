@@ -39,18 +39,3 @@ export function sloganEl(tag = 'p', className = '') {
 
 // Én felles klokke bytter ordet i alle synlige slagord samtidig.
 let started = false;
-export function startSloganRotation(ms = 2600) {
-  if (started) return;
-  started = true;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  let i = 0;
-  setInterval(() => {
-    const words = document.querySelectorAll('.slogan-word');
-    if (!words.length || document.hidden) return;
-    i = (i + 1) % SLOGAN_WORDS.length;
-    for (const w of words) {
-      w.classList.add('out');
-      setTimeout(() => { w.textContent = SLOGAN_WORDS[i]; w.classList.remove('out'); }, 260);
-    }
-  }, ms);
-}

@@ -36,7 +36,7 @@ export function openCardDialog(pageId, { title = 'Nytt kort', preset = {} } = {}
   });
 }
 
-// Voksenvisning: huk av hvem som er på jobb i dag (gjelder bare i dag; nullstilles av seg selv ved midnatt).
+// Meny: huk av hvem som er på jobb i dag (gjelder bare i dag; nullstilles av seg selv ved midnatt).
 export function openDutyList() {
   const draw = () => {
     const people = dutyPeople(state.board);

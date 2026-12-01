@@ -1,4 +1,4 @@
-// Redigeringsmodus (voksen, bak kode): endre tekst, symbol, foto, lyd, skjul, flytt.
+// Redigeringsmodus (planleggermodus): endre tekst, symbol, foto, lyd, skjul, flytt.
 import { state, saveBoard, currentPage, render, snapshot } from './state.js';
 import { renderGrid } from './board-view.js';
 import { WORD_CLASSES, getVocab, SIGN_SYMBOLS, isCardPage, CARD_DEFAULT_CLS, findOnBoard, todayISO, MY_PHRASES } from './vocab.js';

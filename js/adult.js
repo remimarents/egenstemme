@@ -1,133 +1,36 @@
-// Voksenvisninger: kode, meny, oppsettveiviser, innstillinger, sikkerhetskopi, versjoner, om symboler, hjelp.
-import { state, saveProfile, saveBoard, render, defaultProfile, snapshot, APP_VERSION } from './state.js';
-import { h, openPanel, closePanel, toast, confirmDialog, pinPad, download, fmtDate } from './ui.js';
-import { hashPin, verifyPin, lockedFor } from './lock.js';
-import { LEVELS, defaultBoard, changeLevel, SIGN_SYMBOLS } from './vocab.js';
+// Meny og innstillinger i planleggermodus (tavla). Ingen kode, ingen veiviser og ingen sikkerhetskopi på enheten:
+// alt dette styres fra planleggeren.
+import { state, saveProfile, render, APP_VERSION } from './state.js';
+import { h, openPanel, closePanel, toast, download, fmtDate } from './ui.js';
+import { LEVELS, changeLevel, SIGN_SYMBOLS } from './vocab.js';
 import { speakSegments, setSpeechProfile, listPickerVoices, voiceKey, findVoice, voiceLabel, refreshVoices } from './speech.js';
 import { attachTouchGuard } from './touch-guard.js';
 import { offlineSymbolStatus, dagsplanUrl, mulberryUrl } from './symbols.js';
-import { exportEncrypted, decryptFile, restorePayload } from './backup.js';
 import { openFindWord } from './find.js';
-import { listSnapshots, put, wipeEverything } from './store.js';
+import { listSnapshots } from './store.js';
 import { enterEditMode } from './editor.js';
 import { openSignList } from './signs.js';
 import { openDutyList } from './cards.js';
-import { showWelcome, openAboutEgenStemme } from './landing.js';
-import { openAccess } from './share.js';
 import { sharingAvailable } from './config.js';
-import { sloganEl, startSloganRotation } from './brand.js';
-import { isHelper } from './sync.js';
-import { openAccount, currentAccount } from './account.js';
+import { sloganEl } from './brand.js';
 import { voicePackStatus, prefetchVoicePack, loadVoicePack } from './voice.js';
 
-// ---------------- Kode og meny ----------------
-export async function openAdultMenu() {
-  if (isHelper()) { showMenu(); return; } // hjelperen er allerede godkjent med QR-koden
-  const ok = await pinPad({
-    title: 'Voksenmodus', subtitle: 'Skriv den lokale koden',
-    onSubmit: async (pin) => {
-      const r = await verifyPin(state.profile, pin);
-      if (r.ok) return true;
-      if (r.waitMs > 0) return `For mange forsøk. Vent ${Math.ceil(r.waitMs / 1000)} sekunder.`;
-      return `Feil kode (${r.fails} av 5)`;
-    },
-  });
-  if (ok) showMenu();
-}
-
-function daysSince(iso) { return iso ? (Date.now() - new Date(iso).getTime()) / 86400000 : Infinity; }
+// ---------------- Meny (i planleggermodus) ----------------
+// Knappen «Meny» i planleggerens linje. Brukeren har ingen meny på egen enhet.
+export function openAdultMenu() { showMenu(); }
 
 function showMenu() {
-  startSloganRotation();
   const tile = (icon, title, desc, fn) => h('button', { class: 'tile', onclick: fn }, h('span', { class: 'tile-icon' }, icon), h('strong', {}, title), h('small', {}, desc));
-  const needBackup = daysSince(state.profile.lastBackupAt) > 30;
   const body = h('div', {},
-    needBackup ? h('div', { class: 'banner warn' }, state.profile.lastBackupAt ? `Ingen sikkerhetskopi på ${Math.floor(daysSince(state.profile.lastBackupAt))} dager.` : 'Det er ikke tatt sikkerhetskopi ennå.', ' ',
-      h('button', { class: 'btn small', onclick: openBackup }, 'Ta sikkerhetskopi nå')) : null,
     h('div', { class: 'tiles' },
       tile('✏️', 'Rediger tavla', 'Tekst, symbol, foto, lyd, skjul og flytt', () => { closePanel(); enterEditMode(); }),
       tile('👥', 'Hvem er på jobb i dag?', 'Velg personale som vises for bruker', openDutyList),
       tile('🔎', 'Finn et ord', 'Se hvor et ord står, så du kan modellere', openFindWord),
       tile('🤟', 'Tegn til tale', 'Tegnliste: lærer / kan / bruker', openSignList),
       tile('⚙️', 'Innstillinger', 'Tale, berøring, nivå og visning', openSettings),
-      tile('💾', 'Sikkerhetskopi', 'Kryptert .egenstemme-fil', openBackup),
-      sharingAvailable() && tile('🧑‍🏫', 'Planleggere', 'Koble til planleggere · kryptert sikkerhetskopi', openAccess),
-      tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions),
-      tile('👤', 'Konto', 'Logg inn med kontoen fra Min Dagsplan', openAccount),
-      tile('💬', 'Om EgenStemme', 'Dette er brukerens stemme', openAboutEgenStemme),
-      tile('🖼️', 'Om stemme og symboler', 'Kilder og lisenser', openAbout),
-      tile('❓', 'Hjelp og oppsett', 'Hjem-skjerm, Guidet tilgang, tips', openHelp),
-    ),
-    sloganEl('p', 'menu-slogan'),
-    h('p', { class: 'muted center' }, `EgenStemme ${APP_VERSION} · ${sharingAvailable() ? 'lagres på denne iPaden · kryptert kopi på server' : 'alt lagres bare på denne iPaden'}`));
-  openPanel('Voksenmeny', body);
-  // Admin-flis bare for administratoren (sjekkes mot serveren, virker ikke uten nett).
-  currentAccount().then((me) => {
-    if (!me?.isAdmin || !body.isConnected) return;
-    body.querySelector('.tiles')?.append(tile('🛡️', 'Admin: kontoer', 'Opprett, endre og slett kontoer', () => { location.href = '/konto/admin.html'; }));
-  });
-}
-
-// ---------------- Oppsettveiviser ----------------
-export function runSetupWizard() {
-  return showWelcome().then(() => new Promise((resolve) => {
-    const p = defaultProfile();
-    let step = 0;
-    const wrap = h('div', { class: 'wizard' });
-    document.body.append(wrap);
-
-    const nav = (back, next, nextLabel = 'Neste') => h('div', { class: 'row end wiz-nav' },
-      back ? h('button', { class: 'btn ghost', onclick: back }, 'Tilbake') : null,
-      next ? h('button', { class: 'btn primary big', onclick: next }, nextLabel) : null);
-
-    const steps = [
-      () => h('div', {},
-        h('h2', {}, '1. Velg startnivå'),
-        h('p', { class: 'lead' }, sharingAvailable() ? 'Alt oppsett lagres på denne iPaden. En kryptert sikkerhetskopi står på som standard – serveren kan ikke lese den.' : 'Alt oppsett lagres bare på denne iPaden – ingen navn eller tavler sendes til en server.'),
-        h('div', { class: 'level-pick' }, ...[1, 2, 3].map((lv) => h('button', { class: `level-card${p.level === lv ? ' on' : ''}`, onclick: () => { p.level = lv; paint(); } },
-          h('div', { class: 'mini-grid', style: { '--cols': LEVELS[lv].cols, '--rows': LEVELS[lv].rows } }, ...Array.from({ length: LEVELS[lv].cols * LEVELS[lv].rows }, () => h('i'))),
-          h('strong', {}, LEVELS[lv].name),
-          h('small', {}, lv === 1 ? 'Store knapper, de viktigste ordene' : lv === 2 ? 'Kjerneord + temamapper' : 'Flere ord på samme plass')))),
-        h('p', { class: 'muted' }, 'Ordene står på samme plass på nivå 2 og 3, så tm kan vokse uten å lære plasseringen på nytt.'),
-        nav(null, () => { step = 1; paint(); })),
-      () => {
-        const nameIn = h('input', { class: 'input big', value: p.displayName, placeholder: 'Valgfritt – vises bare på denne iPaden', oninput: (e) => { p.displayName = e.target.value.trim(); } });
-        const voiceSel = h('select', { class: 'input' });
-        const fill = () => {
-          const { list, norwegian } = listPickerVoices();
-          const sel = p.voice;
-          voiceSel.replaceChildren(
-            h('option', { value: '' }, norwegian ? 'Standard norsk stemme' : 'Ingen norsk stemme funnet – standard'),
-            ...list.map((v, i) => h('option', { value: voiceKey(v, i), selected: !!(sel && ((sel.uri === v.voiceURI && sel.name === v.name) || sel.uri === voiceKey(v, i))) }, voiceLabel(v))),
-          );
-        };
-        refreshVoices(fill);
-        voiceSel.onchange = () => { const v = findVoice(voiceSel.value); p.voice = v ? { uri: v.voiceURI, name: v.name, lang: v.lang } : null; };
-        return h('div', {},
-          h('h2', {}, '2. Navn og stemme'),
-          h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Visningsnavn for tm'), nameIn),
-          h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Stemme'), voiceSel),
-          h('button', { class: 'btn', onclick: () => { setSpeechProfile(p); speakSegments([{ text: 'Hei! Jeg vil ha mer.' }]); } }, '▶ Test stemmen'),
-          h('p', { class: 'muted' }, 'Tips: Last ned Nora eller Henrik under Tilgjengelighet → Opplest innhold (eller Les og snakk) → Stemmer, og åpne appen helt på nytt etterpå. Siri-stemmer og enkelte Premium-varianter vises ikke i Safari – det er en begrensning hos Apple.'),
-          nav(() => { step = 0; paint(); }, () => { step = 2; paint(); }));
-      },
-      () => h('div', {},
-        h('h2', {}, 'Klart!'),
-        h('ul', { class: 'checklist' },
-          h('li', {}, 'Legg EgenStemme til på Hjem-skjermen (Del-knappen i Safari → «Legg til på Hjem-skjerm»). Da beholdes dataene, og appen virker uten nett.'),
-          h('li', {}, 'Slå på Guidet tilgang (Innstillinger → Tilgjengelighet) så tm ikke går ut av appen ved et uhell.')),
-        sloganEl('p', 'wiz-slogan'),
-        nav(() => { step = 1; paint(); }, async () => {
-          p.setupDone = true;
-          state.profile = p;
-          state.board = defaultBoard(p.level);
-          await saveProfile(); await saveBoard();
-          wrap.remove(); resolve();
-        }, 'Start EgenStemme')),
-    ];
-    const paint = () => wrap.replaceChildren(h('div', { class: 'wiz-card' }, h('div', { class: 'wiz-steps' }, ...[0, 1, 2].map((i) => h('span', { class: i <= step ? 'on' : '' }))), steps[step]()));
-    paint();
-  }));
+      tile('🕘', 'Versjoner', 'Gå tilbake til et tidligere oppsett', openVersions)),
+    sloganEl('p', 'menu-slogan'));
+  openPanel('Meny', body);
 }
 
 // ---------------- Innstillinger ----------------
@@ -239,85 +142,6 @@ export function openSettings() {
   openPanel('Innstillinger', body);
 }
 
-async function changePin() {
-  const first = await pinPad({ title: 'Ny kode', subtitle: '4 sifre', onSubmit: async () => true });
-  if (!first) return;
-  const second = await pinPad({ title: 'Gjenta ny kode', onSubmit: async (pin) => (pin === first ? true : 'Kodene var ikke like.') });
-  if (!second) return;
-  const { hash, salt } = await hashPin(first);
-  state.profile.lockHash = hash; state.profile.lockSalt = salt;
-  await saveProfile(); toast('Koden er endret.');
-}
-
-async function resetDevice() {
-  if (!(await confirmDialog('Dette sletter tavla, tegnlisten, foto, opptak og innstillinger på denne iPaden. Har du en sikkerhetskopi?', { ok: 'Slett alt', danger: true }))) return;
-  if (!(await confirmDialog('Er du helt sikker? Dette kan ikke angres uten sikkerhetskopi.', { ok: 'Ja, slett alt', danger: true }))) return;
-  await wipeEverything();
-  localStorage.clear();
-  location.reload();
-}
-
-// ---------------- Sikkerhetskopi ----------------
-function openBackup() {
-  const p = state.profile;
-  const pass1 = h('input', { class: 'input', type: 'password', placeholder: 'Passord (minst 8 tegn)', autocomplete: 'new-password' });
-  const pass2 = h('input', { class: 'input', type: 'password', placeholder: 'Gjenta passord', autocomplete: 'new-password' });
-  const status = h('p', { class: 'muted' });
-  const fileIn = h('input', { type: 'file', accept: '.egenstemme,application/octet-stream', class: 'input' });
-  const passIn = h('input', { class: 'input', type: 'password', placeholder: 'Passordet filen ble laget med', autocomplete: 'off' });
-  const preview = h('div', {});
-
-  const doExport = async (e) => {
-    if (pass1.value.length < 8) return toast('Passordet må ha minst 8 tegn.');
-    if (pass1.value !== pass2.value) return toast('Passordene er ikke like.');
-    e.target.disabled = true; status.textContent = 'Krypterer …';
-    try {
-      const blob = await exportEncrypted(pass1.value, APP_VERSION);
-      const name = `egenstemme-${new Date().toISOString().slice(0, 10)}.egenstemme`;
-      const file = new File([blob], name, { type: 'application/octet-stream' });
-      if (navigator.canShare?.({ files: [file] })) {
-        try { await navigator.share({ files: [file], title: 'EgenStemme sikkerhetskopi' }); } catch { download(blob, name); }
-      } else download(blob, name);
-      p.lastBackupAt = new Date().toISOString(); await saveProfile();
-      status.textContent = `Ferdig: ${name} (${Math.round(blob.size / 1024)} kB). Lagre den i Filer, ikke på e-post.`;
-      pass1.value = ''; pass2.value = '';
-    } catch (err) { status.textContent = `Feil: ${err.message}`; }
-    e.target.disabled = false;
-  };
-
-  const doDecrypt = async (e) => {
-    const f = fileIn.files?.[0];
-    if (!f) return toast('Velg en .egenstemme-fil først.');
-    e.target.disabled = true; preview.replaceChildren(h('p', { class: 'muted' }, 'Dekrypterer …'));
-    try {
-      const payload = await decryptFile(f, passIn.value);
-      const pages = Object.keys(payload.board?.pages || {}).length;
-      preview.replaceChildren(h('div', { class: 'banner' },
-        h('p', {}, h('strong', {}, 'Innhold: '), `laget ${fmtDate(payload.createdAt)}, ${payload.profile?.displayName ? `navn «${payload.profile.displayName}», ` : ''}nivå ${payload.board?.level}, ${pages} sider, ${payload.profile?.signList?.length || 0} tegn i tegnlisten, ${payload.media?.length || 0} foto/opptak.`),
-        h('button', { class: 'btn danger', onclick: async () => {
-          if (!(await confirmDialog('Erstatte alt på denne iPaden med innholdet i filen? Nåværende oppsett lagres under Versjoner først.', { ok: 'Erstatt alt', danger: true }))) return;
-          await snapshot('Før import');
-          state.profile = await restorePayload(payload);
-          state.board = payload.board; state.pageStack = ['home']; state.strip = [];
-          closePanel(); render(); toast('Sikkerhetskopien er lastet inn.');
-        } }, 'Erstatt alt')));
-    } catch (err) { preview.replaceChildren(h('p', { class: 'error' }, err.message)); }
-    e.target.disabled = false;
-  };
-
-  const body = h('div', { class: 'settings' },
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Lag kryptert sikkerhetskopi'),
-      h('p', {}, 'Filen inneholder tavla, tegnlisten, foto, opptak og innstillinger, kryptert med passordet (AES-GCM). Voksenkoden følger ikke med. Uten passordet kan filen ikke åpnes – heller ikke av oss.'),
-      h('p', { class: 'muted' }, p.lastBackupAt ? `Sist tatt: ${fmtDate(p.lastBackupAt)}` : 'Ingen sikkerhetskopi er tatt ennå.'),
-      h('div', { class: 'row wrap' }, pass1, pass2, h('button', { class: 'btn primary', onclick: doExport }, 'Lag .egenstemme-fil')),
-      status),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Hent inn sikkerhetskopi'),
-      h('p', {}, 'Velg filen, skriv passordet, se innholdet og bekreft. Feil passord endrer ingenting.'),
-      h('div', { class: 'row wrap' }, fileIn, passIn, h('button', { class: 'btn', onclick: doDecrypt }, 'Åpne fil')),
-      preview));
-  openPanel('Sikkerhetskopi', body);
-}
-
 // ---------------- Versjoner ----------------
 async function openVersions() {
   const snaps = await listSnapshots();
@@ -330,7 +154,7 @@ async function openVersions() {
         await snapshot('Før gjenoppretting');
         const data = JSON.parse(s.payload);
         state.board = data.board;
-        const keep = { lockHash: state.profile.lockHash, lockSalt: state.profile.lockSalt, signList: state.profile.signList };
+        const keep = { signList: state.profile.signList };
         state.profile = { ...state.profile, ...data.profile, ...keep };
         state.pageStack = ['home'];
         await saveBoard(); await saveProfile();
@@ -338,51 +162,6 @@ async function openVersions() {
       } }, 'Gjenopprett')))) : h('p', { class: 'empty-note' }, 'Ingen øyeblikksbilder ennå.'));
   openPanel('Versjoner', body);
 }
-
-// ---------------- Om symboler ----------------
-function openAbout() {
-  const body = h('div', { class: 'about' },
-    h('section', { class: 'set-sec', 'data-voice-credit': '', hidden: true }, h('h3', {}, 'Stemmen'),
-      h('p', {}, 'Innleste ord og fraser er laget med Fish Audio S2 Pro, med en klon av Remi Marents sin stemme (laget med hans samtykke). Built with Fish Audio.'),
-      h('p', { class: 'muted' }, 'This model is licensed under the Fish Audio Research License, Copyright © 39 AI, INC. All Rights Reserved. ',
-        h('a', { href: 'voice/FISH-AUDIO-LICENSE.md', target: '_blank', rel: 'noopener' }, 'Les lisensen'), '.'),
-      h('p', { class: 'muted' }, 'Ord som ikke er innlest, og egne kort, sies med stemmen som er valgt på iPaden.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Dagsplan-symboler'),
-      h('img', { class: 'about-logo', src: dagsplanUrl('spise'), alt: '' }),
-      h('p', {}, 'Symbolene fra Dagsplan (ferdighet.no/dagsplan) er egne illustrasjoner laget for Dagsplan, og brukes i EgenStemme med samme navn på norsk.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Mulberry Symbols'),
-      h('img', { class: 'about-logo', src: mulberryUrl('drink_,_to'), alt: '' }),
-      h('p', {}, 'Mulberry Symbols © 2018–2026 Steve Lee (mulberrysymbols.org), versjon 3.6.1. Lisens: Creative Commons Navngivelse-DelPåSammeVilkår 4.0 (CC BY-SA 4.0), https://creativecommons.org/licenses/by-sa/4.0/.'),
-      h('p', { class: 'muted' }, 'Symbolene er ikke endret. De norske navnene er EgenStemme sin egen oversettelse (fil: data/mulberry/NorwegianSymbolNames.csv, samme format som Mulberrys finske oversettelse) og deles under samme lisens.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Egne tegnsymboler (tegn til tale)'),
-      h('div', { class: 'row wrap' }, ...Object.entries(SIGN_SYMBOLS).map(([k, src]) => h('figure', { class: 'about-sign' }, h('img', { src, alt: k }), h('figcaption', {}, k.toUpperCase())))),
-      h('p', {}, 'Tegningene av FERDIG, HJELP, MER og VIL er tegnet for EgenStemme i egen stil (FERDIG med Remis eget foto som referanse). De er ikke kopier av Statpeds tegninger eller video.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Statped – Tegnordbok'),
-      h('p', {}, 'Knappen «Åpne i Tegnordbok» lenker til Statpeds Tegnordbok (tegnordbok.no / minetegn.no). Statped tillater lenking, men ikke innbygging eller kopiering. EgenStemme lagrer derfor ingen video eller tegninger fra Statped – bare ordet og statusen i tegnlisten.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Egne foto'),
-      h('p', {}, 'Foto du legger inn selv (Mine kort, og egne symboler), også bilder av personale, lagres bare på denne iPaden og i den krypterte sikkerhetskopien. Ingenting sendes til noen server. Be om lov før du tar bilde av en person, og slett kortet når personen slutter – da fjernes bildet også.')));
-  openPanel('Om stemme og symboler', body);
-  loadVoicePack().then((m) => { const sec = body.querySelector('[data-voice-credit]'); if (m && sec) sec.hidden = false; });
-}
-
-// ---------------- Hjelp ----------------
-function openHelp() {
-  const body = h('div', { class: 'about' },
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Legg til på Hjem-skjermen'),
-      h('ol', {}, h('li', {}, 'Åpne EgenStemme i Safari.'), h('li', {}, 'Trykk Del-knappen (firkant med pil).'), h('li', {}, 'Velg «Legg til på Hjem-skjerm».')),
-      h('p', { class: 'muted' }, 'Viktig: Safari kan slette data for nettsider som ikke er brukt på 7 dager, men ikke for apper på Hjem-skjermen.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Guidet tilgang'),
-      h('p', {}, 'Innstillinger → Tilgjengelighet → Guidet tilgang → slå på og velg kode. Åpne EgenStemme og trippelklikk sideknappen for å starte.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Voksenmenyen'),
-      h('p', {}, 'Hold fingeren i 2 sekunder øverst til venstre på knappelinjen (til venstre for Hjem-knappen), og skriv koden. Fem feil gir 30 sekunders pause. Det finnes ingen hovedkode: har dere glemt koden, må appen slettes og sikkerhetskopien hentes inn.')),
-    h('section', { class: 'set-sec' }, h('h3', {}, 'Gode vaner'),
-      h('ul', {}, h('li', {}, 'Modeller: pek på ordene selv når du snakker med tm.'), h('li', {}, 'Vent: gi tm god tid til å svare, og ikke spør på nytt med en gang.'), h('li', {}, 'Ny hjelper? Bruk «Finn et ord» i voksenmenyen for å se hvor ordene står.'), h('li', {}, 'Ikke flytt ord som tm allerede har lært plasseringen til.'), h('li', {}, 'Ta sikkerhetskopi etter større endringer.'),
-        h('li', {}, 'Gratis kurs fra Statped: «Innføring og bruk av tegn-til-tale».'))),
-    h('p', { class: 'muted' }, 'EgenStemme kan brukes alene eller sammen med en talemaskin fra NAV.'));
-  openPanel('Hjelp og oppsett', body);
-}
-
-export function backupReminder() { /* Påminnelsen vises i voksenmenyen – tm-modus skal være stille. */ }
 
 // Eksporter norske Mulberry-navn i samme format som Mulberrys FinnishSymbolNames.csv
 async function exportMulberryNames() {

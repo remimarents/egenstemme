@@ -53,10 +53,6 @@ export async function entries(store) {
   return k.map((key, i) => [key, v[i]]);
 }
 
-export async function wipeEverything() {
-  for (const s of ['kv', 'media', 'symbols', 'snapshots']) await clear(s);
-}
-
 export async function requestPersistence() {
   try {
     if (navigator.storage?.persist) return await navigator.storage.persist();
