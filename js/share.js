@@ -70,7 +70,19 @@ export async function shareBoot() {
 }
 
 // Kjører appen fra Hjem-skjermen (lagt til som app), eller i vanlig Safari?
-const isHomeScreenApp = () => window.navigator.standalone === true || window.matchMedia?.('(display-mode: standalone)').matches === true;
+export const isHomeScreenApp = () => window.navigator.standalone === true || window.matchMedia?.('(display-mode: standalone)').matches === true;
+
+// Egen Safari-side uten kobling: appen skal åpnes fra Hjem-skjermen, ikke i Safari. Ingen kode godtas her.
+export function showUseHomeScreen() {
+  document.body.append(h('div', { class: 'wizard' }, h('div', { class: 'wiz-card' },
+    h('h2', {}, 'Bruk EgenStemme fra Hjem-skjermen'),
+    h('ol', { class: 'share-steps' },
+      h('li', {}, 'Trykk Del-knappen i Safari (firkanten med pil opp).'),
+      h('li', {}, 'Velg «Legg til på Hjem-skjerm» og trykk «Legg til».'),
+      h('li', {}, 'Åpne EgenStemme fra Hjem-skjermen. Der skriver du inn koden fra planleggeren.')),
+    h('p', { class: 'muted' }, 'Har du ikke en kode fra planleggeren, kan du prøve demoen.'),
+    h('a', { class: 'btn primary big', href: 'demo/' }, 'Prøv demoen'))));
+}
 
 // Safari-visning: planleggeren har sendt koden. Brukeren må legge siden til på Hjem-skjermen først.
 function showAddToHome() {

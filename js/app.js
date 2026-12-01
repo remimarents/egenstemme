@@ -11,7 +11,7 @@ import { h, toast } from './ui.js';
 import { openAdultMenu, openSettings, runSetupWizard, backupReminder } from './adult.js';
 import { plannerUrl } from './config.js';
 import { renderEditor, handleEditTap, attachEditDrag } from './editor.js';
-import { shareBoot, startShare, askCode, setPendingKode, tryAcceptCode } from './share.js'; // deling + kryptert sikkerhetskopi
+import { shareBoot, startShare, askCode, setPendingKode, tryAcceptCode, isHomeScreenApp, showUseHomeScreen } from './share.js'; // deling + kryptert sikkerhetskopi
 import { formsFor, openForms } from './forms.js';
 import { isDemo, showDemoIntro, attachDemoGuard } from './demo.js';
 const DEMO = isDemo();
@@ -145,7 +145,11 @@ async function boot() {
   else if (!state.profile?.setupDone) {
     // Ny enhet: koden kommer fra QR-lenken, eller brukeren skriver den inn. Ingen veiviser og ingen valg:
     // standardoppsettet lages, og tavla vises. Stemme, nivå og alt annet settes av planleggeren.
-    if (!share.fraKodeLenke) setPendingKode(await askCode());
+    if (!share.fraKodeLenke) {
+      // Kode skrives bare inn i appen fra Hjem-skjermen. Åpnes siden i Safari, vises en veiledning i stedet.
+      if (!isHomeScreenApp()) { showUseHomeScreen(); return; }
+      setPendingKode(await askCode());
+    }
     state.profile = { ...defaultProfile(), setupDone: true };
     await saveProfile();
   }
