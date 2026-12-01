@@ -21,16 +21,17 @@ function unb64uBig(s) {
 export const randomBytes = (n) => crypto.getRandomValues(new Uint8Array(n));
 export const randomId = (n = 12) => b64u(randomBytes(n));
 
-// Engangskode: 4 sifre, som kan skrives inn i appen. Gjelder 100 minutter og kan brukes én gang.
+// Engangskode: 8 sifre, som kan skrives inn i appen. Gjelder 100 minutter og kan brukes én gang.
 export function newCode() {
-  const b = randomBytes(2);
-  return String(((b[0] << 8) | b[1]) % 10000).padStart(4, '0');
+  const b = randomBytes(4);
+  const n = ((b[0] * 16777216) + (b[1] << 16) + (b[2] << 8) + b[3]) % 100000000;
+  return String(n).padStart(8, '0');
 }
 export function normalizeCode(input) {
   const s = String(input || '').replace(/\D/g, '');
-  return /^\d{4}$/.test(s) ? s : null;
+  return /^\d{8}$/.test(s) ? s : null;
 }
-export const formatCode = (c) => c;
+export const formatCode = (c) => `${c.slice(0, 4)} ${c.slice(4)}`;
 
 export async function sha256hex(text) {
   const d = await crypto.subtle.digest('SHA-256', enc.encode(text));
