@@ -25,7 +25,7 @@ Hjelpere kalles nå **planleggere** og har en egen side: `planlegger/`. Se [PLAN
 
 **På planleggerens enhet** (`egenstemme.no/planlegger/`): logg inn med kontoen fra Min Dagsplan, trykk **Legg til bruker**, skriv inn navnet og trykk **Lag QR-kode**. Hold siden åpen til iPaden er koblet til.
 
-**På brukerens iPad:** skru på kamera-appen og scann QR-koden. Adressen `egenstemme.no/#kode=…` åpnes og EgenStemme kobler seg til av seg selv. Ingen andre valg.
+**På brukerens iPad:** åpne kamera-appen og scann QR-koden. Adressen `egenstemme.no/#kode=…` åpnes i Safari. Trykk Del → «Legg til på Hjem-skjerm» og åpne EgenStemme derfra. Da kobler planleggeren seg til. Koden ligger i adressen helt til siden er lagt til på Hjem-skjermen. Safari og Hjem-skjerm-appen har separat lagring, så tavla og oppsettet må ligge i Hjem-skjerm-appen.
 
 **Endre eller fjerne tilgang:** Voksenmeny → Planleggere → velg *Kan se* / *Kan redigere*, eller **Fjern tilgang**.
 

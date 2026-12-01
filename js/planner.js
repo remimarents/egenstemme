@@ -96,7 +96,7 @@ function addUserForm(me, paintUsers) {
   return h('div', { class: 'pl-add' },
     h('ol', { class: 'pl-steps' },
       h('li', {}, 'Skriv inn et kodenavn for iPaden, f.eks. S1, m2 eller f3. Bruk ikke reelle navn. Trykk «Lag QR-kode».'),
-      h('li', {}, 'På brukerens iPad: skru på kamera-appen og scann QR-koden. Appen kobler seg til av seg selv.'),
+      h('li', {}, 'På brukerens iPad: åpne kamera-appen og scann QR-koden. Siden åpnes i Safari. Trykk Del → «Legg til på Hjem-skjerm», og åpne EgenStemme fra Hjem-skjermen. Der kobles den til.'),
       h('li', {}, 'Koden gjelder i 10 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.')),
     h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Kodenavn (ikke reelt navn)'), nameIn),
     btn, out);
@@ -112,8 +112,8 @@ async function showPairing({ me, name, out, onDone }) {
   out.replaceChildren(h('div', { class: 'share-qr' },
     h('div', { html: qr.createSvgTag({ cellSize: 6, margin: 2, scalable: true }) }),
     h('div', {},
-      h('p', {}, 'Hvis kameraet ikke virker, åpne ', h('strong', {}, url.host), ' på iPaden og skriv inn koden:'),
-      h('p', { class: 'share-code' }, C.formatCode(code)),
+      h('p', {}, 'Hvis kameraet ikke virker, skriv denne adressen i Safari på iPaden:'),
+      h('p', { class: 'share-code' }, url.href),
       status)));
   const ok = await S.waitForAccept(code, base, { onTick: (s) => { if (s) status.textContent = `Venter på at brukerens iPad skanner koden … (${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')})`; } });
   if (!ok) { status.textContent = 'Koden utløp før iPaden skannet den. Trykk «Lag QR-kode» for en ny.'; return; }

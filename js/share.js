@@ -23,8 +23,11 @@ let pendingKode = null;
 export async function shareBoot() {
   const hp = new URLSearchParams(location.hash.slice(1));
   if (hp.get('kode')) {
+    // Åpnet fra QR-koden i Safari: koden må bli med i adressen når siden legges til på Hjem-skjermen.
+    if (!isHomeScreenApp()) { showAddToHome(); return { stop: true }; }
+    // Åpnet fra Hjem-skjermen: godtas når appen er klar (startShare)
     pendingKode = hp.get('kode');
-    history.replaceState(null, '', location.pathname + location.search); // fjern koden fra adressefeltet
+    history.replaceState(null, '', location.pathname + location.search);
   }
   const qp = new URLSearchParams(location.search);
   const helperId = qp.get('hjelper');
@@ -39,6 +42,20 @@ export async function shareBoot() {
     document.body.append(h('a', { class: 'btn', id: 'share-join-fab', href: plannerUrl() }, 'Er du planlegger? Logg inn her'));
   }
   return {};
+}
+
+// Kjører appen fra Hjem-skjermen (lagt til som app), eller i vanlig Safari?
+const isHomeScreenApp = () => window.navigator.standalone === true || window.matchMedia?.('(display-mode: standalone)').matches === true;
+
+// Safari-visning: planleggeren har sendt koden. Brukeren må legge siden til på Hjem-skjermen først.
+function showAddToHome() {
+  screen(h('h1', {}, 'EgenStemme'),
+    h('p', {}, 'Planleggeren er klar til å kobles til denne iPaden.'),
+    h('ol', { class: 'share-steps' },
+      h('li', {}, 'Trykk Del-knappen nederst i Safari (firkanten med pil opp).'),
+      h('li', {}, 'Velg «Legg til på Hjem-skjerm» og trykk «Legg til».'),
+      h('li', {}, 'Åpne EgenStemme fra Hjem-skjermen. Der kobles planleggeren til.')),
+    h('p', { class: 'muted' }, 'Lukk ikke denne siden før du har lagt den til. Koden gjelder i 10 minutter og kan brukes én gang.'));
 }
 
 export async function startShare() {
