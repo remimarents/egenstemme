@@ -20,10 +20,14 @@ export function loadVoicePack(id = 'remi') {
 }
 
 /** URL til ferdig lydfil for teksten, eller null. */
+// Finnes ikke teksten i pakken, lages den på forespørsel på mindagsplan.no og lagres i databasen (samme som Min Dagsplan).
+// Svarer serveren ikke ennå, faller avspillingen tilbake til iPad-stemmen.
+const ON_DEMAND = 'https://mindagsplan.no/api/voice/clip?t=';
 export function clipFor(text, id = 'remi') {
   if (!manifest) return null;
   const file = manifest[voiceKey(text)];
-  return file ? VOICE_PACKS[id].dir + file : null;
+  if (file) return VOICE_PACKS[id].dir + file;
+  return navigator.onLine ? ON_DEMAND + encodeURIComponent(String(text)) : null;
 }
 
 /** Legger alle lydfilene i cachen i bakgrunnen, slik at stemmen virker uten nett. */
