@@ -65,6 +65,14 @@ export function loginForm(onSignedIn, { register = false } = {}) {
   const name = h('input', { class: 'input', autocomplete: 'name', maxlength: '80', 'aria-label': 'Navn' });
   const nameField = h('label', {}, 'Navn', name);
   nameField.hidden = true;
+  // Nettstedet du registrerer på er alltid med. Du kan krysse av for det andre samtidig.
+  const here = location.hostname.includes('egenstemme') ? 'egenstemme' : 'mindagsplan';
+  const otherName = here === 'egenstemme' ? 'Min Dagsplan' : 'EgenStemme';
+  const otherBox = h('input', { type: 'checkbox', 'aria-label': `Opprett også konto i ${otherName}` });
+  const siteField = h('div', { class: 'site-choice' },
+    h('p', { class: 'muted' }, `Konto på ${here === 'egenstemme' ? 'EgenStemme' : 'Min Dagsplan'} opprettes alltid. Samme brukernavn og passord virker i begge.`),
+    h('label', { class: 'row' }, otherBox, ` Opprett også konto i ${otherName}`));
+  siteField.hidden = true;
   const status = h('p', { class: 'muted', role: 'status' });
   const submit = h('button', { class: 'btn primary', type: 'submit' }, 'Logg inn');
   const toggle = h('button', { class: 'btn ghost', type: 'button', onclick: () => {
@@ -72,6 +80,7 @@ export function loginForm(onSignedIn, { register = false } = {}) {
     submit.textContent = registering ? 'Opprett konto' : 'Logg inn';
     toggle.textContent = registering ? 'Har du konto? Logg inn' : 'Opprett en konto';
     nameField.hidden = !registering;
+    siteField.hidden = !registering;
     pass.autocomplete = registering ? 'new-password' : 'current-password';
     pass.minLength = registering ? 6 : 1;
     status.textContent = '';
@@ -80,7 +89,8 @@ export function loginForm(onSignedIn, { register = false } = {}) {
     e.preventDefault();
     submit.disabled = true; status.textContent = '';
     try {
-      await api(registering ? 'register' : 'login', { username: user.value, password: pass.value, name: name.value });
+      const access = otherBox.checked ? 'both' : here;
+      await api(registering ? 'register' : 'login', { username: user.value, password: pass.value, name: name.value, access });
       pass.value = '';
       onSignedIn(await api('me'));
     } catch (err) {
@@ -90,6 +100,7 @@ export function loginForm(onSignedIn, { register = false } = {}) {
     h('label', {}, 'Brukernavn', user),
     h('label', {}, 'Passord', pass),
     nameField,
+    siteField,
     submit,
     register ? toggle : null,
     status);
