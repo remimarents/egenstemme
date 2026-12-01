@@ -207,7 +207,7 @@ export function openSettings() {
       h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'iPad-stemme'), voiceSel),
       h('p', { class: 'muted' }, 'Tips: Last ned Nora eller Henrik under Tilgjengelighet → Opplest innhold (eller Les og snakk) → Stemmer, og åpne appen helt på nytt etterpå. Siri-stemmer og enkelte Premium-varianter vises ikke i Safari – det er en begrensning hos Apple.'),
       range('Hastighet', 0.5, 1.5, 0.05, () => p.rate, (v) => { p.rate = v; }, (v) => `${Math.round(v * 100)} %`),
-      h('button', { class: 'btn', onclick: () => speakSegments([{ text: 'Jeg vil ha mer drikke.' }]) }, '▶ Test'),
+      h('button', { class: 'btn', onclick: () => speakSegments([{ text: 'Jeg vil ha noe å drikke.' }]) }, '▶ Test'),
       h('h4', {}, 'Når tm trykker på et ord'),
       seg([['begge', 'Si ordet og legg i stripen'], ['snakk', 'Bare si ordet'], ['stripe', 'Bare legg i stripen']], () => p.tapMode, (v) => { p.tapMode = v; }),
       h('h4', {}, 'Uttaleordliste'),
