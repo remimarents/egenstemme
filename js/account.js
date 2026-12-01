@@ -48,17 +48,33 @@ function showSignedIn(body, me) {
     h('p', { class: 'muted' }, 'Tavla, egne kort, bilder og opptak lagres fortsatt bare på denne iPaden.'));
 }
 
-/** Innloggingsskjema med Min Dagsplan-kontoen. onSignedIn(me) kalles etter vellykket innlogging. */
-export function loginForm(onSignedIn) {
+/**
+ * Innlogging og (valgfritt) opprettelse av konto. Samme endepunkter og regler som Min Dagsplan:
+ * /api/login og /api/register. onSignedIn(me) kalles etter vellykket innlogging eller registrering.
+ */
+export function loginForm(onSignedIn, { register = false } = {}) {
+  let registering = false;
   const user = h('input', { class: 'input', autocomplete: 'username', autocapitalize: 'none', spellcheck: 'false', maxlength: '64', 'aria-label': 'Brukernavn' });
   const pass = h('input', { class: 'input', type: 'password', autocomplete: 'current-password', maxlength: '256', 'aria-label': 'Passord' });
+  const name = h('input', { class: 'input', autocomplete: 'name', maxlength: '80', 'aria-label': 'Navn' });
+  const nameField = h('label', {}, 'Navn', name);
+  nameField.hidden = true;
   const status = h('p', { class: 'muted', role: 'status' });
   const submit = h('button', { class: 'btn primary', type: 'submit' }, 'Logg inn');
+  const toggle = h('button', { class: 'btn ghost', type: 'button', onclick: () => {
+    registering = !registering;
+    submit.textContent = registering ? 'Opprett konto' : 'Logg inn';
+    toggle.textContent = registering ? 'Har du konto? Logg inn' : 'Opprett en konto';
+    nameField.hidden = !registering;
+    pass.autocomplete = registering ? 'new-password' : 'current-password';
+    pass.minLength = registering ? 10 : 1;
+    status.textContent = '';
+  } }, 'Opprett en konto');
   return h('form', { class: 'account-form', onsubmit: async (e) => {
     e.preventDefault();
     submit.disabled = true; status.textContent = '';
     try {
-      await api('login', { username: user.value, password: pass.value });
+      await api(registering ? 'register' : 'login', { username: user.value, password: pass.value, name: name.value });
       pass.value = '';
       onSignedIn(await api('me'));
     } catch (err) {
@@ -67,7 +83,10 @@ export function loginForm(onSignedIn) {
   } },
     h('label', {}, 'Brukernavn', user),
     h('label', {}, 'Passord', pass),
-    submit, status);
+    nameField,
+    submit,
+    register ? toggle : null,
+    status);
 }
 
 function showLogin(body) {

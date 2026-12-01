@@ -11,6 +11,8 @@ import * as C from './share-crypto.js';
 import { qrcode } from '../vendor/qrcode/qrcode.mjs';
 
 const root = document.getElementById('planner');
+// Brukere får kodenavn, ikke reelle navn: én bokstav og 1–3 sifre, f.eks. S1, m2, f3.
+const CODE_NAME = /^[A-Za-zÆØÅæøå]\d{1,3}$/;
 const show = (...kids) => root.replaceChildren(...kids.filter(Boolean));
 const ROLE_NAME = { edit: 'Kan redigere', view: 'Kan se' };
 
@@ -45,8 +47,8 @@ function showLogin() {
     head(null),
     h('section', { class: 'pl-card' },
       h('h2', {}, 'Logg inn'),
-      h('p', {}, 'Bruk samme konto som i Min Dagsplan.'),
-      loginForm((me) => showHome(me)),
+      h('p', {}, 'Samme konto som i Min Dagsplan. Har du ikke konto ennå, trykk «Opprett en konto».'),
+      loginForm((me) => showHome(me), { register: true }),
       h('p', {}, h('a', { href: '/konto/glemt-passord.html' }, 'Glemt passord?'))),
     h('section', { class: 'pl-card' },
       h('h2', {}, 'Er du brukeren?'),
@@ -82,21 +84,21 @@ function showHome(me, { offline = false } = {}) {
 
 // Planleggeren skriver inn navnet på brukeren og viser QR-koden. Brukerens iPad skanner den. Planleggerdelen venter og kobler seg til selv.
 function addUserForm(me, paintUsers) {
-  const nameIn = h('input', { class: 'input big', placeholder: 'f.eks. Ola eller Pad', autocomplete: 'off', 'aria-label': 'Navn på brukeren' });
+  const nameIn = h('input', { class: 'input big', placeholder: 'f.eks. S1, m2 eller f3', autocomplete: 'off', maxlength: '4', 'aria-label': 'Kodenavn på brukeren' });
   const out = h('div', {});
   const btn = h('button', { class: 'btn primary big', type: 'button', onclick: async () => {
     const name = nameIn.value.trim();
-    if (!name) { toast('Skriv inn navnet på brukeren først.'); return; }
+    if (!CODE_NAME.test(name)) { toast('Bruk et kodenavn: én bokstav og 1–3 sifre, f.eks. S1, m2 eller f3.'); return; }
     btn.disabled = true;
     try { await showPairing({ me, name, out, onDone: paintUsers }); } catch (err) { out.replaceChildren(h('p', { class: 'banner warn' }, err.message)); }
     btn.disabled = false;
   } }, 'Lag QR-kode');
   return h('div', { class: 'pl-add' },
     h('ol', { class: 'pl-steps' },
-      h('li', {}, 'Skriv inn navnet på brukeren og trykk «Lag QR-kode».'),
+      h('li', {}, 'Skriv inn et kodenavn for iPaden, f.eks. S1, m2 eller f3. Bruk ikke reelle navn. Trykk «Lag QR-kode».'),
       h('li', {}, 'På brukerens iPad: skru på kamera-appen og scann QR-koden. Appen kobler seg til av seg selv.'),
       h('li', {}, 'Koden gjelder i 10 minutter og kan brukes én gang. Hold denne siden åpen til iPaden er koblet til.')),
-    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Navn på brukeren'), nameIn),
+    h('label', { class: 'field' }, h('span', { class: 'field-label' }, 'Kodenavn (ikke reelt navn)'), nameIn),
     btn, out);
 }
 
