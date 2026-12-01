@@ -249,10 +249,6 @@ export function openSettings() {
       h('h4', {}, 'Norske navn på Mulberry-symboler'),
       h('p', {}, `Når du velger et Mulberry-symbol i redigering, lagres knappeteksten som norsk navn på denne iPaden (${Object.keys(p.mulberryNames || {}).length} symboler så langt). Eksporter dem i samme format som Mulberrys finske oversettelse for å bygge den norske oversettelsen.`),
       h('button', { class: 'btn', onclick: exportMulberryNames }, 'Eksporter NorwegianSymbolNames.csv')),
-    sec('Kode og enhet',
-      h('div', { class: 'row wrap' },
-        h('button', { class: 'btn', onclick: changePin }, 'Endre voksenkode'),
-        h('button', { class: 'btn danger', onclick: resetDevice }, 'Slett alt på denne iPaden'))),
   );
   openPanel('Innstillinger', body);
 }
