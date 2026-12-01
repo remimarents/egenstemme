@@ -167,3 +167,7 @@
 .landing-demo-link { display: block; text-align: center; margin-top: 12px; color: inherit; opacity: .85; font-size: 15px; }
 
 .lp-promo-banner { max-width: 960px; margin: 40px auto 0; padding: 0 20px; text-align: center; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #e0b050; font-weight: 700; }
+
+/* Logg inn / registrer: tydelig knapp i toppen av forsiden */
+.lp-toplink { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; padding: 10px 20px; border-radius: 999px; background: #1f6feb; color: #fff !important; font-weight: 700; font-size: 15px; text-decoration: none; border: 0; box-shadow: 0 6px 18px rgba(31, 111, 235, .35); }
+.lp-toplink:hover, .lp-toplink:focus-visible { background: #1859c9; }
